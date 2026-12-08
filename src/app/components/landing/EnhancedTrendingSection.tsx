@@ -228,10 +228,16 @@ export default function EnhancedTrendingSection() {
                       {topic.category}
                     </span>
                     
-                    <div className="flex items-center gap-1.5 text-orange-400">
-                      <FontAwesomeIcon icon={faFire} className="h-4 w-4" />
-                      <span className="text-sm font-bold">{topic.trendingScore}</span>
-                    </div>
+                    {topic.trendingScore > 0 ? (
+                      <div className="flex items-center gap-1.5 text-orange-400">
+                        <FontAwesomeIcon icon={faFire} className="h-4 w-4" />
+                        <span className="text-sm font-bold">{topic.trendingScore}</span>
+                      </div>
+                    ) : (
+                      <span className="px-3 py-1 rounded-full text-xs font-bold bg-teal-500/20 text-teal-400 border border-teal-500/30">
+                        New
+                      </span>
+                    )}
                   </div>
 
                   {/* Title */}
@@ -245,17 +251,25 @@ export default function EnhancedTrendingSection() {
                   </p>
 
                   {/* Sources */}
-                  {topic.sources && topic.sources.length > 0 && (
-                    <div className="relative flex items-start gap-2 mb-5 text-xs">
-                      <FontAwesomeIcon 
-                        icon={faBookOpen} 
-                        className="h-3.5 w-3.5 text-teal-400 mt-0.5 shrink-0" 
-                      />
-                      <span className="text-slate-500 font-medium line-clamp-2">
-                        {topic.sources[0]}
-                      </span>
-                    </div>
-                  )}
+                  <div className="relative flex items-center gap-2 mb-5 text-xs">
+                    <FontAwesomeIcon 
+                      icon={faBookOpen} 
+                      className="h-3.5 w-3.5 text-teal-400 shrink-0" 
+                    />
+                    <span className="text-slate-500 font-medium">
+                      Source: Google Trends · US
+                    </span>
+                    {topic.sources && topic.sources.length > 0 && topic.sources[0].startsWith('http') && (
+                      <a 
+                        href={topic.sources[0]} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="text-teal-400 hover:text-teal-300 transition-colors ml-1"
+                      >
+                        <FontAwesomeIcon icon={faArrowRight} className="h-3 w-3" />
+                      </a>
+                    )}
+                  </div>
 
                   {/* Footer */}
                   <div className="relative flex items-center justify-between pt-5 border-t border-slate-700/50">
