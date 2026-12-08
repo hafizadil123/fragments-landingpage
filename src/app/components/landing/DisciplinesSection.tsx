@@ -12,7 +12,6 @@ import {
   faLanguage,
   faLeaf,
 } from "@fortawesome/free-solid-svg-icons";
-import AnimateOnScroll from "./AnimateOnScroll";
 
 const disciplines: { icon: IconDefinition; label: string }[] = [
   { icon: faBook, label: "History" },

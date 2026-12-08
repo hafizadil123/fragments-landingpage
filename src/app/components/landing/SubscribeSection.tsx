@@ -7,7 +7,6 @@ import {
   faEnvelope,
   faCheckCircle,
   faExclamationCircle,
-  faBell,
   faGlobe,
   faFlask,
   faLaptopCode,

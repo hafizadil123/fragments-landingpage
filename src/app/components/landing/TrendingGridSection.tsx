@@ -36,7 +36,6 @@ export default function TrendingGridSection() {
     const handleHeroSearch = (e: CustomEvent) => {
       const query = e.detail as string;
       setSearchQuery(query);
-      filterTopics(query);
     };
 
     window.addEventListener('heroSearch', handleHeroSearch as EventListener);
@@ -44,10 +43,6 @@ export default function TrendingGridSection() {
       window.removeEventListener('heroSearch', handleHeroSearch as EventListener);
     };
   }, []);
-
-  useEffect(() => {
-    filterTopics(searchQuery);
-  }, [topics, searchQuery]);
 
   const filterTopics = (query: string) => {
     if (!query.trim()) {
@@ -63,6 +58,11 @@ export default function TrendingGridSection() {
     );
     setFilteredTopics(filtered);
   };
+
+  useEffect(() => {
+    filterTopics(searchQuery);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [topics, searchQuery]);
 
   if (loading) {
     return (
