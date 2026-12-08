@@ -188,16 +188,18 @@ Every email includes:
 
 ### Schedule
 
-Runs **every 3 hours** via Vercel Cron (configured in `vercel.json`):
+Runs **once daily at 13:00 UTC** via Vercel Cron (configured in `vercel.json`):
 
 ```json
 "crons": [
   {
     "path": "/api/cron",
-    "schedule": "0 */3 * * *"
+    "schedule": "0 13 * * *"
   }
 ]
 ```
+
+> **Note**: Daily schedule is required for Vercel Hobby plan. Vercel Pro plans allow more frequent runs (e.g., every 3 hours with `0 */3 * * *`).
 
 ### What It Does
 

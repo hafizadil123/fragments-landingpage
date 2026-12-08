@@ -112,12 +112,14 @@ CRON_SECRET=<generate-random-secret>
 
 ### Cron Jobs
 
-The `vercel.json` includes a cron configuration that runs `/api/cron` every 3 hours to:
+The `vercel.json` includes a cron configuration that runs `/api/cron` once daily at 13:00 UTC to:
 - Fetch new trending topics
 - Generate AI discussion prompts
 - Send email notifications to subscribers
 
 Vercel automatically manages the cron schedule. No additional setup needed.
+
+> **Note**: Daily schedule is configured for Vercel Hobby plan compatibility. Vercel Pro plans allow more frequent runs (e.g., every 3 hours).
 
 ### Going Live with Email
 
