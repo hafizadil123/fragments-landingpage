@@ -2,12 +2,14 @@
 
 import { useEffect } from "react";
 import { config } from "@fortawesome/fontawesome-svg-core";
-import Hero from "../components/landing/Hero";
+import Hero3D from "../components/landing/Hero3D";
 import TrustStrip from "../components/landing/TrustStrip";
+import TrendingTrailsSection from "../components/landing/TrendingTrailsSection";
 import DemoVideoSection from "../components/landing/DemoVideoSection";
 import WorkflowSection from "../components/landing/WorkflowSection";
 import FeaturesSection from "../components/landing/FeaturesSection";
 import ComparisonSection from "../components/landing/ComparisonSection";
+import SubscribeSection from "../components/landing/SubscribeSection";
 import PilotVoicesSection from "../components/landing/PilotVoicesSection";
 import DisciplinesSection from "../components/landing/DisciplinesSection";
 import FAQSection from "../components/landing/FAQSection";
@@ -29,12 +31,14 @@ export default function MarketingHomeClient() {
 
   return (
     <>
-      <Hero />
+      <Hero3D />
       <TrustStrip />
+      <TrendingTrailsSection />
       <WorkflowSection />
       <DemoVideoSection />
       <FeaturesSection />
       <ComparisonSection />
+      <SubscribeSection />
       <PilotVoicesSection />
       <DisciplinesSection />
       <FAQSection />
