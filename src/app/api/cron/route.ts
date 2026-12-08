@@ -35,6 +35,7 @@ export async function GET(request: NextRequest) {
         if (generated && generated !== topic.content) {
           topic.content = generated;
         }
+        console.log(`✅ Generated unique prompt for: ${topic.title}`);
       } catch (error) {
         console.error(`Failed to generate content for: ${topic.title}`, error);
       }

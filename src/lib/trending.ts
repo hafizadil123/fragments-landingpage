@@ -104,6 +104,34 @@ export async function fetchGoogleTrends(geo: string = "US"): Promise<RSSItem[]> 
   }
 }
 
+function calculateEducationalScore(topic: TrendingTopic): number {
+  const title = topic.title.toLowerCase();
+  
+  const educationalBoost = [
+    "science", "research", "study", "technology", "ai", "climate",
+    "policy", "economy", "health", "medical", "education", "discovery",
+    "innovation", "breakthrough", "environment", "sustainability",
+  ];
+  
+  const entertainmentPenalty = [
+    "celebrity", "actor", "singer", "nfl", "nba", "mlb",
+    "movie", "album", "concert", "kardashian", "reality",
+    "gossip", "dating", "playoff", "championship",
+  ];
+  
+  let score = topic.trendingScore;
+  
+  educationalBoost.forEach(keyword => {
+    if (title.includes(keyword)) score += 15;
+  });
+  
+  entertainmentPenalty.forEach(keyword => {
+    if (title.includes(keyword)) score -= 25;
+  });
+  
+  return score;
+}
+
 export function filterAndMapTrends(items: RSSItem[]): TrendingTopic[] {
   const topics: TrendingTopic[] = [];
 
@@ -116,7 +144,7 @@ export function filterAndMapTrends(items: RSSItem[]): TrendingTopic[] {
     const traffic = item["ht:approx_traffic"] || "0";
     const score = parseInt(traffic.replace(/[^0-9]/g, "")) || 50;
 
-    topics.push({
+    const topic: TrendingTopic = {
       id: `trend-${Date.now()}-${Math.random().toString(36).substring(7)}`,
       title: item.title,
       category,
@@ -125,10 +153,28 @@ export function filterAndMapTrends(items: RSSItem[]): TrendingTopic[] {
       trendingScore: Math.min(100, Math.floor(score / 1000)),
       timestamp: item.pubDate || new Date().toISOString(),
       keywords: item.title.toLowerCase().split(/\s+/).filter((w) => w.length > 3),
-    });
+    };
+    
+    topics.push(topic);
   }
 
-  return topics.sort((a, b) => b.trendingScore - a.trendingScore).slice(0, 12);
+  // Rank by educational relevance score, then by trending score
+  const rankedTopics = topics.map(topic => ({
+    topic,
+    educationalScore: calculateEducationalScore(topic),
+  })).sort((a, b) => {
+    // Primary sort: educational score
+    if (Math.abs(b.educationalScore - a.educationalScore) > 10) {
+      return b.educationalScore - a.educationalScore;
+    }
+    // Secondary sort: trending score
+    return b.topic.trendingScore - a.topic.trendingScore;
+  });
+
+  return rankedTopics
+    .map(r => r.topic)
+    .filter(t => calculateEducationalScore(t) >= 0) // Drop topics with negative educational score
+    .slice(0, 12);
 }
 
 export async function fetchTrendingTopics(): Promise<TrendingTopic[]> {

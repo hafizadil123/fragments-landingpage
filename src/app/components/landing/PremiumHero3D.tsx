@@ -405,18 +405,19 @@ export default function PremiumHero3D() {
         </motion.div>
       </div>
 
-      {/* Scroll indicator */}
+      {/* Scroll indicator - hidden on mobile to avoid chat widget overlap */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1, delay: 1.5 }}
         style={{ opacity }}
-        className="absolute bottom-12 left-1/2 -translate-x-1/2 z-10"
+        className="hidden sm:block absolute bottom-12 left-1/2 -translate-x-1/2 z-10"
       >
         <motion.div
           animate={{ y: [0, 12, 0] }}
           transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
           className="flex flex-col items-center gap-3 text-teal-400/60 hover:text-teal-400 transition-colors cursor-pointer"
+          onClick={() => document.getElementById('trending')?.scrollIntoView({ behavior: 'smooth' })}
         >
           <span className="text-xs font-medium uppercase tracking-wider">Scroll to explore</span>
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

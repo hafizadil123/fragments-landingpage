@@ -32,8 +32,21 @@ export async function saveTopics(topics: TrendingTopic[]): Promise<void> {
 export async function loadTopics(): Promise<TrendingTopic[]> {
   try {
     const content = await fs.readFile(TOPICS_FILE, "utf-8");
-    return JSON.parse(content);
+    const topics = JSON.parse(content);
+    if (topics.length > 0) return topics;
   } catch {
+    // File doesn't exist or is empty
+  }
+  
+  // Load seed data if no topics exist
+  try {
+    const seedPath = path.join(process.cwd(), "src", "data", "topics.json");
+    const seedContent = await fs.readFile(seedPath, "utf-8");
+    const seedTopics = JSON.parse(seedContent);
+    console.log(`📚 Loaded ${seedTopics.length} seed topics (no trending data yet)`);
+    return seedTopics;
+  } catch (error) {
+    console.warn("Failed to load seed topics:", error);
     return [];
   }
 }
