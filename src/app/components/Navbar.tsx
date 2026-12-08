@@ -16,10 +16,10 @@ import { frontendAppBaseUrl } from "../utils/frontendAppBaseUrl";
 const appBase = frontendAppBaseUrl || "https://app.fragmenttrails.com";
 
 const navLinkClass =
-  "rounded-lg px-3 py-2 text-xs font-medium text-slate-200 transition hover:bg-white/5 hover:text-teal-400 sm:text-sm";
+  "rounded-lg px-3 py-2 text-xs font-medium text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 sm:text-sm";
 
 const moreItemClass =
-  "block w-full rounded-lg px-3 py-2.5 text-left text-xs font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 sm:text-sm";
+  "block w-full rounded-lg px-3 py-2.5 text-left text-xs font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 sm:text-sm";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -52,14 +52,14 @@ export default function Navbar() {
   }, [moreOpen]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl shadow-lg shadow-black/10 transition-all duration-300">
+    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white backdrop-blur-xl shadow-sm transition-all duration-300">
       <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 xl:px-16">
         <Link
           href="/"
           className="flex shrink-0 items-center gap-2.5 font-bold tracking-tight group"
           onClick={() => setOpen(false)}
         >
-          <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-teal-500/20 to-blue-500/20 ring-1 ring-teal-500/30 group-hover:ring-teal-400/50 transition-all">
+          <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-teal-500 to-blue-600 ring-1 ring-teal-500/50 group-hover:ring-teal-500 transition-all">
             <Image
               src="/logo-no-bg.png"
               alt="FragmentTrails Logo - AI-moderated classroom discussion platform"
@@ -70,7 +70,7 @@ export default function Navbar() {
               className="object-contain p-1 brightness-0 invert opacity-90"
             />
           </span>
-          <span className="text-base font-bold tracking-tight sm:text-lg bg-clip-text text-transparent bg-gradient-to-r from-teal-400 to-blue-400 group-hover:from-teal-300 group-hover:to-blue-300 transition-all">Fragments</span>
+          <span className="text-base font-bold tracking-tight sm:text-lg text-slate-900 group-hover:text-slate-700 transition-all">Fragments</span>
         </Link>
 
         <div className="hidden flex-1 items-center justify-end lg:flex">
@@ -93,7 +93,7 @@ export default function Navbar() {
                   pathname.startsWith("/following") ||
                   pathname.startsWith("/saved") ||
                   pathname.startsWith("/profiles")
-                    ? " bg-white/10 font-semibold text-teal-400"
+                    ? " bg-slate-100 font-semibold text-slate-900"
                     : ""
                 }`}
               >
@@ -141,7 +141,7 @@ export default function Navbar() {
               </button>
               {moreOpen ? (
                 <ul
-                  className="absolute right-0 top-full z-50 mt-1 min-w-[10.5rem] rounded-xl border border-white/10 bg-slate-900/95 backdrop-blur-xl py-1 shadow-lg shadow-black/50"
+                  className="absolute right-0 top-full z-50 mt-1 min-w-[10.5rem] rounded-xl border border-slate-200 bg-white backdrop-blur-xl py-1 shadow-lg"
                   role="menu"
                 >
                   <li role="none">
@@ -179,16 +179,16 @@ export default function Navbar() {
             </li>
           </ul>
 
-          <div className="flex items-center gap-2 border-l border-white/10 pl-4 xl:gap-3 xl:pl-5">
+          <div className="flex items-center gap-2 border-l border-slate-200 pl-4 xl:gap-3 xl:pl-5">
             <a
               href={`${appBase}/auth/login`}
-              className="rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 ring-1 ring-slate-700 transition hover:bg-white/5 hover:ring-slate-600 xl:px-4"
+              className="rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 ring-1 ring-slate-300 transition hover:bg-slate-100 hover:ring-slate-400 xl:px-4"
             >
               Sign in
             </a>
             <a
               href={`${appBase}/auth/register`}
-              className="rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 px-3 py-2 text-sm font-bold text-white shadow-lg shadow-teal-500/30 transition hover:shadow-teal-500/50 hover:scale-105 xl:px-4"
+              className="rounded-xl bg-slate-900 px-3 py-2 text-sm font-bold text-white shadow-lg transition hover:bg-slate-800 xl:px-4"
             >
               Get started
             </a>
@@ -197,7 +197,7 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-slate-200 ring-1 ring-slate-700 hover:bg-white/5 transition-colors lg:hidden"
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-slate-700 ring-1 ring-slate-300 hover:bg-slate-100 transition-colors lg:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
@@ -207,12 +207,12 @@ export default function Navbar() {
       </nav>
 
       {open ? (
-        <div className="border-t border-white/10 bg-slate-950/95 backdrop-blur-xl px-4 sm:px-6 py-4 lg:hidden">
+        <div className="border-t border-slate-200 bg-white px-4 sm:px-6 py-4 lg:hidden">
           <ul className="flex flex-col gap-1">
             <li>
               <Link
                 href="/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Home
@@ -221,7 +221,7 @@ export default function Navbar() {
             <li>
               <Link
                 href="/explore/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Preview discussions
@@ -230,7 +230,7 @@ export default function Navbar() {
             <li>
               <button
                 type="button"
-                className="block w-full rounded-xl px-3 py-3 text-left text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block w-full rounded-xl px-3 py-3 text-left text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={goProductTour}
                 aria-label="View product tour"
               >
@@ -240,7 +240,7 @@ export default function Navbar() {
             <li>
               <Link
                 href="/about/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 About
@@ -249,7 +249,7 @@ export default function Navbar() {
             <li>
               <Link
                 href="/how-it-works/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 How it works
@@ -258,7 +258,7 @@ export default function Navbar() {
             <li>
               <Link
                 href="/pricing/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Pricing
@@ -267,7 +267,7 @@ export default function Navbar() {
             <li>
               <Link
                 href="/blog/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Blog
@@ -276,23 +276,23 @@ export default function Navbar() {
             <li>
               <Link
                 href="/contact/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-200 hover:bg-white/5 hover:text-teal-400 transition-colors"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Contact
               </Link>
             </li>
           </ul>
-          <div className="mt-4 flex flex-col gap-2 border-t border-white/10 pt-4">
+          <div className="mt-4 flex flex-col gap-2 border-t border-slate-200 pt-4">
             <a
               href={`${appBase}/auth/login`}
-              className="block rounded-xl py-3 text-center text-sm font-semibold text-slate-200 ring-1 ring-slate-700 hover:bg-white/5 transition-colors"
+              className="block rounded-xl py-3 text-center text-sm font-semibold text-slate-700 ring-1 ring-slate-300 hover:bg-slate-100 transition-colors"
             >
               Sign in
             </a>
             <a
               href={`${appBase}/auth/register`}
-              className="block rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 py-3 text-center text-sm font-bold text-white shadow-lg shadow-teal-500/30 hover:shadow-teal-500/50 hover:scale-105 transition-all"
+              className="block rounded-xl bg-slate-900 py-3 text-center text-sm font-bold text-white shadow-lg hover:bg-slate-800 transition-all"
             >
               Get started
             </a>

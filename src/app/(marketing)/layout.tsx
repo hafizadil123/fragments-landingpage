@@ -7,7 +7,7 @@ export default function MarketingLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <div className="flex min-h-screen flex-col scroll-smooth bg-slate-950">
+    <div className="flex min-h-screen flex-col scroll-smooth bg-white">
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />
