@@ -111,8 +111,11 @@ export default function ChatWidget() {
 
   return (
     <div
-      className="fixed bottom-5 right-5 z-[105] flex flex-col items-end gap-3 sm:bottom-8 sm:right-8"
-      style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}
+      className="fixed bottom-5 right-5 z-[105] flex flex-col items-end gap-3 sm:bottom-8 sm:right-8 transition-all duration-300"
+      style={{ 
+        paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))",
+        bottom: typeof window !== 'undefined' && document.querySelector('[aria-labelledby="cookie-banner-title"]') ? 'calc(25vh + 1.25rem)' : undefined
+      }}
     >
       {open ? (
         <div

@@ -278,7 +278,7 @@ export default function PremiumHero3D() {
       <div className="relative frag-container grid items-center gap-8 lg:grid-cols-2 lg:gap-16 z-10">
         {/* Left: Text Content */}
         <motion.div
-          style={{ opacity, y }}
+          style={{ y }}
           className="relative z-20"
         >
           <motion.div

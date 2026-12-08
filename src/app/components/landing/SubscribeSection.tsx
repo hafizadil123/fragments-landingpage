@@ -44,8 +44,13 @@ export default function SubscribeSection() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!email || !name) {
-      toast.error("Please fill in all required fields");
+    if (!name || name.trim().length === 0) {
+      toast.error("Please enter your name");
+      return;
+    }
+
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      toast.error("Please enter a valid email address");
       return;
     }
 
@@ -259,7 +264,7 @@ export default function SubscribeSection() {
             {/* Submit */}
             <button
               type="submit"
-              disabled={loading || selectedTopics.length === 0 || !email || !name}
+              disabled={loading}
               className="w-full py-4 text-base font-bold bg-gradient-to-r from-teal-500 to-cyan-600 text-white rounded-xl shadow-lg shadow-teal-500/30 hover:shadow-xl hover:shadow-teal-500/40 hover:scale-[1.02] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:shadow-lg disabled:hover:scale-100"
             >
               {loading ? (
