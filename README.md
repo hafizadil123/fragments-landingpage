@@ -1,11 +1,30 @@
 # Fragments Landing Page
 
-Next.js marketing site for Fragment Trails.
+Modern, interactive landing page for FragmentTrails featuring 3D visualizations and an AI-powered trending topics system.
+
+## ✨ New Features
+
+### 🎨 3D Interactive Hero
+- Built with React Three Fiber and three.js
+- Animated 3D fragment trail visualization
+- Smooth scroll-driven animations
+- Fully responsive with reduced-motion support
+
+### 📈 Trending Topics System
+- Real-time trending topics from Google Trends
+- AI-generated educational discussion prompts (OpenAI, Anthropic, or Google AI)
+- Email notifications for subscribed topics
+- Automatic updates via Vercel Cron (every 3 hours)
+- **Safety**: Content filtering, dry-run mode, double opt-in
+
+📖 **[Full documentation →](./TRENDING_TOPICS.md)**
 
 ## Prerequisites
 
 - Node.js 20+
 - npm (or yarn / pnpm)
+- LLM API key (OpenAI, Anthropic, or Google AI) for trending topics
+- Email provider API key (Resend or SendGrid) for notifications
 
 ## Local setup
 
@@ -69,15 +88,48 @@ npm run lint
 
 ## Deploy to Vercel
 
-This project includes a `vercel.json` with security headers and cache rules. Vercel is the recommended deployment target.
+This project is optimized for Vercel deployment with API routes, Cron jobs, and automatic previews.
 
-1. Import the repository in [Vercel](https://vercel.com/new).
-2. Set the framework preset to **Next.js** (auto-detected).
-3. Add all required environment variables from the table above under **Settings → Environment Variables**.
-4. Set `NEXT_PUBLIC_SITE_URL` to your production domain (e.g. `https://fragmenttrails.com`).
-5. Deploy.
+### Initial Setup
 
-Vercel runs `npm run build` and serves the app automatically. Each push to the connected branch triggers a new deployment.
+1. Import the repository in [Vercel](https://vercel.com/new)
+2. Set the framework preset to **Next.js** (auto-detected)
+3. Add environment variables under **Settings → Environment Variables**:
+
+**Required:**
+```
+NEXT_PUBLIC_SITE_URL=https://fragmenttrails.com
+LLM_PROVIDER=openai
+OPENAI_API_KEY=sk-...
+EMAIL_PROVIDER=resend
+EMAIL_DRY_RUN=true
+RESEND_API_KEY=re_...
+EMAIL_FROM=noreply@fragmenttrails.com
+CRON_SECRET=<generate-random-secret>
+```
+
+4. Deploy
+
+### Cron Jobs
+
+The `vercel.json` includes a cron configuration that runs `/api/cron` every 3 hours to:
+- Fetch new trending topics
+- Generate AI discussion prompts
+- Send email notifications to subscribers
+
+Vercel automatically manages the cron schedule. No additional setup needed.
+
+### Going Live with Email
+
+**Important:** Email sending is in **dry-run mode** by default for safety.
+
+To enable live email notifications:
+1. Verify your sending domain with your email provider
+2. Test with a small group first
+3. Set `EMAIL_DRY_RUN=false` in Vercel environment variables
+4. Redeploy
+
+Each push to the connected branch triggers a new deployment with preview URLs.
 
 ### Post-deploy checks
 
@@ -88,7 +140,17 @@ Vercel runs `npm run build` and serves the app automatically. Each push to the c
 
 ## Deploy elsewhere
 
-Any Node.js host that supports Next.js 15 works:
+⚠️ **Important:** This site now requires a **Node.js runtime** for API routes and cannot be deployed as a static site.
+
+Compatible platforms:
+- Vercel (recommended - includes Cron)
+- Netlify Functions
+- AWS Amplify
+- Railway
+- Render
+- Any Node.js host supporting Next.js 15
+
+### Manual Deployment
 
 ```bash
 npm install
@@ -96,4 +158,15 @@ npm run build
 npm run start
 ```
 
-Set the same environment variables in your hosting provider's dashboard. The app listens on port `3000` by default; configure `PORT` if your platform requires it.
+Set all environment variables in your hosting provider's dashboard. The app listens on port `3000` by default; configure `PORT` if needed.
+
+### Cron Job Setup
+
+For non-Vercel hosts, set up a cron job to call `/api/cron` every 3 hours:
+
+```bash
+# Example crontab entry
+0 */3 * * * curl -H "Authorization: Bearer ${CRON_SECRET}" https://your-domain.com/api/cron
+```
+
+Or use a third-party cron service like [cron-job.org](https://cron-job.org/).
