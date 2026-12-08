@@ -45,9 +45,30 @@ export default function ChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [typing, setTyping] = useState(false);
+  const [visible, setVisible] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
 
   const close = useCallback(() => setOpen(false), []);
+
+  // Show chat only after scrolling past hero AND cookie banner dismissed
+  useEffect(() => {
+    const checkVisibility = () => {
+      const scrolled = window.scrollY > window.innerHeight * 0.6;
+      const cookieDismissed = !document.querySelector('[aria-describedby="cookie-banner-desc"]');
+      setVisible(scrolled && cookieDismissed);
+    };
+
+    checkVisibility();
+    window.addEventListener('scroll', checkVisibility);
+    
+    // Check periodically for cookie banner dismissal
+    const interval = setInterval(checkVisibility, 500);
+    
+    return () => {
+      window.removeEventListener('scroll', checkVisibility);
+      clearInterval(interval);
+    };
+  }, []);
 
   useEffect(() => {
     if (!open) {
@@ -109,12 +130,13 @@ export default function ChatWidget() {
 
   const quickSend = (text: string) => send(text);
 
+  if (!visible) return null;
+
   return (
     <div
       className="fixed bottom-5 right-5 z-[105] flex flex-col items-end gap-3 sm:bottom-8 sm:right-8 transition-all duration-300"
       style={{ 
-        paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))",
-        bottom: typeof window !== 'undefined' && document.querySelector('[aria-describedby="cookie-banner-desc"]') ? '5.5rem' : undefined
+        paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))"
       }}
     >
       {open ? (
