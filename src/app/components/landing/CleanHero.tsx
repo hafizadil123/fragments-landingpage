@@ -20,12 +20,23 @@ export default function CleanHero({ popularTopics = [] }: CleanHeroProps) {
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
+      // Scroll to trending section and highlight matching topics
+      const trendingSection = document.getElementById('trending-section');
+      if (trendingSection) {
+        trendingSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        // Store search query in sessionStorage for TrendingGridSection to filter
+        sessionStorage.setItem('heroSearchQuery', searchQuery.trim());
+        // Dispatch custom event to notify TrendingGridSection
+        window.dispatchEvent(new CustomEvent('heroSearch', { detail: searchQuery.trim() }));
+      } else {
+        // Fallback to search page if trending section not found
+        router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
+      }
     }
   };
 
   return (
-    <section className="relative bg-white">
+    <section className="relative bg-white border-b border-slate-200">
       <div className="frag-container py-16 sm:py-20 lg:py-24">
         <div className="grid lg:grid-cols-[1fr_320px] gap-12 lg:gap-16">
           {/* Main hero content */}
@@ -49,7 +60,7 @@ export default function CleanHero({ popularTopics = [] }: CleanHeroProps) {
                 />
                 <button
                   type="submit"
-                  className="px-6 py-3 bg-slate-900 text-white rounded-lg font-semibold hover:bg-slate-800 transition-colors"
+                  className="px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-700 transition-colors shadow-lg shadow-teal-600/20"
                 >
                   Search
                 </button>
@@ -57,20 +68,18 @@ export default function CleanHero({ popularTopics = [] }: CleanHeroProps) {
             </form>
 
             {/* Trending callout */}
-            <div className="text-sm text-slate-500">
-              <span className="font-semibold">Trending right now</span>
-              {popularTopics.length > 0 && (
-                <>
-                  {" → "}
-                  <Link
-                    href={popularTopics[0].url}
-                    className="text-blue-600 hover:underline"
-                  >
-                    {popularTopics[0].title}
-                  </Link>
-                </>
-              )}
-            </div>
+            {popularTopics.length > 0 && (
+              <div className="text-sm text-slate-500">
+                <span className="font-semibold">Trending right now</span>
+                {" → "}
+                <Link
+                  href={popularTopics[0].url}
+                  className="text-teal-600 hover:underline font-medium"
+                >
+                  {popularTopics[0].title}
+                </Link>
+              </div>
+            )}
           </div>
 
           {/* Sidebar: Popular right now */}
@@ -84,14 +93,16 @@ export default function CleanHero({ popularTopics = [] }: CleanHeroProps) {
                   <li key={idx}>
                     <Link
                       href={topic.url}
-                      className="group flex gap-3 items-start hover:text-blue-600 transition-colors"
+                      className="group flex gap-3 items-start hover:text-teal-600 transition-colors"
                     >
-                      <span className="text-slate-400 font-mono text-sm mt-0.5">
+                      <span className="text-slate-400 font-mono text-sm mt-0.5 shrink-0">
                         {idx + 1}
                       </span>
-                      <span className="text-sm text-slate-700 group-hover:text-blue-600 leading-snug">
-                        {topic.title}
-                      </span>
+                      <div className="flex-1 min-w-0">
+                        <div className="text-sm text-slate-700 group-hover:text-teal-600 leading-snug font-medium">
+                          {topic.title}
+                        </div>
+                      </div>
                     </Link>
                   </li>
                 ))}

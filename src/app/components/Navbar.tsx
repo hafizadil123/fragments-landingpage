@@ -188,7 +188,7 @@ export default function Navbar() {
             </a>
             <a
               href={`${appBase}/auth/register`}
-              className="rounded-xl bg-slate-900 px-3 py-2 text-sm font-bold text-white shadow-lg transition hover:bg-slate-800 xl:px-4"
+              className="rounded-xl bg-teal-600 px-3 py-2 text-sm font-bold text-white shadow-lg transition hover:bg-teal-700 xl:px-4"
             >
               Get started
             </a>
@@ -292,7 +292,7 @@ export default function Navbar() {
             </a>
             <a
               href={`${appBase}/auth/register`}
-              className="block rounded-xl bg-slate-900 py-3 text-center text-sm font-bold text-white shadow-lg hover:bg-slate-800 transition-all"
+              className="block rounded-xl bg-teal-600 py-3 text-center text-sm font-bold text-white shadow-lg hover:bg-teal-700 transition-all"
             >
               Get started
             </a>

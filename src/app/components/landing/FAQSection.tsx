@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faChevronDown, faChevronUp } from "@fortawesome/free-solid-svg-icons";
-import AnimateOnScroll from "./AnimateOnScroll";
 
 const faqs = [
   {
@@ -58,18 +57,17 @@ export default function FAQSection() {
   return (
     <section
       id="faq"
-      className="border-y border-slate-800/60 bg-slate-950 py-16 sm:py-20 lg:py-24"
+      className="bg-white py-16 sm:py-20"
     >
       <div className="frag-container">
-        <AnimateOnScroll className="max-w-2xl">
-          <p className="text-sm font-bold uppercase tracking-widest text-teal-400">FAQ</p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">Questions, answered</h2>
-          <p className="mt-4 text-lg font-medium leading-relaxed text-slate-300">
+        <div className="max-w-2xl">
+          <h2 className="text-3xl font-serif font-bold text-slate-900 sm:text-4xl">Questions, answered</h2>
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
             Short answers on trails, moderation, evaluation, and scale.
           </p>
-        </AnimateOnScroll>
+        </div>
 
-        <ul className="mx-auto mt-10 max-w-3xl divide-y divide-slate-800/80 border-y border-slate-800/80">
+        <ul className="mx-auto mt-10 max-w-3xl divide-y divide-slate-200">
           {faqs.map((faq, index) => {
             const open = openIndex === index;
             return (
@@ -78,9 +76,9 @@ export default function FAQSection() {
                   type="button"
                   onClick={() => toggle(index)}
                   aria-expanded={open}
-                  className="flex w-full items-start justify-between gap-4 py-5 text-left transition hover:text-teal-400"
+                  className="flex w-full items-start justify-between gap-4 py-5 text-left transition hover:text-teal-600"
                 >
-                  <span className="text-base font-bold text-white">
+                  <span className="text-base font-semibold text-slate-900">
                     {faq.question}
                   </span>
                   <FontAwesomeIcon
@@ -89,7 +87,7 @@ export default function FAQSection() {
                   />
                 </button>
                 {open ? (
-                  <p className="pb-5 pr-8 text-sm font-medium leading-relaxed text-slate-300 sm:text-[0.9375rem]">
+                  <p className="pb-5 pr-8 text-sm leading-relaxed text-slate-600">
                     {faq.answer}
                   </p>
                 ) : null}

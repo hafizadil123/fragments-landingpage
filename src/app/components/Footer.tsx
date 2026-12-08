@@ -16,7 +16,7 @@ const linkClass =
 
 export default function Footer() {
   return (
-    <footer id="footer" className="relative overflow-hidden bg-slate-50 text-slate-700 border-t border-slate-200">
+    <footer id="footer" className="relative overflow-hidden bg-white text-slate-700 border-t border-slate-200">
       <div className="relative frag-container py-14">
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div className="sm:col-span-2 lg:col-span-1">

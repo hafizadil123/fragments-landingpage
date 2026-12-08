@@ -15,19 +15,54 @@ interface TrendingTopic {
 
 export default function TrendingGridSection() {
   const [topics, setTopics] = useState<TrendingTopic[]>([]);
+  const [filteredTopics, setFilteredTopics] = useState<TrendingTopic[]>([]);
   const [loading, setLoading] = useState(true);
+  const [searchQuery, setSearchQuery] = useState("");
 
   useEffect(() => {
     fetch("/api/trending")
       .then((res) => res.json())
       .then((data) => {
-        setTopics(data.topics || []);
+        const allTopics = data.topics || [];
+        setTopics(allTopics);
+        setFilteredTopics(allTopics);
         setLoading(false);
       })
       .catch(() => {
         setLoading(false);
       });
+
+    // Listen for hero search events
+    const handleHeroSearch = (e: CustomEvent) => {
+      const query = e.detail as string;
+      setSearchQuery(query);
+      filterTopics(query);
+    };
+
+    window.addEventListener('heroSearch', handleHeroSearch as EventListener);
+    return () => {
+      window.removeEventListener('heroSearch', handleHeroSearch as EventListener);
+    };
   }, []);
+
+  useEffect(() => {
+    filterTopics(searchQuery);
+  }, [topics, searchQuery]);
+
+  const filterTopics = (query: string) => {
+    if (!query.trim()) {
+      setFilteredTopics(topics);
+      return;
+    }
+    const lowerQuery = query.toLowerCase();
+    const filtered = topics.filter(
+      (topic) =>
+        topic.title.toLowerCase().includes(lowerQuery) ||
+        topic.description?.toLowerCase().includes(lowerQuery) ||
+        topic.questions?.some((q) => q.toLowerCase().includes(lowerQuery))
+    );
+    setFilteredTopics(filtered);
+  };
 
   if (loading) {
     return (
@@ -54,29 +89,51 @@ export default function TrendingGridSection() {
   }
 
   return (
-    <section className="bg-slate-50 py-16 sm:py-20">
+    <section id="trending-section" className="bg-white py-16 sm:py-20">
       <div className="frag-container">
         <div className="flex items-center justify-between mb-10">
-          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900">
-            Trending now
-          </h2>
+          <div>
+            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900">
+              Trending now
+            </h2>
+            {searchQuery && (
+              <p className="text-sm text-slate-600 mt-2">
+                Showing {filteredTopics.length} result{filteredTopics.length !== 1 ? 's' : ''} for "{searchQuery}"
+              </p>
+            )}
+          </div>
           <Link
             href="/trending"
-            className="text-sm font-semibold text-blue-600 hover:text-blue-700"
+            className="text-sm font-semibold text-teal-600 hover:text-teal-700"
           >
             All trends →
           </Link>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {topics.slice(0, 6).map((topic) => (
+        {searchQuery && filteredTopics.length === 0 ? (
+          <div className="text-center py-12">
+            <p className="text-lg text-slate-600">No topics found matching "{searchQuery}"</p>
+            <button
+              onClick={() => {
+                setSearchQuery("");
+                setFilteredTopics(topics);
+                sessionStorage.removeItem('heroSearchQuery');
+              }}
+              className="mt-4 text-sm font-semibold text-teal-600 hover:text-teal-700"
+            >
+              Clear search
+            </button>
+          </div>
+        ) : (
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {(searchQuery ? filteredTopics : filteredTopics.slice(0, 6)).map((topic) => (
             <article
               key={topic.slug}
-              className="bg-white p-6 border border-slate-200 rounded-lg hover:border-blue-500 hover:shadow-md transition-all group"
+              className="bg-stone-50 p-6 border border-slate-200 rounded-lg hover:border-teal-500 hover:shadow-md transition-all group"
             >
               <Link href={`/topic/${topic.slug}`}>
                 <div className="flex items-start gap-2 mb-2">
-                  <h3 className="text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                  <h3 className="text-lg font-bold text-slate-900 group-hover:text-teal-600 transition-colors leading-snug">
                     {topic.title}
                   </h3>
                   {topic.isSeed && (
@@ -103,8 +160,9 @@ export default function TrendingGridSection() {
                 )}
               </Link>
             </article>
-          ))}
-        </div>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

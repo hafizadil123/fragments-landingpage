@@ -38,13 +38,13 @@ const categories: CategoryCard[] = [
 
 export default function StartHereSection() {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="bg-stone-50 py-16 sm:py-20">
       <div className="frag-container">
         <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900 mb-3">
           Start here
         </h2>
         <p className="text-lg text-slate-600 mb-10 max-w-2xl">
-          Four main ways you can use Each trail's platform:
+          Four main ways you can use Fragments:
         </p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -52,10 +52,10 @@ export default function StartHereSection() {
             <Link
               key={idx}
               href={category.href}
-              className="group block p-6 border border-slate-200 rounded-lg hover:border-blue-500 hover:shadow-md transition-all"
+              className="group block p-6 bg-white border border-slate-200 rounded-lg hover:border-teal-500 hover:shadow-md transition-all"
             >
               <div className="text-4xl mb-4">{category.icon}</div>
-              <h3 className="text-lg font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
+              <h3 className="text-lg font-bold text-slate-900 mb-2 group-hover:text-teal-600 transition-colors">
                 {category.title}
               </h3>
               <p className="text-sm text-slate-600 leading-relaxed">
