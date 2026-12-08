@@ -269,10 +269,11 @@ export default function PremiumHero3D() {
       className="relative overflow-hidden min-h-screen flex items-center"
       onMouseMove={handleMouseMove}
     >
-      {/* Premium background with gradient mesh effect */}
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-blue-900/20 to-teal-900/20" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(13,148,136,0.15),transparent_50%),radial-gradient(circle_at_70%_60%,rgba(59,130,246,0.15),transparent_50%),radial-gradient(circle_at_50%_50%,rgba(139,92,246,0.1),transparent_60%)]" />
-      <div className="absolute inset-0 opacity-[0.03] [background-image:url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNIDQwIDAgTCAwIDAgMCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyaWQpIi8+PC9zdmc+')]" />
+      {/* Rich deep dark background with aurora glows */}
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,rgba(13,148,136,0.25),transparent_50%),radial-gradient(ellipse_at_70%_60%,rgba(59,130,246,0.2),transparent_50%),radial-gradient(ellipse_at_50%_80%,rgba(139,92,246,0.15),transparent_60%)]" />
+      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent" />
+      <div className="absolute inset-0 opacity-[0.04] [background-image:url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNIDQwIDAgTCAwIDAgMCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyaWQpIi8+PC9zdmc+')]" />
       
       <div className="relative frag-container grid items-center gap-12 py-20 lg:grid-cols-2 lg:gap-20 lg:py-24 z-10">
         {/* Left: Text Content */}
@@ -309,7 +310,7 @@ export default function PremiumHero3D() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="mt-6 max-w-[40rem] text-xl font-medium leading-relaxed text-slate-300"
+            className="mt-6 max-w-[40rem] text-xl font-medium leading-relaxed text-slate-200"
           >
             AI-moderated fragment trails—evidence, counterpoints, and quality
             review without social-feed chaos.
@@ -341,19 +342,17 @@ export default function PremiumHero3D() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 1.2 }}
-            className="mt-12 flex flex-wrap items-center gap-6 text-sm font-semibold"
+            className="mt-12 flex flex-wrap items-center gap-6 text-base font-semibold"
           >
-            <span className="inline-flex items-center gap-2 text-teal-400">
+            <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300">
               <FontAwesomeIcon icon={faShieldHalved} className="h-5 w-5" />
               AI integrity screening
             </span>
-            <span className="text-slate-600">•</span>
-            <span className="inline-flex items-center gap-2 text-blue-400">
+            <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-300">
               <FontAwesomeIcon icon={faUserCheck} className="h-5 w-5" />
               Human review
             </span>
-            <span className="text-slate-600">•</span>
-            <span className="inline-flex items-center gap-2 text-purple-400">
+            <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300">
               <FontAwesomeIcon icon={faRoute} className="h-5 w-5" />
               Evidence-based trails
             </span>
