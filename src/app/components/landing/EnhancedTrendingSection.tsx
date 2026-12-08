@@ -23,6 +23,7 @@ type TrendingTopic = {
   sources: string[];
   trendingScore: number;
   timestamp: string;
+  isSeed?: boolean;
 };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -257,9 +258,9 @@ export default function EnhancedTrendingSection() {
                       className="h-3.5 w-3.5 text-teal-400 shrink-0" 
                     />
                     <span className="text-slate-500 font-medium">
-                      Source: Google Trends · US
+                      {topic.isSeed ? 'Featured topic' : 'Source: Google Trends · US'}
                     </span>
-                    {topic.sources && topic.sources.length > 0 && topic.sources[0].startsWith('http') && (
+                    {!topic.isSeed && topic.sources && topic.sources.length > 0 && topic.sources[0].startsWith('http') && (
                       <a 
                         href={topic.sources[0]} 
                         target="_blank" 
@@ -274,7 +275,7 @@ export default function EnhancedTrendingSection() {
                   {/* Footer */}
                   <div className="relative flex items-center justify-between pt-5 border-t border-slate-700/50">
                     <span className="text-xs text-slate-500 font-medium">
-                      {new Date(topic.timestamp).toLocaleDateString()}
+                      {topic.isSeed ? 'This week' : new Date(topic.timestamp).toLocaleDateString()}
                     </span>
                     
                     <button className="inline-flex items-center gap-2 text-xs font-bold text-teal-400 hover:text-teal-300 transition-all group-hover:gap-3">

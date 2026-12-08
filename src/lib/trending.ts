@@ -9,6 +9,7 @@ export type TrendingTopic = {
   trendingScore: number;
   timestamp: string;
   keywords?: string[];
+  isSeed?: boolean;
 };
 
 type RSSItem = {

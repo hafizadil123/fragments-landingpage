@@ -266,7 +266,7 @@ export default function PremiumHero3D() {
     <section
       ref={heroRef}
       id="hero"
-      className="relative overflow-hidden pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-24"
+      className="relative overflow-hidden pt-20 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-24"
       onMouseMove={handleMouseMove}
     >
       {/* Rich deep dark background with aurora glows */}
