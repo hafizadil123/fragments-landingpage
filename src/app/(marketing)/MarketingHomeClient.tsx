@@ -2,9 +2,9 @@
 
 import { useEffect } from "react";
 import { config } from "@fortawesome/fontawesome-svg-core";
-import Hero3D from "../components/landing/Hero3D";
+import PremiumHero3D from "../components/landing/PremiumHero3D";
 import TrustStrip from "../components/landing/TrustStrip";
-import TrendingTrailsSection from "../components/landing/TrendingTrailsSection";
+import EnhancedTrendingSection from "../components/landing/EnhancedTrendingSection";
 import DemoVideoSection from "../components/landing/DemoVideoSection";
 import WorkflowSection from "../components/landing/WorkflowSection";
 import FeaturesSection from "../components/landing/FeaturesSection";
@@ -31,9 +31,9 @@ export default function MarketingHomeClient() {
 
   return (
     <>
-      <Hero3D />
+      <PremiumHero3D />
       <TrustStrip />
-      <TrendingTrailsSection />
+      <EnhancedTrendingSection />
       <WorkflowSection />
       <DemoVideoSection />
       <FeaturesSection />
