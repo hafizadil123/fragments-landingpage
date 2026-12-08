@@ -266,7 +266,7 @@ export default function PremiumHero3D() {
     <section
       ref={heroRef}
       id="hero"
-      className="relative overflow-hidden min-h-screen flex items-center"
+      className="relative overflow-hidden pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-24"
       onMouseMove={handleMouseMove}
     >
       {/* Rich deep dark background with aurora glows */}
@@ -275,7 +275,7 @@ export default function PremiumHero3D() {
       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent" />
       <div className="absolute inset-0 opacity-[0.04] [background-image:url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNIDQwIDAgTCAwIDAgMCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyaWQpIi8+PC9zdmc+')]" />
       
-      <div className="relative frag-container grid items-center gap-12 py-20 lg:grid-cols-2 lg:gap-20 lg:py-24 z-10">
+      <div className="relative frag-container grid items-center gap-8 lg:grid-cols-2 lg:gap-16 z-10">
         {/* Left: Text Content */}
         <motion.div
           style={{ opacity, y }}
@@ -286,12 +286,12 @@ export default function PremiumHero3D() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <h1 className="text-6xl font-extrabold tracking-tight sm:text-7xl lg:text-8xl">
+            <h1 className="text-5xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl">
               <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-400 via-blue-500 to-purple-500 animate-gradient">
                 Fragments
               </span>
             </h1>
-            <p className="mt-3 text-sm font-semibold uppercase tracking-[0.25em] text-teal-400/90">
+            <p className="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-teal-400/90">
               by FragmentTrails
             </p>
           </motion.div>
@@ -300,7 +300,7 @@ export default function PremiumHero3D() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="mt-8 max-w-[22ch] text-balance text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl leading-tight"
+            className="mt-6 sm:mt-8 max-w-[22ch] text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl leading-tight"
           >
             Classroom discussion that stays{" "}
             <span className="text-teal-400">rigorous</span>
@@ -310,7 +310,7 @@ export default function PremiumHero3D() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="mt-6 max-w-[40rem] text-xl font-medium leading-relaxed text-slate-200"
+            className="mt-4 sm:mt-6 max-w-[40rem] text-lg sm:text-xl font-medium leading-relaxed text-slate-200"
           >
             AI-moderated fragment trails—evidence, counterpoints, and quality
             review without social-feed chaos.
@@ -320,18 +320,18 @@ export default function PremiumHero3D() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.8 }}
-            className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center"
+            className="mt-6 sm:mt-8 flex flex-col gap-3 sm:flex-row sm:items-center"
           >
             <Link
               href={`${frontendAppBaseUrl}/auth/register`}
-              className="group relative inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white overflow-hidden rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 shadow-2xl shadow-teal-500/50 transition-all duration-300 hover:scale-105 hover:shadow-teal-500/70"
+              className="group relative inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-bold text-white overflow-hidden rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 shadow-2xl shadow-teal-500/50 transition-all duration-300 hover:scale-105 hover:shadow-teal-500/70"
             >
               <span className="relative z-10">Get started</span>
               <div className="absolute inset-0 bg-gradient-to-r from-teal-400 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </Link>
             <a
               href="#trending"
-              className="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-teal-400 border-2 border-teal-400/50 rounded-xl backdrop-blur-sm bg-white/5 hover:bg-white/10 hover:border-teal-400 transition-all duration-300"
+              className="inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-bold text-teal-400 border-2 border-teal-400/50 rounded-xl backdrop-blur-sm bg-white/5 hover:bg-white/10 hover:border-teal-400 transition-all duration-300"
             >
               Explore trending trails
             </a>
@@ -342,19 +342,21 @@ export default function PremiumHero3D() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 1.2 }}
-            className="mt-12 flex flex-wrap items-center gap-6 text-base font-semibold"
+            className="mt-8 sm:mt-10 flex flex-wrap items-center gap-3 sm:gap-4 text-sm sm:text-base font-semibold"
           >
-            <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300">
-              <FontAwesomeIcon icon={faShieldHalved} className="h-5 w-5" />
-              AI integrity screening
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300">
+              <FontAwesomeIcon icon={faShieldHalved} className="h-4 w-4" />
+              <span className="hidden sm:inline">AI integrity screening</span>
+              <span className="sm:hidden">AI screening</span>
             </span>
-            <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-300">
-              <FontAwesomeIcon icon={faUserCheck} className="h-5 w-5" />
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-300">
+              <FontAwesomeIcon icon={faUserCheck} className="h-4 w-4" />
               Human review
             </span>
-            <span className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300">
-              <FontAwesomeIcon icon={faRoute} className="h-5 w-5" />
-              Evidence-based trails
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300">
+              <FontAwesomeIcon icon={faRoute} className="h-4 w-4" />
+              <span className="hidden sm:inline">Evidence-based trails</span>
+              <span className="sm:hidden">Evidence trails</span>
             </span>
           </motion.div>
         </motion.div>
@@ -365,12 +367,12 @@ export default function PremiumHero3D() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, delay: 0.4 }}
           style={{ scale }}
-          className="relative h-[500px] lg:h-[600px] order-first lg:order-last"
+          className="relative h-[400px] sm:h-[500px] lg:h-[550px] order-first lg:order-last"
         >
-          {!reducedMotion && (
-            <div className="relative h-full w-full">
+          {!reducedMotion ? (
+            <div className="relative h-full w-full" style={{ visibility: 'visible', position: 'relative' }}>
               <Suspense fallback={
-                <div className="flex items-center justify-center h-full">
+                <div className="flex items-center justify-center h-full bg-gradient-to-br from-slate-800/50 to-blue-900/30 rounded-2xl border border-slate-700/50">
                   <div className="text-center">
                     <div className="inline-block h-12 w-12 animate-spin rounded-full border-4 border-solid border-teal-400 border-r-transparent mb-4"></div>
                     <p className="text-sm text-slate-400">Loading 3D visualization...</p>
@@ -382,21 +384,21 @@ export default function PremiumHero3D() {
                   gl={{ 
                     antialias: true, 
                     alpha: true,
-                    powerPreference: "high-performance"
+                    powerPreference: "high-performance",
+                    preserveDrawingBuffer: true
                   }}
+                  style={{ display: 'block' }}
                 >
                   <Scene3D mouseX={smoothMouseX} mouseY={smoothMouseY} />
                 </Canvas>
               </Suspense>
             </div>
-          )}
-          
-          {reducedMotion && (
+          ) : (
             <div className="relative h-full rounded-2xl overflow-hidden border border-slate-700/50 bg-gradient-to-br from-slate-800/50 to-blue-900/30 backdrop-blur-sm flex items-center justify-center">
               <div className="text-center px-8">
-                <FontAwesomeIcon icon={faRoute} className="h-20 w-20 text-teal-400 mb-6" />
-                <p className="text-2xl font-semibold text-white mb-3">Fragment Trail Network</p>
-                <p className="text-base text-slate-400">Connected reasoning chains</p>
+                <FontAwesomeIcon icon={faRoute} className="h-16 w-16 sm:h-20 sm:w-20 text-teal-400 mb-6" />
+                <p className="text-xl sm:text-2xl font-semibold text-white mb-3">Fragment Trail Network</p>
+                <p className="text-sm sm:text-base text-slate-400">Connected reasoning chains</p>
               </div>
             </div>
           )}

@@ -70,9 +70,15 @@ export default function AnimateOnScroll({
 
     let showTimer: number | undefined;
 
+    // Safety: if IntersectionObserver doesn't fire within 2s, show anyway
+    const safetyTimer = window.setTimeout(() => {
+      setOn(true);
+    }, 2000);
+
     const obs = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
+          window.clearTimeout(safetyTimer);
           showTimer = window.setTimeout(() => {
             setOn(true);
             if (once) obs.disconnect();
@@ -88,6 +94,7 @@ export default function AnimateOnScroll({
     obs.observe(el);
     return () => {
       obs.disconnect();
+      window.clearTimeout(safetyTimer);
       if (showTimer) window.clearTimeout(showTimer);
     };
   }, [delayMs, once, rootMargin, threshold]);

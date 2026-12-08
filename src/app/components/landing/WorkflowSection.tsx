@@ -25,13 +25,13 @@ export default function WorkflowSection() {
   return (
     <section
       id="workflow"
-      className="border-y border-slate-200/60 bg-white py-16 sm:py-20 lg:py-24"
+      className="border-y border-slate-800/60 bg-slate-950 py-16 sm:py-20 lg:py-24"
     >
       <div className="frag-container">
         <AnimateOnScroll className="max-w-2xl">
-          <p className="frag-eyebrow">Workflow</p>
-          <h2 className="frag-title mt-2">How it works</h2>
-          <p className="frag-lead">
+          <p className="text-sm font-bold uppercase tracking-widest text-teal-400">Workflow</p>
+          <h2 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">How it works</h2>
+          <p className="mt-4 text-lg font-medium leading-relaxed text-slate-300">
             Four steps from opening fragment to recognized facilitation—with
             quality checks built in.
           </p>
@@ -39,19 +39,19 @@ export default function WorkflowSection() {
 
         <ol className="relative mx-auto mt-12 max-w-lg space-y-10 md:hidden">
           <span
-            className="absolute left-[1.4375rem] top-6 bottom-6 w-px bg-slate-200"
+            className="absolute left-[1.4375rem] top-6 bottom-6 w-px bg-slate-700"
             aria-hidden
           />
           {steps.map((step, i) => (
             <li key={step.title} className="relative flex gap-5 pl-1">
-              <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-secondary text-base font-bold text-white ring-4 ring-white">
+              <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-cyan-600 text-base font-bold text-white ring-4 ring-slate-950">
                 {i + 1}
               </div>
               <div className="min-w-0 pt-1">
-                <h3 className="text-base font-semibold text-secondary">
+                <h3 className="text-base font-semibold text-white">
                   {step.title}
                 </h3>
-                <p className="mt-1.5 text-sm font-medium leading-relaxed text-textMuted">
+                <p className="mt-1.5 text-sm font-medium leading-relaxed text-slate-300">
                   {step.body}
                 </p>
               </div>
@@ -61,7 +61,7 @@ export default function WorkflowSection() {
 
         <div className="relative mx-auto mt-14 hidden w-full max-w-6xl md:block">
           <div
-            className="pointer-events-none absolute left-[12.5%] right-[12.5%] top-7 h-px bg-slate-200"
+            className="pointer-events-none absolute left-[12.5%] right-[12.5%] top-7 h-px bg-gradient-to-r from-transparent via-teal-500/50 to-transparent"
             aria-hidden
           />
           <ol className="relative grid grid-cols-4 gap-4 lg:gap-6">
@@ -70,13 +70,13 @@ export default function WorkflowSection() {
                 key={step.title}
                 className="flex flex-col items-center px-1 text-center"
               >
-                <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-secondary text-lg font-bold text-white ring-[5px] ring-white">
+                <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-cyan-600 text-lg font-bold text-white ring-[5px] ring-slate-950 shadow-lg shadow-teal-500/30">
                   {i + 1}
                 </div>
-                <h3 className="mt-6 text-sm font-semibold leading-snug text-secondary sm:text-base">
+                <h3 className="mt-6 text-sm font-semibold leading-snug text-white sm:text-base">
                   {step.title}
                 </h3>
-                <p className="mt-1.5 text-sm font-medium leading-relaxed text-textMuted">
+                <p className="mt-1.5 text-sm font-medium leading-relaxed text-slate-300">
                   {step.body}
                 </p>
               </li>
