@@ -74,7 +74,7 @@ export default async function ExplorePage() {
           </h2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {recentTopics.map((topic) => {
-              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string };
+              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string; description?: string };
               return (
                 <Link
                   key={topic.id}

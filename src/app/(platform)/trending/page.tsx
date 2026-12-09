@@ -37,7 +37,7 @@ export default async function TrendingPage() {
           </h2>
           <div className="space-y-3">
             {topTopics.map((topic, idx) => {
-              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string };
+              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string; description?: string };
               return (
                 <Link
                   key={topic.id}
@@ -84,7 +84,7 @@ export default async function TrendingPage() {
           </h2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {topics.map((topic) => {
-              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string };
+              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string; description?: string };
               return (
                 <Link
                   key={topic.id}
