@@ -34,7 +34,13 @@ export default function TopicPageClient({ topic, relatedTopics = [] }: TopicPage
   };
 
   const formatDate = (dateString?: string) => {
-    if (!dateString) return "Recently";
+    if (!dateString) {
+      return new Date().toLocaleDateString("en-US", { 
+        month: "short", 
+        day: "numeric",
+        year: "numeric" 
+      });
+    }
     try {
       return new Date(dateString).toLocaleDateString("en-US", { 
         month: "short", 
@@ -42,7 +48,11 @@ export default function TopicPageClient({ topic, relatedTopics = [] }: TopicPage
         year: "numeric" 
       });
     } catch {
-      return "Recently";
+      return new Date().toLocaleDateString("en-US", { 
+        month: "short", 
+        day: "numeric",
+        year: "numeric" 
+      });
     }
   };
 
