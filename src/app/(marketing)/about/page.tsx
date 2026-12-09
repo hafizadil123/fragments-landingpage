@@ -81,16 +81,12 @@ export default function AboutPage() {
           availableLanguage: "English",
         }}
       />
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-10 sm:py-14">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
-          aria-hidden
-        />
-        <div className="relative frag-container">
-          <div className="max-w-lg">
-            <p className="frag-hero-eyebrow">About us</p>
-            <h1 className="frag-hero-h1 mt-1.5">About FragmentTrails</h1>
-            <p className="frag-hero-lead max-w-none">
+      <section className="bg-white py-16 sm:py-20 border-b border-slate-200">
+        <div className="frag-container">
+          <div className="max-w-3xl">
+            <span className="inline-block text-xs font-semibold uppercase tracking-wide text-teal-600 mb-3">About us</span>
+            <h1 className="text-4xl sm:text-5xl font-serif font-bold text-slate-900 mb-6">About FragmentTrails</h1>
+            <p className="text-xl leading-relaxed text-slate-600">
               A structured discussion platform enabling scholarship committees, educators, and institutions to conduct fair, evidence-based evaluations through academic discourse.
             </p>
           </div>
