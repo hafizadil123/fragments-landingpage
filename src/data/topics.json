@@ -1,218 +1,230 @@
 [
   {
     "id": "seed-climate-policy-2024",
+    "slug": "global-climate-policy-negotiations",
     "title": "Global climate policy negotiations",
     "category": "Science",
-    "content": "How should nations balance economic development with climate commitments? What evidence supports different approaches to carbon reduction targets?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
+    "content": "International climate negotiations face the challenge of balancing economic development with emissions reductions. Recent COP agreements have emphasized nationally determined contributions (NDCs), carbon pricing mechanisms, and climate finance for developing nations. Key questions center on enforcement mechanisms, equity in burden-sharing, and the role of emerging technologies in meeting Paris Agreement targets.",
+    "description": "Examining how nations balance economic development with climate commitments through international agreements and carbon reduction strategies.",
+    "sources": ["https://trends.google.com/trends/"],
     "trendingScore": 85,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "climate",
-      "policy",
-      "carbon",
-      "environment"
-    ],
-    "slug": "global-climate-policy-negotiations"
+    "keywords": ["climate", "policy", "carbon", "environment"],
+    "questions": [
+      "How effective are carbon pricing mechanisms in reducing emissions compared to regulatory mandates?",
+      "What evidence supports the equity of burden-sharing between developed and developing nations?",
+      "How can international agreements ensure compliance without infringing on national sovereignty?",
+      "What role do emerging carbon capture technologies play in feasibility of net-zero targets?",
+      "How do climate policies balance immediate economic impacts with long-term environmental benefits?"
+    ]
   },
   {
     "id": "seed-ai-education-2024",
+    "slug": "ai-integration-in-education",
     "title": "AI integration in education",
     "category": "Technology",
-    "content": "What role should artificial intelligence play in K-12 and higher education? How can we assess both the learning benefits and potential drawbacks?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
+    "content": "Artificial intelligence is transforming educational delivery through personalized learning pathways, automated grading, and intelligent tutoring systems. Schools face decisions about appropriate AI use in assessment, concerns about algorithmic bias in adaptive learning, and questions about how AI tools affect critical thinking development. Research examines both learning outcomes and equity implications of AI-driven education.",
+    "description": "Exploring the role of AI in K-12 and higher education, from personalized learning to concerns about critical thinking and assessment integrity.",
+    "sources": ["https://trends.google.com/trends/"],
     "trendingScore": 92,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "ai",
-      "education",
-      "technology",
-      "learning"
-    ],
-    "slug": "ai-integration-in-education"
+    "keywords": ["ai", "education", "technology", "learning"],
+    "questions": [
+      "What evidence shows that AI-powered personalized learning improves student outcomes compared to traditional instruction?",
+      "How can educators assess student work authentically when AI tools can generate essays and solutions?",
+      "What safeguards prevent algorithmic bias in adaptive learning systems from reinforcing achievement gaps?",
+      "How does reliance on AI tutoring systems affect students' development of independent problem-solving skills?",
+      "What policies should govern student data collection and use in AI-powered educational platforms?"
+    ]
   },
   {
     "id": "seed-renewable-energy-2024",
+    "slug": "renewable-energy-infrastructure-development",
     "title": "Renewable energy infrastructure development",
     "category": "Science",
-    "content": "What are the technical, economic, and policy challenges in transitioning to renewable energy at scale? What evidence do we have about feasibility timelines?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
+    "content": "Transitioning to renewable energy requires massive infrastructure investment in solar, wind, and battery storage systems. Technical challenges include grid stability with intermittent sources, energy storage at scale, and transmission infrastructure to connect renewable generation to demand centers. Economic analyses weigh upfront costs against long-term savings and externalities, while policy debates address subsidies, permitting, and land use.",
+    "description": "Analyzing the technical, economic, and policy challenges in scaling renewable energy infrastructure for a sustainable transition.",
+    "sources": ["https://trends.google.com/trends/"],
     "trendingScore": 78,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "renewable",
-      "energy",
-      "infrastructure",
-      "sustainability"
-    ],
-    "slug": "renewable-energy-infrastructure-development"
-  },
-  {
-    "id": "seed-quantum-computing-2024",
-    "title": "Advances in quantum computing",
-    "category": "Technology",
-    "content": "How might quantum computing breakthroughs affect cryptography, drug discovery, and materials science? What evidence supports current projections?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 71,
-    "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "quantum",
-      "computing",
-      "technology",
-      "science"
-    ],
-    "slug": "advances-in-quantum-computing"
+    "keywords": ["renewable", "energy", "infrastructure", "sustainability"],
+    "questions": [
+      "What technical solutions address grid stability challenges from intermittent renewable energy sources?",
+      "How do lifecycle costs of renewable infrastructure compare to fossil fuel alternatives when including externalities?",
+      "What evidence supports feasibility timelines for achieving 100% renewable energy in various regions?",
+      "How can transmission infrastructure development balance renewable energy access with land use and environmental concerns?",
+      "What role should government subsidies play in accelerating renewable energy deployment compared to market mechanisms?"
+    ]
   },
   {
     "id": "seed-public-health-2024",
+    "slug": "public-health-system-resilience",
     "title": "Public health system resilience",
     "category": "Science",
-    "content": "What lessons from recent global health challenges should inform public health infrastructure? How do we weigh preparedness costs against pandemic risks?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 68,
+    "content": "Recent pandemics have exposed weaknesses in public health infrastructure, from supply chain vulnerabilities to data systems and workforce capacity. Building resilient systems requires investment in surveillance, stockpiles, and surge capacity while maintaining cost-effectiveness during non-emergency periods. Policy debates address centralization versus local control, public-private partnerships, and balancing preparedness with other healthcare priorities.",
+    "description": "Examining how to strengthen public health systems to respond effectively to pandemics and emerging health threats.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 81,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "health",
-      "public",
-      "pandemic",
-      "medicine"
-    ],
-    "slug": "public-health-system-resilience"
+    "keywords": ["public health", "pandemic", "healthcare", "resilience"],
+    "questions": [
+      "What evidence shows which surveillance and early warning systems most effectively detect emerging disease threats?",
+      "How can public health systems maintain surge capacity cost-effectively during non-emergency periods?",
+      "What governance structures best balance federal coordination with local public health autonomy?",
+      "How do different countries' approaches to public-private partnerships in healthcare affect pandemic response?",
+      "What criteria should guide resource allocation between pandemic preparedness and other public health priorities?"
+    ]
   },
   {
-    "id": "seed-labor-market-2024",
+    "id": "seed-labor-automation-2024",
+    "slug": "labor-market-shifts-and-automation",
     "title": "Labor market shifts and automation",
     "category": "Economics",
-    "content": "How are automation and remote work reshaping labor markets? What evidence exists about retraining effectiveness and wage dynamics?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 64,
+    "content": "Automation and AI are reshaping labor markets, displacing some jobs while creating others and changing skill requirements across industries. Research examines which occupations face highest displacement risk, what retraining pathways prove effective, and how labor markets can facilitate transitions. Policy discussions address education reform, social safety nets, and whether technological change necessarily increases inequality.",
+    "description": "Investigating how automation reshapes employment, which workers face displacement, and what policies can support workforce transitions.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 74,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "labor",
-      "automation",
-      "economy",
-      "work"
-    ],
-    "slug": "labor-market-shifts-and-automation"
+    "keywords": ["automation", "labor", "employment", "ai"],
+    "questions": [
+      "What evidence predicts which occupations face highest risk of automation displacement in the next decade?",
+      "How effective are retraining programs in helping displaced workers transition to new careers?",
+      "What policies can ensure productivity gains from automation benefit workers as well as capital owners?",
+      "How do labor market institutions need to adapt when traditional employment gives way to gig work?",
+      "What role should universal basic income play in addressing potential technological unemployment?"
+    ]
   },
   {
-    "id": "seed-space-exploration-2024",
-    "title": "Commercial space exploration milestones",
-    "category": "Science",
-    "content": "What are the scientific, economic, and ethical implications of commercial space ventures? How should we evaluate public vs. private space investment?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 59,
-    "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "space",
-      "exploration",
-      "science",
-      "technology"
-    ],
-    "slug": "commercial-space-exploration-milestones"
-  },
-  {
-    "id": "seed-data-privacy-2024",
-    "title": "Data privacy regulation debates",
+    "id": "seed-quantum-computing-2024",
+    "slug": "advances-in-quantum-computing",
+    "title": "Advances in quantum computing",
     "category": "Technology",
-    "content": "How should societies balance data privacy protections with innovation and security needs? What evidence guides effective privacy regulation?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 73,
+    "content": "Quantum computing promises to solve problems intractable for classical computers, with applications in cryptography, drug discovery, and optimization. Recent progress in error correction and qubit stability moves the field closer to practical quantum advantage. Research focuses on which problem classes will see earliest breakthroughs, how to program quantum algorithms, and security implications of cryptography-breaking capabilities.",
+    "description": "Exploring quantum computing breakthroughs, potential applications, and implications for cybersecurity and scientific research.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 69,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "privacy",
-      "data",
-      "regulation",
-      "policy"
-    ],
-    "slug": "data-privacy-regulation-debates"
+    "keywords": ["quantum", "computing", "technology", "cryptography"],
+    "questions": [
+      "Which scientific or industrial problems are most likely to achieve quantum advantage in the near term?",
+      "How should governments and organizations prepare for quantum computers' ability to break current encryption?",
+      "What evidence supports commercial viability timelines for quantum computing applications?",
+      "How do different quantum computing architectures (superconducting, trapped ion, photonic) compare in scalability?",
+      "What ethical frameworks should guide quantum computing development given its dual-use potential?"
+    ]
   },
   {
-    "id": "seed-biodiversity-2024",
-    "title": "Biodiversity conservation strategies",
+    "id": "seed-social-media-2024",
+    "slug": "social-media-and-mental-health",
+    "title": "Social media and mental health",
+    "category": "Current Events",
+    "content": "Research increasingly links social media use to mental health outcomes, particularly among adolescents. Studies examine dose-response relationships, mechanisms like social comparison and sleep disruption, and whether platforms amplify pre-existing vulnerabilities. Policy debates address platform design changes, age restrictions, and parental controls versus free expression. Evidence distinguishes correlation from causation and identifies which features prove most harmful.",
+    "description": "Examining the relationship between social media use and mental health outcomes, especially in young people.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 88,
+    "timestamp": "2024-12-01T00:00:00.000Z",
+    "keywords": ["social media", "mental health", "adolescents", "wellbeing"],
+    "questions": [
+      "What evidence distinguishes correlation from causation in links between social media use and depression?",
+      "Which platform features (infinite scroll, likes, notifications) most strongly affect mental health outcomes?",
+      "How do effects of social media use vary by age, gender, and baseline mental health status?",
+      "What interventions (time limits, design changes, media literacy) show promise in reducing negative impacts?",
+      "How should policymakers balance mental health concerns with freedom of expression and economic interests?"
+    ]
+  },
+  {
+    "id": "seed-urban-housing-2024",
+    "slug": "urban-housing-affordability",
+    "title": "Urban housing affordability",
+    "category": "Economics",
+    "content": "Housing costs in major cities have outpaced income growth, raising questions about affordability, displacement, and economic mobility. Research examines supply constraints from zoning, the role of investors and short-term rentals, and effectiveness of policies like rent control and inclusionary zoning. Debates center on whether supply-side reforms or demand-side interventions better address affordability while considering effects on development, neighborhood character, and displacement.",
+    "description": "Analyzing causes of urban housing crises and evaluating policy solutions from zoning reform to rent control.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 76,
+    "timestamp": "2024-12-01T00:00:00.000Z",
+    "keywords": ["housing", "affordability", "urban", "zoning"],
+    "questions": [
+      "What evidence shows how restrictive zoning regulations affect housing supply and prices in urban areas?",
+      "How do rent control policies affect housing availability, maintenance, and long-term affordability?",
+      "What role do institutional investors and short-term rentals play in driving housing cost increases?",
+      "How can cities increase housing supply while preventing displacement of existing low-income residents?",
+      "Which housing policy interventions show best evidence of improving affordability without negative side effects?"
+    ]
+  },
+  {
+    "id": "seed-misinformation-2024",
+    "slug": "combating-online-misinformation",
+    "title": "Combating online misinformation",
+    "category": "Current Events",
+    "content": "The spread of misinformation and disinformation online poses challenges to public discourse, elections, and public health. Research examines how false information spreads faster than corrections, why people believe and share misinformation, and effectiveness of interventions like fact-checking, media literacy, and platform policies. Debates weigh content moderation against free speech, consider algorithmic amplification, and assess whether solutions should focus on sources or receivers of misinformation.",
+    "description": "Exploring strategies to combat online misinformation while balancing free expression and platform responsibility.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 83,
+    "timestamp": "2024-12-01T00:00:00.000Z",
+    "keywords": ["misinformation", "social media", "fact-checking", "media literacy"],
+    "questions": [
+      "What evidence shows which interventions (fact-checking, warning labels, media literacy) most effectively reduce misinformation spread?",
+      "How do platform algorithms amplify or moderate the spread of false information?",
+      "What policies best balance content moderation for misinformation with free speech concerns?",
+      "Why do people continue to believe misinformation even after encountering corrections?",
+      "How effective are media literacy programs in building resilience to misinformation across different age groups?"
+    ]
+  },
+  {
+    "id": "seed-plastic-pollution-2024",
+    "slug": "ocean-plastic-pollution",
+    "title": "Ocean plastic pollution",
     "category": "Science",
-    "content": "What approaches to biodiversity conservation show the most promise? How do we assess trade-offs between conservation, agriculture, and development?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 55,
+    "content": "Plastic accumulation in oceans threatens marine ecosystems through entanglement, ingestion, and chemical leaching. Research tracks sources from land-based runoff to fishing gear, documents ecological impacts, and assesses cleanup technologies. Policy approaches include bans on single-use plastics, extended producer responsibility, and investment in alternatives. Debates address whether solutions should prioritize prevention, cleanup, or material substitution, and how to achieve international cooperation on ocean pollution.",
+    "description": "Examining sources and impacts of ocean plastic pollution and evaluating prevention and cleanup strategies.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 72,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "biodiversity",
-      "conservation",
-      "environment",
-      "ecology"
-    ],
-    "slug": "biodiversity-conservation-strategies"
+    "keywords": ["plastic", "pollution", "ocean", "environment"],
+    "questions": [
+      "What evidence shows which sources contribute most to ocean plastic accumulation?",
+      "How effective are cleanup technologies compared to prevention strategies in reducing ocean plastic?",
+      "What policy instruments (bans, taxes, producer responsibility) show most promise for reducing plastic waste?",
+      "How do microplastics affect marine food webs and what are implications for human health?",
+      "What international governance mechanisms can address ocean plastic pollution given its transboundary nature?"
+    ]
   },
   {
-    "id": "seed-education-equity-2024",
-    "title": "Educational equity and access",
-    "category": "Education",
-    "content": "What interventions have proven effective in reducing educational achievement gaps? What evidence supports different approaches to equitable access?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 67,
-    "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "education",
-      "equity",
-      "access",
-      "policy"
-    ],
-    "slug": "educational-equity-and-access"
-  },
-  {
-    "id": "seed-cybersecurity-2024",
-    "title": "Cybersecurity threats and defenses",
-    "category": "Technology",
-    "content": "How are cybersecurity threats evolving, and what defensive strategies show the most promise? What evidence guides investment in security infrastructure?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
+    "id": "seed-nuclear-energy-2024",
+    "slug": "nuclear-energy-climate-solution",
+    "title": "Nuclear energy as climate solution",
+    "category": "Science",
+    "content": "Nuclear power offers carbon-free baseload electricity but faces challenges around safety, waste, costs, and public acceptance. New reactor designs promise enhanced safety and reduced waste, while small modular reactors aim for lower costs and faster deployment. Debates weigh nuclear's role in decarbonization against renewables and storage, consider whether new nuclear can be cost-competitive, and address waste management and proliferation risks. Evidence from France, Germany, and other countries informs policy choices.",
+    "description": "Weighing nuclear power's potential in climate mitigation against safety, economic, and waste management concerns.",
+    "sources": ["https://trends.google.com/trends/"],
     "trendingScore": 70,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "cybersecurity",
-      "security",
-      "technology",
-      "threats"
-    ],
-    "slug": "cybersecurity-threats-and-defenses"
+    "keywords": ["nuclear", "energy", "climate", "clean"],
+    "questions": [
+      "How do lifecycle costs and carbon emissions of nuclear power compare to renewable alternatives?",
+      "What evidence shows whether new reactor designs (Gen IV, SMRs) address safety and cost concerns?",
+      "How should societies weigh nuclear's low-carbon benefits against long-term waste storage challenges?",
+      "What lessons do different countries' experiences (France, Germany, US) offer for nuclear energy policy?",
+      "How can nuclear power contribute to grid stability and baseload needs in a renewable-dominated system?"
+    ]
   },
   {
-    "id": "seed-urban-planning-2024",
-    "title": "Sustainable urban development",
-    "category": "Current Events",
-    "content": "What urban planning approaches best balance density, sustainability, and livability? How do we assess long-term outcomes of different development models?",
-    "sources": [
-      "https://trends.google.com/trends/"
-    ],
-    "trendingScore": 52,
+    "id": "seed-gene-editing-2024",
+    "slug": "crispr-gene-editing-ethics",
+    "title": "CRISPR gene editing ethics",
+    "category": "Science",
+    "content": "CRISPR technology enables precise gene editing with applications from disease treatment to agriculture, but raises profound ethical questions. Medical uses range from treating genetic diseases to potential human enhancement, while agricultural applications promise improved crops but face GMO concerns. Debates address germline editing that affects future generations, accessibility and justice in medical applications, unintended consequences, and appropriate governance. International differences in regulation create challenges for research and clinical applications.",
+    "description": "Examining ethical, social, and governance challenges arising from CRISPR gene editing capabilities.",
+    "sources": ["https://trends.google.com/trends/"],
+    "trendingScore": 67,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": [
-      "urban",
-      "planning",
-      "sustainability",
-      "development"
-    ],
-    "slug": "sustainable-urban-development"
+    "keywords": ["CRISPR", "gene editing", "ethics", "biotechnology"],
+    "questions": [
+      "What ethical frameworks should guide decisions about germline editing that affects future generations?",
+      "How can societies ensure equitable access to gene therapies rather than reinforcing existing inequalities?",
+      "What governance mechanisms can effectively oversee gene editing research across different countries?",
+      "How should risks of unintended consequences be weighed against potential benefits of gene editing?",
+      "Where should lines be drawn between treating disease, preventing disability, and human enhancement?"
+    ]
   }
 ]
