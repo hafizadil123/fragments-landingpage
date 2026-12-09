@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import PageHeader from "@/app/components/ui/PageHeader";
 import Card from "@/app/components/ui/Card";
 import Section from "@/app/components/ui/Section";
 import Button from "@/app/components/ui/Button";

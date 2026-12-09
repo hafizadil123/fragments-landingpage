@@ -30,7 +30,7 @@ export default function MarketingHomeClient() {
           title: t.title,
           url: t.slug ? `/topic/${t.slug}` : '#',
         }));
-        setPopularTopics(topics.filter((topic) => topic.url !== '#'));
+        setPopularTopics(topics.filter((topic: PopularTopic) => topic.url !== '#'));
       })
       .catch(() => {
         // Fallback to empty
