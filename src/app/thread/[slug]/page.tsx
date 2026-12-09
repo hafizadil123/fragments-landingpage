@@ -244,17 +244,17 @@ export default async function ThreadPage({ params }: ThreadPageProps) {
         <ThinPageNotice variant="sample" />
         {/* Breadcrumb Navigation */}
         <nav className="flex items-center space-x-2 text-sm text-gray-600 mb-6">
-          <Link href="/" className="hover:text-blue-600">Home</Link>
+          <Link href="/" className="hover:text-teal-600">Home</Link>
           <span>/</span>
           {thread.category && (
             <>
-              <Link href={`/category/${thread.category}`} className="hover:text-blue-600 capitalize">
+              <Link href={`/category/${thread.category}`} className="hover:text-teal-600 capitalize">
                 {thread.category.replace("-", " ")}
               </Link>
               <span>/</span>
             </>
           )}
-          <Link href={`/topic/${thread.topicSlug}`} className="hover:text-blue-600">
+          <Link href={`/topic/${thread.topicSlug}`} className="hover:text-teal-600">
             {thread.topicTitle}
           </Link>
           <span>/</span>
@@ -338,8 +338,8 @@ export default async function ThreadPage({ params }: ThreadPageProps) {
                   />
                   <div className="mt-4 flex items-center space-x-4 text-sm text-gray-600">
                     <span>↑ {reply.upvoteCount} upvotes</span>
-                    <button className="hover:text-blue-600">Reply</button>
-                    <button className="hover:text-blue-600">Share</button>
+                    <button className="hover:text-teal-600">Reply</button>
+                    <button className="hover:text-teal-600">Share</button>
                   </div>
                 </div>
               </div>
@@ -355,7 +355,7 @@ export default async function ThreadPage({ params }: ThreadPageProps) {
             placeholder="Share your knowledge and contribute to the discussion..."
           />
           <div className="mt-4 flex justify-end">
-            <button className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors" aria-label="Submit your reply">
+            <button className="px-6 py-3 bg-teal-600 text-white rounded-lg hover:bg-teal-700 transition-colors" aria-label="Submit your reply">
               Submit Reply
             </button>
           </div>

@@ -30,7 +30,7 @@ export default function ScholarshipApplicationProcess() {
 
       <h2 className="text-2xl font-bold text-secondary">Technology in Application Processes</h2>
       <p>
-        Application management systems have transformed how scholarship programs collect and process applications. These systems enable online applications, document upload, recommendation submission, and application tracking in integrated platforms. They reduce administrative burden, improve data quality, and provide better candidate experience. Systems like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> can integrate applications with selection processes, creating seamless workflows from application through evaluation.
+        Application management systems have transformed how scholarship programs collect and process applications. These systems enable online applications, document upload, recommendation submission, and application tracking in integrated platforms. They reduce administrative burden, improve data quality, and provide better candidate experience. Systems like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> can integrate applications with selection processes, creating seamless workflows from application through evaluation.
       </p>
       <p>
         Online applications provide convenience and accessibility for candidates. They can be completed from anywhere, allow saving progress, and provide immediate confirmation of submission. Mobile-friendly designs ensure accessibility for candidates who primarily use smartphones. Online systems also facilitate data collection and analysis, enabling programs to track application trends and identify areas for process improvement.

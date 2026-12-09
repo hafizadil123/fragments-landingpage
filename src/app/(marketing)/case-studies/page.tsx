@@ -61,7 +61,7 @@ export default function CaseStudiesPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div
           className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
           aria-hidden
@@ -83,7 +83,7 @@ export default function CaseStudiesPage() {
       <section className="border-b border-slate-200/80 bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-6 text-center">
-            <p className="text-sm font-semibold uppercase tracking-wider text-blue-600">
+            <p className="text-sm font-semibold uppercase tracking-wider text-teal-600">
               Featured Case Study
             </p>
             <h2 className="mt-2 text-2xl font-bold text-secondary sm:text-3xl">
@@ -93,7 +93,7 @@ export default function CaseStudiesPage() {
           <div className="mx-auto max-w-4xl">
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
               <div className="flex items-center gap-4 mb-6">
-                <FontAwesomeIcon icon={faUniversity} className="h-12 w-12 text-blue-600" />
+                <FontAwesomeIcon icon={faUniversity} className="h-12 w-12 text-teal-600" />
                 <div>
                   <h3 className="text-lg font-semibold text-secondary">State University System</h3>
                   <p className="text-sm text-slate-600">Public University System • 50,000+ Students</p>
@@ -210,7 +210,7 @@ export default function CaseStudiesPage() {
 
             {/* International Institution */}
             <div className="rounded-xl border border-slate-200/90 bg-white p-6 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faUniversity} className="h-10 w-10 text-blue-600" />
+              <FontAwesomeIcon icon={faUniversity} className="h-10 w-10 text-teal-600" />
               <h3 className="mt-4 text-lg font-semibold text-secondary">
                 International University Network
               </h3>
@@ -245,7 +245,7 @@ export default function CaseStudiesPage() {
           </p>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-4">
             <div className="text-center">
-              <FontAwesomeIcon icon={faChartLine} className="h-12 w-12 text-blue-600 mx-auto" />
+              <FontAwesomeIcon icon={faChartLine} className="h-12 w-12 text-teal-600 mx-auto" />
               <div className="mt-4 text-3xl font-bold text-secondary">40%</div>
               <p className="mt-2 text-sm font-medium text-slate-600">
                 Average Time Savings
@@ -319,13 +319,13 @@ export default function CaseStudiesPage() {
           <div className="mt-8 flex justify-center gap-4">
             <Link
               href="/contact/"
-              className="rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Contact Sales
             </Link>
             <Link
               href="/solutions/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-blue-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Explore Solutions
             </Link>

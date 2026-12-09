@@ -34,7 +34,7 @@ const useCases = [
 
 export default function PilotVoicesSection() {
   return (
-    <section id="use-cases" className="relative overflow-hidden border-y border-slate-800/60 bg-slate-900 py-16 sm:py-20">
+    <section id="use-cases" className="relative overflow-hidden border-y border-slate-800/60 bg-white py-16 sm:py-20">
       <div className="frag-container">
         <AnimateOnScroll className="max-w-2xl">
           <p className="text-sm font-bold uppercase tracking-widest text-teal-400">Built with educators</p>
@@ -48,7 +48,7 @@ export default function PilotVoicesSection() {
           {useCases.map((useCase, i) => (
             <li key={useCase.title}>
               <AnimateOnScroll delayMs={i * 80}>
-                <article className="h-full rounded-2xl border border-slate-800 bg-slate-950/50 p-6 backdrop-blur-sm transition-all hover:border-teal-500/30 hover:shadow-lg hover:shadow-teal-500/10">
+                <article className="h-full rounded-2xl border border-slate-800 bg-stone-50/50 p-6 backdrop-blur-sm transition-all hover:border-teal-500/30 hover:shadow-lg hover:shadow-teal-500/10">
                   <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500/20 to-cyan-600/20 text-teal-400 ring-1 ring-teal-500/30">
                     <FontAwesomeIcon icon={useCase.icon} className="h-6 w-6" />
                   </div>

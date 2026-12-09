@@ -61,7 +61,7 @@ export default function ResearchPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div
           className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
           aria-hidden
@@ -85,7 +85,7 @@ export default function ResearchPage() {
           <h2 className="frag-title text-center">Research Focus Areas</h2>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-2">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faFileAlt} className="h-10 w-10 text-blue-600" />
+              <FontAwesomeIcon icon={faFileAlt} className="h-10 w-10 text-teal-600" />
               <h3 className="mt-4 text-lg font-semibold text-secondary">
                 Bias Reduction in Assessment
               </h3>
@@ -267,13 +267,13 @@ export default function ResearchPage() {
           <div className="mt-8 flex justify-center gap-4">
             <Link
               href="/contact/"
-              className="rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Contact Research Team
             </Link>
             <Link
               href="/resources/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-blue-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               View Resources
             </Link>

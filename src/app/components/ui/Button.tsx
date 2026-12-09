@@ -19,7 +19,7 @@ export default function Button({
   
   const variantClasses = {
     primary: "bg-teal-600 text-white shadow-lg hover:bg-teal-700 hover:shadow-xl",
-    secondary: "bg-slate-900 text-white shadow-lg hover:bg-slate-800",
+    secondary: "bg-white text-white shadow-lg hover:bg-slate-800",
     outline: "border-2 border-slate-300 bg-white text-slate-900 hover:border-teal-500 hover:bg-slate-50",
   };
 

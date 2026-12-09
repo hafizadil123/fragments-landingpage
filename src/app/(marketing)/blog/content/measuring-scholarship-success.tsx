@@ -39,7 +39,7 @@ export default function MeasuringScholarshipSuccess() {
         Qualitative methods such as interviews and focus groups provide rich insights into recipient experiences and outcomes that quantitative metrics cannot capture. These methods are particularly valuable for understanding how scholarships impact recipients' lives, what challenges they face, and what program elements are most valuable. While qualitative data is more resource-intensive to collect and analyze, it provides depth and context that complement quantitative metrics.
       </p>
       <p>
-        Technology platforms can streamline data collection and management. Systems like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> can provide dashboards that track key metrics, automate survey distribution and reminder systems, and integrate data from multiple sources. Technology reduces administrative burden, improves data quality, and enables more frequent and timely data collection. However, technology should be implemented thoughtfully, with attention to data privacy, security, and user experience.
+        Technology platforms can streamline data collection and management. Systems like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> can provide dashboards that track key metrics, automate survey distribution and reminder systems, and integrate data from multiple sources. Technology reduces administrative burden, improves data quality, and enables more frequent and timely data collection. However, technology should be implemented thoughtfully, with attention to data privacy, security, and user experience.
       </p>
 
       <h2 className="text-2xl font-bold text-secondary">Analyzing and Interpreting Data</h2>

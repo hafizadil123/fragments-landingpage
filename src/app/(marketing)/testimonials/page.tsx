@@ -62,7 +62,7 @@ export default function TestimonialsPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div
           className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
           aria-hidden
@@ -86,12 +86,12 @@ export default function TestimonialsPage() {
           <h2 className="frag-title text-center">University Success Stories</h2>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-2">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faQuoteLeft} className="h-8 w-8 text-blue-600" />
+              <FontAwesomeIcon icon={faQuoteLeft} className="h-8 w-8 text-teal-600" />
               <p className="mt-4 text-base font-medium leading-relaxed text-slate-600">
                 "FragmentTrails transformed our scholarship selection process. We reduced evaluation time by 40% while significantly improving the diversity of our scholarship recipients. The structured evaluation framework gave us confidence that every decision was fair and defensible."
               </p>
               <div className="mt-6 flex items-center gap-4">
-                <FontAwesomeIcon icon={faUniversity} className="h-10 w-10 text-blue-600" />
+                <FontAwesomeIcon icon={faUniversity} className="h-10 w-10 text-teal-600" />
                 <div>
                   <p className="font-semibold text-secondary">Dr. Sarah Chen</p>
                   <p className="text-sm text-slate-600">Director of Scholarships, State University</p>
@@ -197,12 +197,12 @@ export default function TestimonialsPage() {
             </div>
 
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faQuoteLeft} className="h-8 w-8 text-blue-600" />
+              <FontAwesomeIcon icon={faQuoteLeft} className="h-8 w-8 text-teal-600" />
               <p className="mt-4 text-base font-medium leading-relaxed text-slate-600">
                 "Being recognized through FragmentTrails&apos; educator rewards system has been incredibly validating. The platform acknowledges quality teaching through objective metrics, not just popularity. I&apos;ve earned financial rewards while building my reputation as an effective educator."
               </p>
               <div className="mt-6 flex items-center gap-4">
-                <FontAwesomeIcon icon={faGraduationCap} className="h-10 w-10 text-blue-600" />
+                <FontAwesomeIcon icon={faGraduationCap} className="h-10 w-10 text-teal-600" />
                 <div>
                   <p className="font-semibold text-secondary">James Anderson</p>
                   <p className="text-sm text-slate-600">Senior Lecturer, Business School</p>
@@ -227,7 +227,7 @@ export default function TestimonialsPage() {
           </p>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-4">
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600">500+</div>
+              <div className="text-4xl font-bold text-teal-600">500+</div>
               <p className="mt-2 text-sm font-medium text-slate-600">
                 Institutions Served
               </p>
@@ -264,13 +264,13 @@ export default function TestimonialsPage() {
           <div className="mt-8 flex justify-center gap-4">
             <Link
               href="/contact/"
-              className="rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Get Started
             </Link>
             <Link
               href="/case-studies/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-blue-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Read Case Studies
             </Link>

@@ -39,7 +39,7 @@ export default function ScholarshipProgramOptimization() {
         Eligibility screening automation uses technology to efficiently filter applications. Automated screening based on clear criteria reduces manual review burden while ensuring fair treatment of all applicants.
       </p>
       <p>
-        Application management platforms like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> provide tools for efficient application processing, tracking, and communication. Technology enables optimization at scale.
+        Application management platforms like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> provide tools for efficient application processing, tracking, and communication. Technology enables optimization at scale.
       </p>
 
       <h2 className="text-2xl font-bold text-secondary">Selection Process Optimization</h2>

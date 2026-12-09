@@ -25,7 +25,7 @@ export default function WorkflowSection() {
   return (
     <section
       id="workflow"
-      className="border-y border-slate-800/60 bg-slate-950 py-16 sm:py-20 lg:py-24"
+      className="border-y border-slate-800/60 bg-stone-50 py-16 sm:py-20 lg:py-24"
     >
       <div className="frag-container">
         <AnimateOnScroll className="max-w-2xl">

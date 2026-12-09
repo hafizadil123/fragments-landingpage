@@ -24,7 +24,7 @@ const theirs = [
 
 export default function ComparisonSection() {
   return (
-    <section className="border-y border-slate-800/60 bg-slate-950 py-16 sm:py-20 lg:py-24">
+    <section className="border-y border-slate-800/60 bg-stone-50 py-16 sm:py-20 lg:py-24">
       <div className="frag-container">
         <AnimateOnScroll className="max-w-2xl">
           <p className="text-sm font-bold uppercase tracking-widest text-teal-400">Why switch</p>
@@ -39,7 +39,7 @@ export default function ComparisonSection() {
 
         <div className="mx-auto mt-12 grid w-full max-w-5xl gap-8 lg:grid-cols-2 lg:gap-12">
           <AnimateOnScroll>
-            <div className="rounded-2xl border border-teal-500/30 bg-slate-900/50 p-8 backdrop-blur-sm">
+            <div className="rounded-2xl border border-teal-500/30 bg-white/50 p-8 backdrop-blur-sm">
               <p className="text-xs font-bold uppercase tracking-widest text-teal-400">
                 With Fragments
               </p>
@@ -59,7 +59,7 @@ export default function ComparisonSection() {
           </AnimateOnScroll>
 
           <AnimateOnScroll delayMs={100}>
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-8 backdrop-blur-sm">
+            <div className="rounded-2xl border border-slate-800 bg-white/50 p-8 backdrop-blur-sm">
               <p className="text-xs font-bold uppercase tracking-widest text-slate-500">
                 Status quo forums
               </p>

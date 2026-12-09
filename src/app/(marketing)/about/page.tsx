@@ -144,7 +144,7 @@ export default function AboutPage() {
           <h2 className="frag-title text-center">Our Values</h2>
           <div className="mx-auto mt-8 grid max-w-5xl gap-6 md:grid-cols-3">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faScaleBalanced} className="h-8 w-8 text-blue-600" />
+              <FontAwesomeIcon icon={faScaleBalanced} className="h-8 w-8 text-teal-600" />
               <h3 className="mt-3 text-lg font-semibold text-secondary">Fair Evaluation</h3>
               <p className="mt-2 text-base font-medium leading-relaxed text-slate-600">
                 Every assessment should be objective and defensible. Our structured discussion framework reduces bias and creates transparent documentation for administrative review.

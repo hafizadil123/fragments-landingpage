@@ -61,7 +61,7 @@ export default function HowItWorks() {
       title: "Reviewer Feedback",
       description:
         "Users can hover over the red flag and a text box will appear outlining the reviewer's concerns",
-      color: "text-blue-600",
+      color: "text-teal-600",
       bgColor: "bg-blue-50",
       borderColor: "border-blue-400",
     },
@@ -165,12 +165,12 @@ export default function HowItWorks() {
         description="Rules and mechanisms that keep Fragments trustworthy for scholarly discourse in classrooms and cohorts"
         steps={howToSteps}
       />
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-10 sm:py-14">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-10 sm:py-14">
         <div
           className="pointer-events-none absolute inset-0 opacity-30 bg-[url('/about_header.png')] bg-cover bg-center"
           aria-hidden
         />
-        <div className="pointer-events-none absolute inset-0 bg-slate-900/75" aria-hidden />
+        <div className="pointer-events-none absolute inset-0 bg-white/75" aria-hidden />
         <div className="relative frag-container">
           <div className="max-w-lg">
             <p className="frag-hero-eyebrow">Product</p>

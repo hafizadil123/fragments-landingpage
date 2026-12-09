@@ -51,7 +51,7 @@ export default function CategoriesPage() {
         <ThinPageNotice variant="sample" />
         {/* Breadcrumb Navigation */}
         <nav className="flex items-center space-x-2 text-sm text-gray-600 mb-6">
-          <Link href="/" className="hover:text-blue-600">Home</Link>
+          <Link href="/" className="hover:text-teal-600">Home</Link>
           <span>/</span>
           <span className="text-gray-900">Categories</span>
         </nav>
@@ -208,13 +208,13 @@ export default function CategoriesPage() {
           <div className="flex space-x-4">
             <Link
               href="/suggest-category"
-              className="px-6 py-3 bg-white text-blue-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+              className="px-6 py-3 bg-white text-teal-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
             >
               Suggest Category
             </Link>
             <Link
               href="/search"
-              className="px-6 py-3 bg-transparent border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors"
+              className="px-6 py-3 bg-transparent border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-teal-600 transition-colors"
             >
               Search Topics
             </Link>

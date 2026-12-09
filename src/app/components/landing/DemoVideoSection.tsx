@@ -64,7 +64,7 @@ export default function DemoVideoSection() {
         <AnimateOnScroll className="mx-auto mt-10 max-w-4xl" delayMs={80}>
           <div
             ref={sentinelRef}
-            className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200/90 bg-slate-900/5 shadow-lg ring-1 ring-slate-100/90"
+            className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200/90 bg-white/5 shadow-lg ring-1 ring-slate-100/90"
           >
             {loadIframe ? (
               <iframe

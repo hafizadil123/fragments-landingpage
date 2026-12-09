@@ -61,7 +61,7 @@ export default function SearchPage() {
         <ThinPageNotice variant="sample" />
         {/* Breadcrumb Navigation */}
         <nav className="flex items-center space-x-2 text-sm text-gray-600 mb-6">
-          <Link href="/" className="hover:text-blue-600">Home</Link>
+          <Link href="/" className="hover:text-teal-600">Home</Link>
           <span>/</span>
           <span className="text-gray-900">Search</span>
         </nav>
@@ -81,7 +81,7 @@ export default function SearchPage() {
               className="w-full px-6 py-4 text-lg border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
               autoFocus
             />
-            <button className="absolute right-4 top-1/2 transform -translate-y-1/2 px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
+            <button className="absolute right-4 top-1/2 transform -translate-y-1/2 px-6 py-2 bg-teal-600 text-white rounded-lg hover:bg-teal-700 transition-colors">
               Search
             </button>
           </div>
@@ -175,7 +175,7 @@ export default function SearchPage() {
           </p>
           <Link
             href="/categories"
-            className="inline-block px-8 py-4 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+            className="inline-block px-8 py-4 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-700 transition-colors"
           >
             Browse All Categories
           </Link>

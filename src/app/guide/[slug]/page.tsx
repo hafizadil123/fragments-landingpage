@@ -277,9 +277,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <ThinPageNotice variant="sample" />
         {/* Breadcrumb Navigation */}
         <nav className="flex items-center space-x-2 text-sm text-gray-600 mb-6">
-          <Link href="/" className="hover:text-blue-600">Home</Link>
+          <Link href="/" className="hover:text-teal-600">Home</Link>
           <span>/</span>
-          <Link href="/guides" className="hover:text-blue-600">Guides</Link>
+          <Link href="/guides" className="hover:text-teal-600">Guides</Link>
           <span>/</span>
           <span className="text-gray-900">{title}</span>
         </nav>
@@ -332,7 +332,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           </p>
           <Link
             href={`/topic/${parsed.subject.replace(/\s+/g, "-")}`}
-            className="inline-block px-6 py-3 bg-white text-blue-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+            className="inline-block px-6 py-3 bg-white text-teal-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
           >
             Start a Discussion
           </Link>

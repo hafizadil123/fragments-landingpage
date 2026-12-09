@@ -154,7 +154,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ platf
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-2xl font-bold mb-4">Platform Not Found</h1>
-          <Link href="/" className="text-blue-600 hover:underline">
+          <Link href="/" className="text-teal-600 hover:underline">
             Return Home
           </Link>
         </div>
@@ -164,7 +164,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ platf
 
   return (
     <div className="min-h-screen">
-      <section className="border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div className="frag-container">
           <p className="frag-hero-eyebrow">{platformData.category}</p>
           <h1 className="frag-hero-h1 mt-2">

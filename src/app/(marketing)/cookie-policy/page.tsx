@@ -28,7 +28,7 @@ export default function CookiePolicyPage() {
           { name: "Cookie Policy", path: "/cookie-policy/" },
         ]}
       />
-      <section className="border-b border-slate-200/80 bg-slate-900 py-10 sm:py-14">
+      <section className="border-b border-slate-200/80 bg-white py-10 sm:py-14">
         <div className="frag-container">
           <p className="frag-hero-eyebrow">Legal</p>
           <h1 className="frag-hero-h1 mt-1.5">Cookie Policy</h1>

@@ -12,7 +12,7 @@ export default function TrustStrip() {
   return (
     <section
       aria-label="Product highlights"
-      className="border-y border-slate-800/30 bg-slate-950 py-4 sm:py-5"
+      className="border-y border-slate-800/30 bg-stone-50 py-4 sm:py-5"
     >
       <div className="frag-container">
         <ul className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-x-6 sm:gap-y-2 lg:justify-start lg:gap-x-0">

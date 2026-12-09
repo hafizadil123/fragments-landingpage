@@ -18,7 +18,7 @@ export default function LegalDocShell({
 }: LegalDocShellProps) {
   return (
     <>
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-10 sm:py-14">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-10 sm:py-14">
         <div
           className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
           aria-hidden

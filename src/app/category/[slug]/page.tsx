@@ -141,9 +141,9 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         <ThinPageNotice variant="sample" />
         {/* Breadcrumb Navigation */}
         <nav className="flex items-center space-x-2 text-sm text-gray-600 mb-6">
-          <Link href="/" className="hover:text-blue-600">Home</Link>
+          <Link href="/" className="hover:text-teal-600">Home</Link>
           <span>/</span>
-          <Link href="/categories" className="hover:text-blue-600">Categories</Link>
+          <Link href="/categories" className="hover:text-teal-600">Categories</Link>
           <span>/</span>
           <span className="text-gray-900">{category.name}</span>
         </nav>
@@ -181,7 +181,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         <section className="mb-12">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-3xl font-bold">Featured Topics</h2>
-            <Link href={`/category/${slug}/topics`} className="text-blue-600 hover:underline">
+            <Link href={`/category/${slug}/topics`} className="text-teal-600 hover:underline">
               View All Topics →
             </Link>
           </div>
@@ -207,7 +207,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         <section className="mb-12">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-3xl font-bold">Popular Discussions</h2>
-            <Link href={`/category/${slug}/threads`} className="text-blue-600 hover:underline">
+            <Link href={`/category/${slug}/threads`} className="text-teal-600 hover:underline">
               View All Discussions →
             </Link>
           </div>
@@ -261,13 +261,13 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           <div className="flex space-x-4">
             <Link
               href={`/category/${slug}/new-topic`}
-              className="px-6 py-3 bg-white text-blue-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+              className="px-6 py-3 bg-white text-teal-600 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
             >
               Create New Topic
             </Link>
             <Link
               href={`/category/${slug}/new-thread`}
-              className="px-6 py-3 bg-transparent border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors"
+              className="px-6 py-3 bg-transparent border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-teal-600 transition-colors"
             >
               Start Discussion
             </Link>
@@ -313,7 +313,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         <section className="text-center py-8">
           <Link
             href="/categories"
-            className="inline-block px-8 py-4 bg-gray-800 text-white rounded-lg font-semibold hover:bg-gray-900 transition-colors"
+            className="inline-block px-8 py-4 bg-gray-800 text-white rounded-lg font-semibold hover:bg-white transition-colors"
           >
             Browse All Categories
           </Link>

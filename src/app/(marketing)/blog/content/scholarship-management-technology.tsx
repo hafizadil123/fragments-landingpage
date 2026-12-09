@@ -19,7 +19,7 @@ export default function ScholarshipManagementTechnology() {
         Application management systems provide online application portals, document upload, eligibility screening, and applicant tracking. These systems reduce administrative burden, improve applicant experience, and ensure that all applications are complete and properly organized.
       </p>
       <p>
-        Evaluation platforms provide structured tools for assessing candidates. These include rubric-based evaluation, interviewer management, calibration features, and scoring systems. Evaluation platforms like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> ensure consistent, fair assessment.
+        Evaluation platforms provide structured tools for assessing candidates. These include rubric-based evaluation, interviewer management, calibration features, and scoring systems. Evaluation platforms like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> ensure consistent, fair assessment.
       </p>
       <p>
         Disbursement management systems handle award distribution, payment processing, and financial tracking. These systems ensure that funds are distributed correctly, on time, and in compliance with donor requirements and tax regulations.
