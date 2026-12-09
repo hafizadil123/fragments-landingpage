@@ -36,7 +36,7 @@ const categoryIcons: Record<string, any> = {
 };
 
 const categoryColors: Record<string, string> = {
-  "Current Events": "bg-blue-100 text-slate-900 border-teal-200",
+  "Current Events": "bg-stone-100 text-slate-700 border-slate-200",
   "Science": "bg-green-100 text-green-700 border-green-200",
   "Technology": "bg-purple-100 text-purple-700 border-purple-200",
   "History": "bg-amber-100 text-amber-700 border-amber-200",
@@ -116,7 +116,7 @@ export default function TrendingTrailsSection() {
               onClick={() => setSelectedCategory(cat)}
               className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200 ${
                 selectedCategory === cat
-                  ? "bg-secondary text-white shadow-lg shadow-blue-500/20"
+                  ? "bg-secondary text-white shadow-lg shadow-teal-500/20"
                   : "bg-white text-secondary border border-slate-200 hover:border-secondary hover:shadow-md"
               }`}
             >

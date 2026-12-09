@@ -4,119 +4,215 @@
     "title": "Global climate policy negotiations",
     "category": "Science",
     "content": "How should nations balance economic development with climate commitments? What evidence supports different approaches to carbon reduction targets?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 85,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["climate", "policy", "carbon", "environment"]
+    "keywords": [
+      "climate",
+      "policy",
+      "carbon",
+      "environment"
+    ],
+    "slug": "global-climate-policy-negotiations"
   },
   {
     "id": "seed-ai-education-2024",
     "title": "AI integration in education",
     "category": "Technology",
     "content": "What role should artificial intelligence play in K-12 and higher education? How can we assess both the learning benefits and potential drawbacks?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 92,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["ai", "education", "technology", "learning"]
+    "keywords": [
+      "ai",
+      "education",
+      "technology",
+      "learning"
+    ],
+    "slug": "ai-integration-in-education"
   },
   {
     "id": "seed-renewable-energy-2024",
     "title": "Renewable energy infrastructure development",
     "category": "Science",
     "content": "What are the technical, economic, and policy challenges in transitioning to renewable energy at scale? What evidence do we have about feasibility timelines?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 78,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["renewable", "energy", "infrastructure", "sustainability"]
+    "keywords": [
+      "renewable",
+      "energy",
+      "infrastructure",
+      "sustainability"
+    ],
+    "slug": "renewable-energy-infrastructure-development"
   },
   {
     "id": "seed-quantum-computing-2024",
     "title": "Advances in quantum computing",
     "category": "Technology",
     "content": "How might quantum computing breakthroughs affect cryptography, drug discovery, and materials science? What evidence supports current projections?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 71,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["quantum", "computing", "technology", "science"]
+    "keywords": [
+      "quantum",
+      "computing",
+      "technology",
+      "science"
+    ],
+    "slug": "advances-in-quantum-computing"
   },
   {
     "id": "seed-public-health-2024",
     "title": "Public health system resilience",
     "category": "Science",
     "content": "What lessons from recent global health challenges should inform public health infrastructure? How do we weigh preparedness costs against pandemic risks?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 68,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["health", "public", "pandemic", "medicine"]
+    "keywords": [
+      "health",
+      "public",
+      "pandemic",
+      "medicine"
+    ],
+    "slug": "public-health-system-resilience"
   },
   {
     "id": "seed-labor-market-2024",
     "title": "Labor market shifts and automation",
     "category": "Economics",
     "content": "How are automation and remote work reshaping labor markets? What evidence exists about retraining effectiveness and wage dynamics?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 64,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["labor", "automation", "economy", "work"]
+    "keywords": [
+      "labor",
+      "automation",
+      "economy",
+      "work"
+    ],
+    "slug": "labor-market-shifts-and-automation"
   },
   {
     "id": "seed-space-exploration-2024",
     "title": "Commercial space exploration milestones",
     "category": "Science",
     "content": "What are the scientific, economic, and ethical implications of commercial space ventures? How should we evaluate public vs. private space investment?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 59,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["space", "exploration", "science", "technology"]
+    "keywords": [
+      "space",
+      "exploration",
+      "science",
+      "technology"
+    ],
+    "slug": "commercial-space-exploration-milestones"
   },
   {
     "id": "seed-data-privacy-2024",
     "title": "Data privacy regulation debates",
     "category": "Technology",
     "content": "How should societies balance data privacy protections with innovation and security needs? What evidence guides effective privacy regulation?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 73,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["privacy", "data", "regulation", "policy"]
+    "keywords": [
+      "privacy",
+      "data",
+      "regulation",
+      "policy"
+    ],
+    "slug": "data-privacy-regulation-debates"
   },
   {
     "id": "seed-biodiversity-2024",
     "title": "Biodiversity conservation strategies",
     "category": "Science",
     "content": "What approaches to biodiversity conservation show the most promise? How do we assess trade-offs between conservation, agriculture, and development?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 55,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["biodiversity", "conservation", "environment", "ecology"]
+    "keywords": [
+      "biodiversity",
+      "conservation",
+      "environment",
+      "ecology"
+    ],
+    "slug": "biodiversity-conservation-strategies"
   },
   {
     "id": "seed-education-equity-2024",
     "title": "Educational equity and access",
     "category": "Education",
     "content": "What interventions have proven effective in reducing educational achievement gaps? What evidence supports different approaches to equitable access?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 67,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["education", "equity", "access", "policy"]
+    "keywords": [
+      "education",
+      "equity",
+      "access",
+      "policy"
+    ],
+    "slug": "educational-equity-and-access"
   },
   {
     "id": "seed-cybersecurity-2024",
     "title": "Cybersecurity threats and defenses",
     "category": "Technology",
     "content": "How are cybersecurity threats evolving, and what defensive strategies show the most promise? What evidence guides investment in security infrastructure?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 70,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["cybersecurity", "security", "technology", "threats"]
+    "keywords": [
+      "cybersecurity",
+      "security",
+      "technology",
+      "threats"
+    ],
+    "slug": "cybersecurity-threats-and-defenses"
   },
   {
     "id": "seed-urban-planning-2024",
     "title": "Sustainable urban development",
     "category": "Current Events",
     "content": "What urban planning approaches best balance density, sustainability, and livability? How do we assess long-term outcomes of different development models?",
-    "sources": ["https://trends.google.com/trends/"],
+    "sources": [
+      "https://trends.google.com/trends/"
+    ],
     "trendingScore": 52,
     "timestamp": "2024-12-01T00:00:00.000Z",
-    "keywords": ["urban", "planning", "sustainability", "development"]
+    "keywords": [
+      "urban",
+      "planning",
+      "sustainability",
+      "development"
+    ],
+    "slug": "sustainable-urban-development"
   }
 ]

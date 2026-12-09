@@ -306,7 +306,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </section>
 
         {/* Related Guides */}
-        <section className="mt-12 p-6 bg-blue-50 rounded-lg">
+        <section className="mt-12 p-6 bg-stone-50 rounded-lg">
           <h2 className="text-2xl font-bold mb-4">Related Guides</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <Link href={`/guide/what-is-${parsed.subject.replace(/\s+/g, "-")}`} className="block p-4 bg-white rounded-lg hover:shadow-md transition-shadow">

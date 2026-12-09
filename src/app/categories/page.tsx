@@ -63,7 +63,7 @@ export default function CategoriesPage() {
             Explore academic discussion categories across all disciplines
           </p>
           <div className="flex items-center space-x-4 text-sm text-gray-600">
-            <span className="px-4 py-2 bg-blue-100 text-slate-900 rounded-full">
+            <span className="px-4 py-2 bg-stone-100 text-slate-700 rounded-full">
               {CONTENT_CATEGORIES.length} Categories
             </span>
             <span className="px-4 py-2 bg-green-100 text-green-800 rounded-full">

@@ -137,7 +137,7 @@ export default function ResearchPage() {
                 This whitepaper presents a comprehensive framework for reducing unconscious bias in scholarship selection processes. Drawing from research on cognitive psychology and organizational behavior, it outlines practical strategies for implementing structured evaluation, anonymized review, and bias detection tools. Case studies from institutions implementing these approaches demonstrate measurable improvements in selection fairness and diversity outcomes.
               </p>
               <div className="mt-4 flex items-center gap-4">
-                <span className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-slate-900">
+                <span className="inline-flex items-center rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">
                   PDF Download
                 </span>
                 <span className="text-sm text-slate-600">24 pages</span>
@@ -220,7 +220,7 @@ export default function ResearchPage() {
                 This paper presents a framework for using learning analytics to drive educational improvement. Research across diverse institutional contexts demonstrates how data-driven insights can inform instructional design, assessment practices, and student support strategies. The framework includes practical tools for implementing analytics-driven improvement cycles.
               </p>
               <div className="mt-4 flex items-center gap-4">
-                <span className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-slate-900">
+                <span className="inline-flex items-center rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">
                   PDF Download
                 </span>
                 <span className="text-sm text-slate-600">22 pages</span>

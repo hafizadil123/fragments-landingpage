@@ -117,7 +117,7 @@ export default function SearchPage() {
                   <div>
                     <h3 className="text-xl font-semibold mb-2">{topic.title}</h3>
                     <div className="flex items-center space-x-4 text-sm text-gray-600">
-                      <span className="px-3 py-1 bg-blue-100 text-slate-900 rounded-full">
+                      <span className="px-3 py-1 bg-stone-100 text-slate-700 rounded-full">
                         {topic.category}
                       </span>
                       <span>{topic.replies} replies</span>
@@ -156,7 +156,7 @@ export default function SearchPage() {
         </section>
 
         {/* Search Tips */}
-        <section className="mb-12 p-6 bg-blue-50 rounded-lg">
+        <section className="mb-12 p-6 bg-stone-50 rounded-lg">
           <h2 className="text-2xl font-bold mb-4">Search Tips</h2>
           <ul className="space-y-2 text-gray-700">
             <li>• Use specific keywords for better results</li>

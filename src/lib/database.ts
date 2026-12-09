@@ -29,13 +29,21 @@ export async function saveTopics(topics: TrendingTopic[]): Promise<void> {
   await fs.writeFile(TOPICS_FILE, JSON.stringify(topics, null, 2), "utf-8");
 }
 
+function slugify(text: string): string {
+  return text.toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
+}
+
 export async function loadTopics(): Promise<TrendingTopic[]> {
   try {
     const content = await fs.readFile(TOPICS_FILE, "utf-8");
     const topics: TrendingTopic[] = JSON.parse(content);
     if (topics.length > 0) {
-      // Mark as real trending data (not seed)
-      return topics.map((t: TrendingTopic) => ({ ...t, isSeed: false }));
+      // Mark as real trending data (not seed) and ensure slugs
+      return topics.map((t: TrendingTopic) => ({ 
+        ...t, 
+        slug: (t as any).slug || slugify(t.title),
+        isSeed: false 
+      }));
     }
   } catch {
     // File doesn't exist or is empty
@@ -47,8 +55,12 @@ export async function loadTopics(): Promise<TrendingTopic[]> {
     const seedContent = await fs.readFile(seedPath, "utf-8");
     const seedTopics: TrendingTopic[] = JSON.parse(seedContent);
     console.log(`📚 Loaded ${seedTopics.length} seed topics (no trending data yet)`);
-    // Mark as seed data
-    return seedTopics.map((t: TrendingTopic) => ({ ...t, isSeed: true }));
+    // Mark as seed data and ensure slugs
+    return seedTopics.map((t: TrendingTopic) => ({ 
+      ...t, 
+      slug: (t as any).slug || slugify(t.title),
+      isSeed: true 
+    }));
   } catch (error) {
     console.warn("Failed to load seed topics:", error);
     return [];

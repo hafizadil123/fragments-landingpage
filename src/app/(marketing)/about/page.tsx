@@ -256,7 +256,7 @@ export default function AboutPage() {
                 icon: faLock,
                 title: "Two-stage quality moderation",
                 body: "Automated screening for plagiarism and baseline quality, followed by human review for tone and academic alignment, ensures all content meets standards.",
-                border: "border-l-blue-600",
+                border: "border-l-teal-600",
               },
               {
                 icon: faCertificate,

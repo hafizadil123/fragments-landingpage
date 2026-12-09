@@ -287,7 +287,7 @@ export default function PremiumHero3D() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <h1 className="text-5xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-400 via-blue-500 to-purple-500 animate-gradient">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-400 via-teal-500 to-teal-600 animate-gradient">
                 Fragments
               </span>
             </h1>
@@ -349,7 +349,7 @@ export default function PremiumHero3D() {
               <span className="hidden sm:inline">AI integrity screening</span>
               <span className="sm:hidden">AI screening</span>
             </span>
-            <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-blue-500/10 border border-teal-500/30 text-blue-300">
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300">
               <FontAwesomeIcon icon={faUserCheck} className="h-4 w-4" />
               Human review
             </span>

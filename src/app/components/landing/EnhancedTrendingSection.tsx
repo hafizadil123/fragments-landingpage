@@ -37,7 +37,7 @@ const categoryIcons: Record<string, any> = {
 };
 
 const categoryColors: Record<string, { bg: string; text: string; glow: string }> = {
-  "Current Events": { bg: "from-teal-500/20 to-teal-600/10", text: "text-blue-400", glow: "shadow-blue-500/20" },
+  "Current Events": { bg: "from-teal-500/20 to-teal-600/10", text: "text-teal-400", glow: "shadow-teal-500/20" },
   "Science": { bg: "from-green-500/20 to-green-600/10", text: "text-green-400", glow: "shadow-green-500/20" },
   "Technology": { bg: "from-purple-500/20 to-purple-600/10", text: "text-purple-400", glow: "shadow-purple-500/20" },
   "History": { bg: "from-amber-500/20 to-amber-600/10", text: "text-amber-400", glow: "shadow-amber-500/20" },

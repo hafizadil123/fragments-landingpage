@@ -274,7 +274,7 @@ export default async function ThreadPage({ params }: ThreadPageProps) {
             <span>Updated {new Date(thread.updatedAt).toLocaleDateString()}</span>
           </div>
           <div className="flex items-center space-x-2">
-            <span className="px-3 py-1 bg-blue-100 text-slate-900 rounded-full text-sm capitalize">
+            <span className="px-3 py-1 bg-teal-50 text-teal-700 rounded-full text-sm capitalize">
               {thread.category?.replace("-", " ")}
             </span>
             <span className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm">
@@ -287,7 +287,7 @@ export default async function ThreadPage({ params }: ThreadPageProps) {
         <div className="bg-white border rounded-lg p-6 mb-8">
           <div className="flex items-start space-x-4">
             <div className="flex-shrink-0">
-              <div className="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">
+              <div className="w-12 h-12 bg-teal-600 rounded-full flex items-center justify-center text-white font-bold">
                 {thread.author.charAt(0)}
               </div>
             </div>
@@ -321,7 +321,7 @@ export default async function ThreadPage({ params }: ThreadPageProps) {
               )}
               <div className="flex items-start space-x-4">
                 <div className="flex-shrink-0">
-                  <div className="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold">
+                  <div className="w-12 h-12 bg-teal-700 rounded-full flex items-center justify-center text-white font-bold">
                     {reply.author.charAt(0)}
                   </div>
                 </div>

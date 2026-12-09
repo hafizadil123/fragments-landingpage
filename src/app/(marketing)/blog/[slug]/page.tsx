@@ -292,26 +292,26 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <Link
                   key={index}
                   href={`/blog/category/${post.category.toLowerCase().replace(/\s+/g, '-')}/`}
-                  className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-teal-600"
+                  className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
                 >
                   {tag}
                 </Link>
               ))}
               <Link
                 href={`/blog/category/${post.category.toLowerCase().replace(/\s+/g, '-')}/`}
-                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-teal-600"
+                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
               >
                 {post.category}
               </Link>
               <Link
                 href="/blog/"
-                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-teal-600"
+                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
               >
                 Scholarship
               </Link>
               <Link
                 href="/blog/"
-                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-teal-600"
+                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
               >
                 Interview
               </Link>

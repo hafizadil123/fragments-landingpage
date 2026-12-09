@@ -128,7 +128,7 @@ export default function Hero3D() {
     >
       {/* Gradient background */}
       <div
-        className="pointer-events-none absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/50 to-teal-50/40"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-br from-slate-50 via-stone-50/50 to-teal-50/40"
         aria-hidden
       />
       <div
@@ -147,7 +147,7 @@ export default function Hero3D() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-5xl font-extrabold tracking-tight text-secondary sm:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-secondary via-blue-600 to-teal-600">
+            <p className="text-5xl font-extrabold tracking-tight text-secondary sm:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-secondary via-teal-600 to-teal-700">
               Fragments
             </p>
             <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-highlight-dark">
@@ -182,7 +182,7 @@ export default function Hero3D() {
           >
             <Link
               href={`${frontendAppBaseUrl}/auth/register`}
-              className="frag-btn-navy inline-flex min-w-[12rem] justify-center px-7 py-4 text-base font-bold shadow-lg shadow-blue-500/20 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-300 hover:-translate-y-0.5"
+              className="frag-btn-navy inline-flex min-w-[12rem] justify-center px-7 py-4 text-base font-bold shadow-lg shadow-teal-500/20 hover:shadow-xl hover:shadow-teal-500/30 transition-all duration-300 hover:-translate-y-0.5"
             >
               Get started
             </Link>

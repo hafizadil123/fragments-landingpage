@@ -62,7 +62,7 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
             <Link
               key={category}
               href={`/blog/category/${categorySlug(category)}/`}
-              className={`rounded-full px-3 py-1.5 text-xs font-medium transition hover:bg-blue-50 hover:text-teal-600 ${
+              className={`rounded-full px-3 py-1.5 text-xs font-medium transition hover:bg-teal-50 hover:text-teal-600 ${
                 category === post.category
                   ? 'bg-teal-600 text-white'
                   : 'bg-slate-100 text-textMuted'

@@ -34,7 +34,7 @@ export default function LegalDocShell({
 
       <section className="border-b border-slate-200/80 bg-white py-12 sm:py-16">
         <div className="frag-container">
-          <div className="mx-auto max-w-3xl space-y-6 text-base leading-relaxed text-slate-600 [&_a]:font-medium [&_a]:text-slate-900 [&_a]:underline [&_a]:decoration-blue-700/30 [&_a]:underline-offset-2 hover:[&_a]:text-slate-900 [&_h2]:mt-10 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-slate-900 [&_h2]:first:mt-0 [&_h3]:mt-6 [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:text-slate-800 [&_li]:mt-1.5 [&_ol]:list-decimal [&_ol]:space-y-1.5 [&_ol]:pl-5 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-1.5 [&_ul]:pl-5">
+          <div className="mx-auto max-w-3xl space-y-6 text-base leading-relaxed text-slate-600 [&_a]:font-medium [&_a]:text-slate-900 [&_a]:underline [&_a]:decoration-teal-600/30 [&_a]:underline-offset-2 hover:[&_a]:text-slate-900 [&_h2]:mt-10 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-slate-900 [&_h2]:first:mt-0 [&_h3]:mt-6 [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:text-slate-800 [&_li]:mt-1.5 [&_ol]:list-decimal [&_ol]:space-y-1.5 [&_ol]:pl-5 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-1.5 [&_ul]:pl-5">
             <p className="text-sm font-medium text-slate-500">
               Last updated: July 23, 2026
             </p>

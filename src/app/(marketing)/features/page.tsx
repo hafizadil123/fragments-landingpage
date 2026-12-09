@@ -154,7 +154,7 @@ export default function FeaturesPage() {
           <h2 className="frag-title text-center">For Scholarship Committees</h2>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-2">
             <div className="flex gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-teal-600">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600">
                 <FontAwesomeIcon icon={faCheckCircle} className="h-6 w-6" />
               </div>
               <div>

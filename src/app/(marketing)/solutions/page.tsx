@@ -243,7 +243,7 @@ export default function SolutionsPage() {
           <h2 className="frag-title text-center">Why Choose FragmentTrails?</h2>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-3">
             <div className="text-center">
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-blue-100 text-2xl font-bold text-teal-600">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-teal-50 text-2xl font-bold text-teal-600">
                 40%
               </div>
               <h3 className="mt-4 text-lg font-semibold text-secondary">
