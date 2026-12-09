@@ -90,5 +90,6 @@ export default async function TopicPage({ params }: TopicPageProps) {
     );
   }
 
-  return <TopicPageClient topic={topic} />;
+  const topicWithSlug = topic as typeof topic & { slug: string };
+  return <TopicPageClient topic={topicWithSlug} />;
 }
