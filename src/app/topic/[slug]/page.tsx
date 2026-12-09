@@ -90,6 +90,16 @@ export default async function TopicPage({ params }: TopicPageProps) {
     );
   }
 
+  // Get related topics (excluding current)
+  const allTopics = await loadTopics();
+  const relatedTopics = allTopics
+    .filter((t) => {
+      const tWithSlug = t as typeof t & { slug?: string };
+      return tWithSlug.slug !== slug;
+    })
+    .slice(0, 6)
+    .map((t) => t as typeof t & { slug: string });
+
   const topicWithSlug = topic as typeof topic & { slug: string };
-  return <TopicPageClient topic={topicWithSlug} />;
+  return <TopicPageClient topic={topicWithSlug} relatedTopics={relatedTopics} />;
 }
