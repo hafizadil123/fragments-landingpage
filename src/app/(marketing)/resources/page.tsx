@@ -73,7 +73,7 @@ export default function ResourcesPage() {
           <p className="text-sm font-semibold uppercase tracking-wider text-orange-400 sm:text-base">
             Resources
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="mt-3 text-3xl font-bold font-serif tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Assessment Resources & Implementation Guides
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-slate-300 sm:text-xl">
