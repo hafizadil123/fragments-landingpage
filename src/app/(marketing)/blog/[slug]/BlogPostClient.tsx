@@ -74,15 +74,15 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
   const shareButtons = [
     { icon: faFacebook, label: 'Facebook', color: 'bg-teal-600', shareUrl: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}` },
     { icon: faTwitter, label: 'Twitter', color: 'bg-sky-500', shareUrl: `https://twitter.com/intent/tweet?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(shareTitle)}` },
-    { icon: faMedium, label: 'Medium', color: 'bg-slate-900', shareUrl: `https://medium.com/@fragmentswebsite` },
+    { icon: faMedium, label: 'Medium', color: 'bg-white', shareUrl: `https://medium.com/@fragmentswebsite` },
     { icon: faWhatsapp, label: 'WhatsApp', color: 'bg-green-500', shareUrl: `https://api.whatsapp.com/send?text=${encodeURIComponent(shareTitle + ' ' + shareUrl)}` },
   ];
 
   const socialProfileButtons = [
-    { icon: faMedium, label: 'Medium', color: 'bg-slate-900', link: 'https://medium.com/@fragmentswebsite' },
+    { icon: faMedium, label: 'Medium', color: 'bg-white', link: 'https://medium.com/@fragmentswebsite' },
     { icon: faFacebook, label: 'Facebook', color: 'bg-teal-600', link: 'https://www.facebook.com/profile.php?id=61590392447978' },
     { icon: faInstagram, label: 'Instagram', color: 'bg-pink-600', link: 'https://www.instagram.com/fragmentswebsite/' },
-    { icon: faTwitter, label: 'X (Twitter)', color: 'bg-slate-900', link: 'https://x.com/fragmenttrail' },
+    { icon: faTwitter, label: 'X (Twitter)', color: 'bg-white', link: 'https://x.com/fragmenttrail' },
   ];
 
   const copyToClipboard = () => {

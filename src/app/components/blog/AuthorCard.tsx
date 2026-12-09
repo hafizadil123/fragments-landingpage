@@ -30,7 +30,7 @@ export default function AuthorCard() {
               href="https://medium.com/@fragmentswebsite"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-slate-900 hover:text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-white hover:text-white"
               aria-label="Medium"
             >
               <FontAwesomeIcon icon={faMedium} className="h-4 w-4" />
@@ -57,7 +57,7 @@ export default function AuthorCard() {
               href="https://x.com/fragmenttrail"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-slate-900 hover:text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-white hover:text-white"
               aria-label="X (Twitter)"
             >
               <FontAwesomeIcon icon={faTwitter} className="h-4 w-4" />
