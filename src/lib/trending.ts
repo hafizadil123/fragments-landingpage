@@ -10,6 +10,7 @@ export type TrendingTopic = {
   timestamp: string;
   keywords?: string[];
   isSeed?: boolean;
+  slug?: string;
 };
 
 type RSSItem = {
