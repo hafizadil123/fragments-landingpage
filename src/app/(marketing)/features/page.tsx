@@ -68,18 +68,14 @@ export default function FeaturesPage() {
 
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-16 sm:py-20">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
-          aria-hidden
-        />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-orange-400 sm:text-base">
+          <p className="text-sm font-semibold uppercase tracking-wider text-teal-600 sm:text-base">
             Features
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="mt-3 text-3xl font-serif font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Platform Features for Fair Educational Assessments
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-slate-300 sm:text-xl">
+          <p className="mt-4 max-w-2xl text-lg text-slate-600 sm:text-xl">
             Structured discussion trails, two-stage quality moderation, and collaborative evaluation tools designed for scholarship committees, educators, and institutions conducting defensible assessments.
           </p>
         </div>

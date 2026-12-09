@@ -49,13 +49,13 @@ export default function BlogIndexPage() {
       {/* Hero Section */}
       <section className="border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-orange-400 sm:text-base">
+          <p className="text-sm font-semibold uppercase tracking-wider text-teal-600 sm:text-base">
             Blog
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="mt-3 text-3xl font-serif font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Ideas for Better Discussions
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-slate-300 sm:text-xl">
+          <p className="mt-4 max-w-2xl text-lg text-slate-600 sm:text-xl">
             Product updates, teaching tips, and how teams use Fragments in the wild.
           </p>
         </div>
