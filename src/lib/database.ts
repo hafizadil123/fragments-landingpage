@@ -39,11 +39,14 @@ export async function loadTopics(): Promise<TrendingTopic[]> {
     const topics: TrendingTopic[] = JSON.parse(content);
     if (topics.length > 0) {
       // Mark as real trending data (not seed) and ensure slugs
-      return topics.map((t: TrendingTopic) => ({ 
-        ...t, 
-        slug: (t as any).slug || slugify(t.title),
-        isSeed: false 
-      }));
+      return topics.map((t: TrendingTopic) => {
+        const topicWithSlug = t as TrendingTopic & { slug?: string };
+        return {
+          ...t,
+          slug: topicWithSlug.slug || slugify(t.title),
+          isSeed: false,
+        };
+      });
     }
   } catch {
     // File doesn't exist or is empty
@@ -56,11 +59,14 @@ export async function loadTopics(): Promise<TrendingTopic[]> {
     const seedTopics: TrendingTopic[] = JSON.parse(seedContent);
     console.log(`📚 Loaded ${seedTopics.length} seed topics (no trending data yet)`);
     // Mark as seed data and ensure slugs
-    return seedTopics.map((t: TrendingTopic) => ({ 
-      ...t, 
-      slug: (t as any).slug || slugify(t.title),
-      isSeed: true 
-    }));
+    return seedTopics.map((t: TrendingTopic) => {
+      const topicWithSlug = t as TrendingTopic & { slug?: string };
+      return {
+        ...t,
+        slug: topicWithSlug.slug || slugify(t.title),
+        isSeed: true,
+      };
+    });
   } catch (error) {
     console.warn("Failed to load seed topics:", error);
     return [];
