@@ -5,6 +5,7 @@ export type TrendingTopic = {
   title: string;
   category: string;
   content: string;
+  description?: string;
   sources: string[];
   trendingScore: number;
   timestamp: string;
