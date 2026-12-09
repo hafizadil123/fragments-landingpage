@@ -9,6 +9,7 @@ import {
   faBars,
   faChevronDown,
   faXmark,
+  faFire,
 } from "@fortawesome/free-solid-svg-icons";
 import { scrollToSection } from "../utils/navigation";
 import { frontendAppBaseUrl } from "../utils/frontendAppBaseUrl";
@@ -82,10 +83,22 @@ export default function Navbar() {
             </li>
             <li>
               <Link
+                href="/trending/"
+                className={`${navLinkClass} inline-flex items-center gap-1.5${
+                  pathname.startsWith("/trending")
+                    ? " bg-slate-100 font-semibold text-slate-900"
+                    : ""
+                }`}
+              >
+                <FontAwesomeIcon icon={faFire} className="h-3.5 w-3.5" />
+                Trending
+              </Link>
+            </li>
+            <li>
+              <Link
                 href="/explore/"
                 className={`${navLinkClass}${
                   pathname.startsWith("/explore") ||
-                  pathname.startsWith("/trending") ||
                   pathname.startsWith("/discussions") ||
                   pathname.startsWith("/questions") ||
                   pathname.startsWith("/communities") ||
@@ -216,6 +229,16 @@ export default function Navbar() {
                 onClick={() => setOpen(false)}
               >
                 Home
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/trending/"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors inline-flex items-center gap-2"
+                onClick={() => setOpen(false)}
+              >
+                <FontAwesomeIcon icon={faFire} className="h-4 w-4" />
+                Trending
               </Link>
             </li>
             <li>
