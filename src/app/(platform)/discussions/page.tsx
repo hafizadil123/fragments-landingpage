@@ -29,7 +29,7 @@ export default async function DiscussionsPage() {
         <div className="frag-container">
           <div className="space-y-4">
             {topics.map((topic) => {
-              const t = topic as typeof topic & { slug?: string; category?: string };
+              const t = topic as typeof topic & { slug?: string; category?: string; description?: string };
               return (
                 <Link key={topic.id} href={`/topic/${t.slug || topic.id}/`}>
                   <Card className="p-6 hover:shadow-lg transition-all hover:-translate-y-0.5">
