@@ -36,7 +36,7 @@ export default function ExplorePage() {
         </div>
       </header>
 
-      <section className="mb-8 rounded-lg bg-gradient-to-r from-blue-50 to-purple-50 p-6 border border-blue-100">
+      <section className="mb-8 rounded-lg bg-gradient-to-r from-teal-50 to-purple-50 p-6 border border-teal-100">
         <h2 className="text-lg font-bold text-secondary mb-3">What Are Fragment Trails?</h2>
         <p className="text-sm text-textMuted mb-3">
           Fragment trails are structured conversation threads that organize discussions into logical segments. Unlike traditional forums where responses get buried, fragment trails preserve the context of each contribution, making it easier to follow complex debates and extract valuable insights.

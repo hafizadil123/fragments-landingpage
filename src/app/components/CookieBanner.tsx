@@ -35,31 +35,28 @@ export default function CookieBanner() {
 
   return (
     <div
-      className="fixed inset-x-0 top-16 z-[100]"
+      className="fixed bottom-6 left-6 z-[100] max-w-sm"
       role="dialog"
       aria-modal="false"
       aria-labelledby="cookie-banner-title"
       aria-describedby="cookie-banner-desc"
-      style={{ transform: "translateZ(0)" }}
     >
-      <div className="bg-amber-50 border-b border-amber-200 shadow-sm">
-        <div className="frag-container">
-          <div className="flex items-center gap-3 py-2.5">
-            <div className="flex-1 min-w-0">
-              <p className="text-xs text-slate-700 leading-tight">
-                We use cookies to enhance your experience.{" "}
-                <Link
-                  href="/privacy/"
-                  className="font-semibold text-teal-700 hover:text-teal-800 underline whitespace-nowrap"
-                >
-                  Learn more
-                </Link>
-              </p>
-            </div>
-            <div className="flex gap-2 shrink-0">
+      <div className="bg-white border border-slate-200 rounded-lg shadow-lg p-4">
+        <div className="flex items-start gap-3">
+          <div className="flex-1">
+            <p className="text-xs text-slate-700 leading-tight mb-3">
+              We use cookies to enhance your experience.{" "}
+              <Link
+                href="/privacy/"
+                className="font-semibold text-teal-600 hover:text-teal-700 underline"
+              >
+                Learn more
+              </Link>
+            </p>
+            <div className="flex gap-2">
               <button
                 type="button"
-                className="rounded-lg bg-teal-600 px-4 py-1.5 text-xs font-bold text-white shadow-sm hover:bg-teal-700 transition-all whitespace-nowrap"
+                className="rounded-lg bg-teal-600 px-3 py-1.5 text-xs font-bold text-white shadow-sm hover:bg-teal-700 transition-all"
                 onClick={() => save("all")}
                 aria-label="Accept all cookies"
               >
@@ -67,7 +64,7 @@ export default function CookieBanner() {
               </button>
               <button
                 type="button"
-                className="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-700 border border-slate-300 bg-white hover:bg-slate-50 transition-colors whitespace-nowrap"
+                className="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-700 border border-slate-300 hover:bg-slate-50 transition-colors"
                 onClick={() => save("essential")}
                 aria-label="Accept only essential cookies"
               >
@@ -75,6 +72,14 @@ export default function CookieBanner() {
               </button>
             </div>
           </div>
+          <button
+            type="button"
+            onClick={() => save("essential")}
+            className="text-slate-400 hover:text-slate-600"
+            aria-label="Close"
+          >
+            ×
+          </button>
         </div>
       </div>
     </div>

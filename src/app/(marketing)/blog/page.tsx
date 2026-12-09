@@ -79,7 +79,7 @@ export default function BlogIndexPage() {
               <Link
                 key={category}
                 href={`/blog/category/${category.toLowerCase().replace(/\s+/g, '-')}/`}
-                className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-teal-600"
+                className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600"
               >
                 {category}
               </Link>

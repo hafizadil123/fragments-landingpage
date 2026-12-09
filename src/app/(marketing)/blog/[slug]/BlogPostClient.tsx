@@ -94,7 +94,7 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
       {/* Reading Progress Bar */}
       <div className="fixed top-0 left-0 right-0 z-50 h-1 bg-slate-100">
         <div 
-          className="h-full bg-gradient-to-r from-blue-500 to-blue-600 transition-all duration-150 ease-out"
+          className="h-full bg-gradient-to-r from-teal-500 to-teal-600 transition-all duration-150 ease-out"
           style={{ width: `${readingProgress}%` }}
         />
       </div>

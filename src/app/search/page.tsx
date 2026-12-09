@@ -78,7 +78,7 @@ export default function SearchPage() {
             <input
               type="text"
               placeholder="Search for topics, threads, or discussions..."
-              className="w-full px-6 py-4 text-lg border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:outline-none"
+              className="w-full px-6 py-4 text-lg border-2 border-gray-300 rounded-lg focus:border-teal-500 focus:outline-none"
               autoFocus
             />
             <button className="absolute right-4 top-1/2 transform -translate-y-1/2 px-6 py-2 bg-teal-600 text-white rounded-lg hover:bg-teal-700 transition-colors">
@@ -117,7 +117,7 @@ export default function SearchPage() {
                   <div>
                     <h3 className="text-xl font-semibold mb-2">{topic.title}</h3>
                     <div className="flex items-center space-x-4 text-sm text-gray-600">
-                      <span className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full">
+                      <span className="px-3 py-1 bg-blue-100 text-slate-900 rounded-full">
                         {topic.category}
                       </span>
                       <span>{topic.replies} replies</span>

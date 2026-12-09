@@ -209,7 +209,7 @@ export default function DevelopersPage() {
                 Official Python SDK for FragmentTrails API integration. Includes comprehensive documentation, examples, and support for async operations.
               </p>
               <div className="mt-4">
-                <span className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-700">
+                <span className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-slate-900">
                   pip install fragmenttrails
                 </span>
               </div>
@@ -256,7 +256,7 @@ export default function DevelopersPage() {
             </Link>
             <Link
               href="/resources/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               View Resources
             </Link>

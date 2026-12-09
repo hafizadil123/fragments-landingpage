@@ -26,11 +26,11 @@ export default function MarketingHomeClient() {
     fetch("/api/trending")
       .then((res) => res.json())
       .then((data) => {
-        const topics = (data.topics || []).slice(0, 6).map((t: { title: string; slug: string }) => ({
+        const topics = (data.topics || []).slice(0, 6).map((t: { title: string; slug?: string }) => ({
           title: t.title,
-          url: `/topic/${t.slug}`,
+          url: t.slug ? `/topic/${t.slug}` : '#',
         }));
-        setPopularTopics(topics);
+        setPopularTopics(topics.filter(t => t.url !== '#'));
       })
       .catch(() => {
         // Fallback to empty

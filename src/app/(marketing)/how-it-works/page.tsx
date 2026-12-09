@@ -63,7 +63,7 @@ export default function HowItWorks() {
         "Users can hover over the red flag and a text box will appear outlining the reviewer's concerns",
       color: "text-teal-600",
       bgColor: "bg-blue-50",
-      borderColor: "border-blue-400",
+      borderColor: "border-teal-400",
     },
     {
       icon: faExclamationTriangle,

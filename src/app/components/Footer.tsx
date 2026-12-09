@@ -21,7 +21,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2.5 font-bold text-slate-900">
-              <span className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-teal-500 to-blue-600 ring-1 ring-teal-500/50">
+              <span className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-teal-500 to-teal-600 ring-1 ring-teal-500/50">
                 <Image
                   src="/logo-no-bg.png"
                   alt={`${SITE_NAME} Logo - AI-moderated classroom discussion platform for schools`}

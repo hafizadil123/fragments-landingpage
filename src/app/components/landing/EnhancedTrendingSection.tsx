@@ -37,7 +37,7 @@ const categoryIcons: Record<string, any> = {
 };
 
 const categoryColors: Record<string, { bg: string; text: string; glow: string }> = {
-  "Current Events": { bg: "from-blue-500/20 to-blue-600/10", text: "text-blue-400", glow: "shadow-blue-500/20" },
+  "Current Events": { bg: "from-teal-500/20 to-teal-600/10", text: "text-blue-400", glow: "shadow-blue-500/20" },
   "Science": { bg: "from-green-500/20 to-green-600/10", text: "text-green-400", glow: "shadow-green-500/20" },
   "Technology": { bg: "from-purple-500/20 to-purple-600/10", text: "text-purple-400", glow: "shadow-purple-500/20" },
   "History": { bg: "from-amber-500/20 to-amber-600/10", text: "text-amber-400", glow: "shadow-amber-500/20" },
@@ -126,7 +126,7 @@ export default function EnhancedTrendingSection() {
             </span>
           </motion.div>
           
-          <h2 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-white via-teal-100 to-blue-100">
+          <h2 className="text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl bg-clip-text text-transparent bg-gradient-to-r from-white via-teal-100 to-teal-100">
             Join the conversation on what matters today
           </h2>
           
@@ -152,7 +152,7 @@ export default function EnhancedTrendingSection() {
               whileTap={{ scale: 0.95 }}
               className={`px-6 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${
                 selectedCategory === cat
-                  ? "bg-gradient-to-r from-teal-500 to-blue-600 text-white shadow-lg shadow-teal-500/50"
+                  ? "bg-gradient-to-r from-teal-500 to-teal-600 text-white shadow-lg shadow-teal-500/50"
                   : "bg-white/5 text-slate-300 border border-slate-700 hover:border-teal-500/50 backdrop-blur-sm hover:bg-white/10"
               }`}
             >
@@ -217,7 +217,7 @@ export default function EnhancedTrendingSection() {
                   }}
                 >
                   {/* Gradient overlay on hover */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-teal-500/0 to-blue-500/0 group-hover:from-teal-500/10 group-hover:to-blue-500/10 transition-all duration-300" />
+                  <div className="absolute inset-0 bg-gradient-to-br from-teal-500/0 to-teal-500/0 group-hover:from-teal-500/10 group-hover:to-teal-500/10 transition-all duration-300" />
                   
                   {/* Category badge */}
                   <div className="relative flex items-center justify-between mb-4">
@@ -302,7 +302,7 @@ export default function EnhancedTrendingSection() {
           </p>
           <a
             href="#subscribe"
-            className="inline-flex items-center gap-3 px-8 py-4 text-lg font-bold text-white bg-gradient-to-r from-teal-500 to-blue-600 rounded-xl shadow-2xl shadow-teal-500/50 hover:shadow-teal-500/70 hover:scale-105 transition-all duration-300"
+            className="inline-flex items-center gap-3 px-8 py-4 text-lg font-bold text-white bg-gradient-to-r from-teal-500 to-teal-600 rounded-xl shadow-2xl shadow-teal-500/50 hover:shadow-teal-500/70 hover:scale-105 transition-all duration-300"
           >
             Subscribe to trending trails
             <FontAwesomeIcon icon={faArrowRight} className="h-5 w-5" />

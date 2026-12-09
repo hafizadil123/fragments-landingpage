@@ -25,7 +25,7 @@ export default function SavedPage() {
         </p>
       </header>
 
-      <section className="mb-8 rounded-lg bg-gradient-to-r from-indigo-50 to-purple-50 p-6 border border-indigo-100">
+      <section className="mb-8 rounded-lg bg-gradient-to-r from-indigo-50 to-purple-50 p-6 border border-teal-100">
         <h2 className="text-lg font-bold text-secondary mb-3">Build Your Knowledge Base</h2>
         <p className="text-sm text-textMuted mb-3">
           FragmentTrails lets you save discussions and questions that provide valuable insights for your work in scholarship evaluation and educational assessment. Instead of losing track of important information, build a personal knowledge base you can reference anytime.

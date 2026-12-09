@@ -153,7 +153,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           <h1 className="text-5xl font-bold mb-4">{category.name}</h1>
           <p className="text-xl text-gray-600 mb-6">{category.description}</p>
           <div className="flex items-center space-x-6 text-sm text-gray-600">
-            <span className="px-4 py-2 bg-blue-100 text-blue-800 rounded-full">
+            <span className="px-4 py-2 bg-blue-100 text-slate-900 rounded-full">
               {topicCount} Topics
             </span>
             <span className="px-4 py-2 bg-green-100 text-green-800 rounded-full">
@@ -253,7 +253,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         </section>
 
         {/* Start a Discussion CTA */}
-        <section className="mb-12 p-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg text-white">
+        <section className="mb-12 p-8 bg-gradient-to-r from-teal-600 to-purple-600 rounded-lg text-white">
           <h2 className="text-3xl font-bold mb-4">Start a Discussion in {category.name}</h2>
           <p className="text-lg mb-6">
             Share your knowledge, ask questions, and connect with the community

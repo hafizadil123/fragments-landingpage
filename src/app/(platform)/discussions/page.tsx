@@ -25,7 +25,7 @@ export default function DiscussionsIndexPage() {
         </p>
       </header>
 
-      <section className="mb-8 rounded-lg bg-gradient-to-r from-green-50 to-blue-50 p-6 border border-green-100">
+      <section className="mb-8 rounded-lg bg-gradient-to-r from-green-50 to-teal-50 p-6 border border-green-100">
         <h2 className="text-lg font-bold text-secondary mb-3">Why Structured Discussions Matter</h2>
         <p className="text-sm text-textMuted mb-3">
           Traditional forums and social media platforms prioritize engagement over quality. FragmentTrails takes a different approach by structuring conversations into logical fragments that preserve context and make it easy to follow complex discussions.

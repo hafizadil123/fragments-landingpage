@@ -112,10 +112,10 @@ export default function AboutPage() {
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-5 ring-1 ring-slate-100 sm:p-6">
               <FontAwesomeIcon
                 icon={faChalkboardUser}
-                className="mx-auto h-9 w-9 text-blue-700"
+                className="mx-auto h-9 w-9 text-slate-900"
               />
               <p className="mt-3 text-sm font-medium leading-relaxed text-slate-700">
-                <span className="font-bold text-blue-800">Institutions</span> standardizing assessment processes across departments with collaborative evaluation tools and defensible records.
+                <span className="font-bold text-slate-900">Institutions</span> standardizing assessment processes across departments with collaborative evaluation tools and defensible records.
               </p>
             </div>
           </div>
@@ -177,7 +177,7 @@ export default function AboutPage() {
           <div className="mx-auto mt-8 grid max-w-4xl gap-6 md:grid-cols-2">
             <div className="rounded-xl border border-slate-200/90 bg-white p-6 ring-1 ring-slate-100">
               <div className="flex items-center gap-4">
-                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-teal-500 text-2xl font-bold text-white">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-teal-500 text-2xl font-bold text-white">
                   FD
                 </div>
                 <div>

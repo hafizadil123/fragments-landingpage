@@ -23,7 +23,7 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
     <div className="space-y-6">
       {/* Newsletter Card */}
       <aside
-        className="rounded-xl border border-blue-200 bg-gradient-to-br from-blue-50 to-white p-5 shadow-sm ring-1 ring-blue-100/50"
+        className="rounded-xl border border-teal-200 bg-gradient-to-br from-teal-50 to-white p-5 shadow-sm ring-1 ring-teal-100/50"
         aria-label="Newsletter subscription"
       >
         <div className="flex items-center gap-2 mb-3">
@@ -39,12 +39,12 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
           <input
             type="email"
             placeholder="Enter your email"
-            className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-textDark placeholder:text-slate-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-textDark placeholder:text-slate-400 focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-500/20"
             aria-label="Email address"
           />
           <button
             type="submit"
-            className="w-full rounded-lg bg-teal-600 px-3 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-teal-700 focus:outline-none focus:ring-2 focus:ring-blue-500/50"
+            className="w-full rounded-lg bg-teal-600 px-3 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-500/50"
           >
             Subscribe
           </button>

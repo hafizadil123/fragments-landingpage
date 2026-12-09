@@ -20,7 +20,7 @@ export default function ArticleNavigation({ currentSlug }: ArticleNavigationProp
       {previousPost && (
         <Link
           href={`/blog/${previousPost.slug}/`}
-          className="group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-blue-300 hover:shadow-md"
+          className="group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-teal-300 hover:shadow-md"
         >
           <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-400 transition group-hover:bg-blue-100 group-hover:text-teal-600">
             <FontAwesomeIcon icon={faArrowLeft} className="h-5 w-5" />
@@ -42,7 +42,7 @@ export default function ArticleNavigation({ currentSlug }: ArticleNavigationProp
       {nextPost && (
         <Link
           href={`/blog/${nextPost.slug}/`}
-          className={`group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-blue-300 hover:shadow-md ${
+          className={`group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-teal-300 hover:shadow-md ${
             previousPost ? 'sm:ml-auto' : 'sm:col-span-2'
           }`}
         >

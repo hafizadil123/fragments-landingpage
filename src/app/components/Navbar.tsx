@@ -59,7 +59,7 @@ export default function Navbar() {
           className="flex shrink-0 items-center gap-2.5 font-bold tracking-tight group"
           onClick={() => setOpen(false)}
         >
-          <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-teal-500 to-blue-600 ring-1 ring-teal-500/50 group-hover:ring-teal-500 transition-all">
+          <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-teal-500 to-teal-600 ring-1 ring-teal-500/50 group-hover:ring-teal-500 transition-all">
             <Image
               src="/logo-no-bg.png"
               alt="FragmentTrails Logo - AI-moderated classroom discussion platform"

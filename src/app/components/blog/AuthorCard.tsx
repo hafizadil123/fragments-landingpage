@@ -10,7 +10,7 @@ export default function AuthorCard() {
     >
       <div className="flex items-start gap-4">
         {/* Avatar */}
-        <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-blue-600 text-white shadow-lg">
+        <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-teal-600 text-white shadow-lg">
           <span className="text-2xl font-bold">{SITE_NAME.charAt(0)}</span>
         </div>
 

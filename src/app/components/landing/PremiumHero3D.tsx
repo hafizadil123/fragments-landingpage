@@ -324,10 +324,10 @@ export default function PremiumHero3D() {
           >
             <Link
               href={`${frontendAppBaseUrl}/auth/register`}
-              className="group relative inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-bold text-white overflow-hidden rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 shadow-2xl shadow-teal-500/50 transition-all duration-300 hover:scale-105 hover:shadow-teal-500/70"
+              className="group relative inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-bold text-white overflow-hidden rounded-xl bg-gradient-to-r from-teal-500 to-teal-600 shadow-2xl shadow-teal-500/50 transition-all duration-300 hover:scale-105 hover:shadow-teal-500/70"
             >
               <span className="relative z-10">Get started</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-teal-400 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-gradient-to-r from-teal-400 to-teal-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </Link>
             <a
               href="#trending"
@@ -349,7 +349,7 @@ export default function PremiumHero3D() {
               <span className="hidden sm:inline">AI integrity screening</span>
               <span className="sm:hidden">AI screening</span>
             </span>
-            <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-300">
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-blue-500/10 border border-teal-500/30 text-blue-300">
               <FontAwesomeIcon icon={faUserCheck} className="h-4 w-4" />
               Human review
             </span>
@@ -372,7 +372,7 @@ export default function PremiumHero3D() {
           {!reducedMotion ? (
             <div className="relative h-full w-full" style={{ visibility: 'visible', position: 'relative' }}>
               <Suspense fallback={
-                <div className="flex items-center justify-center h-full bg-gradient-to-br from-slate-800/50 to-blue-900/30 rounded-2xl border border-slate-700/50">
+                <div className="flex items-center justify-center h-full bg-gradient-to-br from-slate-800/50 to-teal-900/30 rounded-2xl border border-slate-700/50">
                   <div className="text-center">
                     <div className="inline-block h-12 w-12 animate-spin rounded-full border-4 border-solid border-teal-400 border-r-transparent mb-4"></div>
                     <p className="text-sm text-slate-400">Loading 3D visualization...</p>
@@ -394,7 +394,7 @@ export default function PremiumHero3D() {
               </Suspense>
             </div>
           ) : (
-            <div className="relative h-full rounded-2xl overflow-hidden border border-slate-700/50 bg-gradient-to-br from-slate-800/50 to-blue-900/30 backdrop-blur-sm flex items-center justify-center">
+            <div className="relative h-full rounded-2xl overflow-hidden border border-slate-700/50 bg-gradient-to-br from-slate-800/50 to-teal-900/30 backdrop-blur-sm flex items-center justify-center">
               <div className="text-center px-8">
                 <FontAwesomeIcon icon={faRoute} className="h-16 w-16 sm:h-20 sm:w-20 text-teal-400 mb-6" />
                 <p className="text-xl sm:text-2xl font-semibold text-white mb-3">Fragment Trail Network</p>

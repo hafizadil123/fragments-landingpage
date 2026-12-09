@@ -234,7 +234,7 @@ export default function SecurityPage() {
             </Link>
             <Link
               href="/resources/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Security Resources
             </Link>

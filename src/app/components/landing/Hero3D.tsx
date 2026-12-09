@@ -225,10 +225,10 @@ export default function Hero3D() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative h-[400px] lg:h-[500px] order-first lg:order-last"
         >
-          <div className="absolute inset-0 bg-gradient-to-br from-blue-100/50 to-teal-100/50 rounded-3xl blur-3xl" />
+          <div className="absolute inset-0 bg-gradient-to-br from-teal-100/50 to-teal-100/50 rounded-3xl blur-3xl" />
           
           {!reducedMotion && (
-            <div className="relative h-full rounded-2xl overflow-hidden border border-slate-200/50 bg-gradient-to-br from-white/80 to-blue-50/50 backdrop-blur-sm shadow-2xl">
+            <div className="relative h-full rounded-2xl overflow-hidden border border-slate-200/50 bg-gradient-to-br from-white/80 to-teal-50/50 backdrop-blur-sm shadow-2xl">
               <Suspense fallback={
                 <div className="flex items-center justify-center h-full">
                   <div className="text-center">
@@ -248,7 +248,7 @@ export default function Hero3D() {
           )}
           
           {reducedMotion && (
-            <div className="relative h-full rounded-2xl overflow-hidden border border-slate-200/50 bg-gradient-to-br from-white/80 to-blue-50/50 backdrop-blur-sm shadow-2xl flex items-center justify-center">
+            <div className="relative h-full rounded-2xl overflow-hidden border border-slate-200/50 bg-gradient-to-br from-white/80 to-teal-50/50 backdrop-blur-sm shadow-2xl flex items-center justify-center">
               <div className="text-center px-8">
                 <FontAwesomeIcon icon={faRoute} className="h-16 w-16 text-highlight mb-4" />
                 <p className="text-lg font-semibold text-secondary">Fragment Trail Network</p>

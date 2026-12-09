@@ -325,7 +325,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </section>
 
         {/* Join Discussion CTA */}
-        <section className="mt-12 p-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg text-white">
+        <section className="mt-12 p-8 bg-gradient-to-r from-teal-600 to-purple-600 rounded-lg text-white">
           <h2 className="text-3xl font-bold mb-4">Discuss ${parsed.subject}</h2>
           <p className="text-lg mb-6">
             Join our community to discuss ${parsed.subject}, ask questions, and share your knowledge

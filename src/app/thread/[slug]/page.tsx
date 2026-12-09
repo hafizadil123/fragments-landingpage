@@ -274,7 +274,7 @@ export default async function ThreadPage({ params }: ThreadPageProps) {
             <span>Updated {new Date(thread.updatedAt).toLocaleDateString()}</span>
           </div>
           <div className="flex items-center space-x-2">
-            <span className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm capitalize">
+            <span className="px-3 py-1 bg-blue-100 text-slate-900 rounded-full text-sm capitalize">
               {thread.category?.replace("-", " ")}
             </span>
             <span className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm">

@@ -110,7 +110,7 @@ export default async function CategoryPage({
               </p>
               <Link
                 href="/blog/"
-                className="mt-4 inline-block text-sm font-semibold text-teal-600 transition-colors hover:text-blue-700"
+                className="mt-4 inline-block text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 Browse all posts
               </Link>
