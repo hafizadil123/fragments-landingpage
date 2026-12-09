@@ -18,11 +18,14 @@ export default function SearchPage() {
         <main className="flex-1">
           <Section className="bg-white border-b border-slate-200 py-12 sm:py-16">
             <div className="frag-container">
-              <h1 className="text-4xl font-serif font-bold text-slate-900 mb-4">
+              <p className="text-sm font-semibold uppercase tracking-wider text-teal-600 mb-3">
                 Search
+              </p>
+              <h1 className="text-4xl font-serif font-bold text-slate-900 mb-4">
+                Search discussions and articles
               </h1>
               <p className="text-xl text-slate-600 max-w-3xl">
-                Find topics and discussions.
+                Find educational topics, discussions, and blog posts across the platform.
               </p>
             </div>
           </Section>

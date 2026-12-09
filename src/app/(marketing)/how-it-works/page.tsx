@@ -165,21 +165,18 @@ export default function HowItWorks() {
         description="Rules and mechanisms that keep Fragments trustworthy for scholarly discourse in classrooms and cohorts"
         steps={howToSteps}
       />
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-10 sm:py-14">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-30 bg-[url('/about_header.png')] bg-cover bg-center"
-          aria-hidden
-        />
-        <div className="pointer-events-none absolute inset-0 bg-white/75" aria-hidden />
-        <div className="relative frag-container">
-          <div className="max-w-lg">
-            <p className="frag-hero-eyebrow">Product</p>
-            <h1 className="frag-hero-h1 mt-1.5">How it works</h1>
-            <p className="frag-hero-lead max-w-md">
-              Rules and mechanisms that keep Fragments trustworthy for scholarly
-              discourse in classrooms and cohorts.
-            </p>
-          </div>
+      <section className="border-b border-slate-200/80 bg-white py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p className="text-sm font-semibold uppercase tracking-wider text-teal-600 sm:text-base">
+            Product
+          </p>
+          <h1 className="mt-3 text-3xl font-serif font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+            How it works
+          </h1>
+          <p className="mt-4 max-w-2xl text-lg text-slate-600 sm:text-xl">
+            Rules and mechanisms that keep Fragments trustworthy for scholarly
+            discourse in classrooms and cohorts.
+          </p>
         </div>
       </section>
 
