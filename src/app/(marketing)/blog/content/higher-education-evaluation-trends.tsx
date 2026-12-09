@@ -67,7 +67,7 @@ export default function HigherEducationEvaluationTrends() {
         Blockchain credentials provide secure, verifiable records of learning achievements. Blockchain enables students to control their own credentials and share them selectively with employers and other institutions.
       </p>
       <p>
-        Integrated assessment platforms like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> connect admissions, learning, and program assessment into coherent systems. Integration provides comprehensive views of student and institutional performance.
+        Integrated assessment platforms like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> connect admissions, learning, and program assessment into coherent systems. Integration provides comprehensive views of student and institutional performance.
       </p>
 
       <h2 className="text-2xl font-bold text-secondary">FAQs</h2>

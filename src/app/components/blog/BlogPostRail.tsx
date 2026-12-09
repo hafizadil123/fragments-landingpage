@@ -23,11 +23,11 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
     <div className="space-y-6">
       {/* Newsletter Card */}
       <aside
-        className="rounded-xl border border-blue-200 bg-gradient-to-br from-blue-50 to-white p-5 shadow-sm ring-1 ring-blue-100/50"
+        className="rounded-xl border border-teal-200 bg-gradient-to-br from-teal-50 to-white p-5 shadow-sm ring-1 ring-teal-100/50"
         aria-label="Newsletter subscription"
       >
         <div className="flex items-center gap-2 mb-3">
-          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-600">
+          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-teal-600">
             <span className="text-xs font-bold text-white">✉</span>
           </div>
           <h3 className="text-sm font-bold text-secondary">Stay Updated</h3>
@@ -39,12 +39,12 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
           <input
             type="email"
             placeholder="Enter your email"
-            className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-textDark placeholder:text-slate-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-textDark placeholder:text-slate-400 focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-500/20"
             aria-label="Email address"
           />
           <button
             type="submit"
-            className="w-full rounded-lg bg-blue-600 px-3 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500/50"
+            className="w-full rounded-lg bg-teal-600 px-3 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-500/50"
           >
             Subscribe
           </button>
@@ -62,9 +62,9 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
             <Link
               key={category}
               href={`/blog/category/${categorySlug(category)}/`}
-              className={`rounded-full px-3 py-1.5 text-xs font-medium transition hover:bg-blue-50 hover:text-blue-600 ${
+              className={`rounded-full px-3 py-1.5 text-xs font-medium transition hover:bg-teal-50 hover:text-teal-600 ${
                 category === post.category
-                  ? 'bg-blue-600 text-white'
+                  ? 'bg-teal-600 text-white'
                   : 'bg-slate-100 text-textMuted'
               }`}
             >
@@ -97,7 +97,7 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
                   />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-xs font-bold leading-tight text-secondary line-clamp-2 group-hover:text-blue-600 transition">
+                  <p className="text-xs font-bold leading-tight text-secondary line-clamp-2 group-hover:text-teal-600 transition">
                     {item.title}
                   </p>
                   <p className="mt-1 text-[10px] font-medium text-textMuted">
@@ -134,7 +134,7 @@ export default function BlogPostRail({ post }: BlogPostRailProps) {
                     />
                   </div>
                   <div className="min-w-0">
-                    <p className="text-xs font-bold leading-tight text-secondary line-clamp-2 group-hover:text-blue-600 transition">
+                    <p className="text-xs font-bold leading-tight text-secondary line-clamp-2 group-hover:text-teal-600 transition">
                       {item.title}
                     </p>
                     <p className="mt-1 text-[10px] font-medium text-textMuted">

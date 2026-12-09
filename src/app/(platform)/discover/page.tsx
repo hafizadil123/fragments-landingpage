@@ -1,94 +1,58 @@
-import type { Metadata } from "next";
-import { Suspense } from "react";
-import DiscoverClient from "@/app/components/discuss/DiscoverClient";
-import { FeedSkeleton } from "@/app/components/discuss/FeedStates";
+import { Metadata } from "next";
+import { loadTopics } from "@/lib/database";
 import Link from "next/link";
-import { frontendAppBaseUrl } from "@/app/utils/frontendAppBaseUrl";
+import Card from "@/app/components/ui/Card";
+import Section from "@/app/components/ui/Section";
 
 export const metadata: Metadata = {
-  title: "Discover - FragmentTrails",
-  description: "Discover communities, topics, questions, and discussions on scholarship evaluation, interview assessment, and educational technology.",
-  alternates: { canonical: "/discover/" },
+  title: "Discover - Fragments",
+  description: "Discover new educational topics and conversations.",
 };
 
-export default function DiscoverPage() {
+export default async function DiscoverPage() {
+  const topics = await loadTopics();
+  
   return (
-    <div>
-      <header className="mb-6 sm:mb-8">
-        <h1 className="text-2xl font-bold tracking-tight text-secondary sm:text-3xl">
-          Discover
-        </h1>
-        <p className="mt-2 text-sm text-textMuted sm:text-base max-w-3xl">
-          Discover communities, topics, questions, and discussions on scholarship evaluation, interview assessment, and educational technology. Find relevant content that matches your interests and professional needs.
-        </p>
-      </header>
-
-      <section className="mb-8 rounded-lg bg-gradient-to-r from-orange-50 to-yellow-50 p-6 border border-orange-100">
-        <h2 className="text-lg font-bold text-secondary mb-3">Explore the FragmentTrails Ecosystem</h2>
-        <p className="text-sm text-textMuted mb-3">
-          FragmentTrails brings together scholarship committees, educators, and assessment professionals in a unified platform for structured discourse. The discover feature helps you find communities and discussions relevant to your specific interests and professional goals.
-        </p>
-        <p className="text-sm text-textMuted mb-3">
-          For scholarship committees, discover communities focused on evaluation criteria, interview techniques, and assessment tools. Connect with other committees to share best practices and learn from their experiences with different scholarship programs.
-        </p>
-        <p className="text-sm text-textMuted">
-          Educators can explore communities dedicated to classroom discourse, assessment strategies, and educational technology. Find discussions on teaching methods, student engagement techniques, and curriculum development that align with your educational goals.
-        </p>
-      </section>
-
-      <section className="mb-8">
-        <h2 className="text-lg font-bold text-secondary mb-3">What You Can Discover</h2>
-        <ul className="space-y-2 text-sm text-textMuted">
-          <li className="flex items-start gap-2">
-            <span className="text-accent font-bold">•</span>
-            <span><strong>Communities:</strong> Join focused groups on scholarship evaluation, interview assessment, classroom discourse, and educational technology.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-accent font-bold">•</span>
-            <span><strong>Topics:</strong> Browse trending topics and find discussions on specific subjects like bias reduction, rubric development, and AI moderation.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-accent font-bold">•</span>
-            <span><strong>Questions:</strong> Find Q&A threads where experts share insights on scholarship evaluation challenges and educational assessment strategies.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-accent font-bold">•</span>
-            <span><strong>Discussions:</strong> Explore structured fragment trails on complex topics that require detailed analysis and collaborative problem-solving.</span>
-          </li>
-        </ul>
-      </section>
-
-      <section className="mb-8">
-        <h2 className="text-lg font-bold text-secondary mb-3">Start Exploring</h2>
-        <p className="text-sm text-textMuted mb-4">
-          Use the discovery tools below to find content that matches your interests. Filter by community, topic, or content type to quickly locate the most relevant discussions and questions for your needs.
-        </p>
-      </section>
-
-      <Suspense fallback={<FeedSkeleton rows={5} />}>
-        <DiscoverClient />
-      </Suspense>
-
-      <section className="mt-8 rounded-lg bg-slate-50 p-6 border border-slate-200">
-        <h2 className="text-lg font-bold text-secondary mb-3">Join the Community</h2>
-        <p className="text-sm text-textMuted mb-4">
-          Ready to start exploring and contributing? Join FragmentTrails to discover communities, ask questions, and participate in structured discussions that produce lasting value for scholarship committees and educators.
-        </p>
-        <div className="flex flex-wrap gap-3">
-          <Link
-            href={`${frontendAppBaseUrl}/auth/register`}
-            className="rounded-lg bg-accent px-4 py-2 text-sm font-bold text-white transition hover:bg-accent-dark"
-          >
-            Start Free Trial
-          </Link>
-          <Link
-            href="/communities/"
-            className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-bold text-secondary transition hover:bg-slate-50"
-          >
-            Browse Communities
-          </Link>
+    <>
+      <Section className="bg-white border-b border-slate-200 py-12 sm:py-16">
+        <div className="frag-container">
+          <h1 className="text-4xl font-serif font-bold text-slate-900 mb-4">
+            Discover
+          </h1>
+          <p className="text-xl text-slate-600 max-w-3xl">
+            Find new topics and discussions tailored to your interests.
+          </p>
         </div>
-      </section>
-    </div>
+      </Section>
+
+      <Section className="py-12 sm:py-16">
+        <div className="frag-container">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {topics.map((topic) => {
+              const t = topic as typeof topic & { slug?: string; category?: string; description?: string };
+              return (
+                <Link key={topic.id} href={`/topic/${t.slug || topic.id}/`}>
+                  <Card className="p-6 h-full hover:shadow-lg transition-all hover:-translate-y-1">
+                    {t.category && (
+                      <span className="inline-block px-2 py-1 rounded bg-stone-100 text-slate-700 text-xs font-semibold mb-3">
+                        {t.category}
+                      </span>
+                    )}
+                    <h3 className="text-lg font-bold text-slate-900 mb-2">
+                      {topic.title}
+                    </h3>
+                    {t.description && (
+                      <p className="text-sm text-slate-600 line-clamp-3">
+                        {t.description}
+                      </p>
+                    )}
+                  </Card>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </Section>
+    </>
   );
 }

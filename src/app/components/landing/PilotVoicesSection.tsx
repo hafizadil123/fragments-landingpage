@@ -1,75 +1,68 @@
 "use client";
 
 import AnimateOnScroll from "./AnimateOnScroll";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { 
+  faGraduationCap, 
+  faChalkboardTeacher,
+  faUserGraduate,
+  faSchool
+} from "@fortawesome/free-solid-svg-icons";
 
-const voices = [
+const useCases = [
   {
-    quote:
-      "I finally have a place where students argue with evidence, not emojis. The trail format keeps AP-style rigor visible. Student engagement increased by 40% in the first month.",
-    name: "Jordan M.",
-    role: "High school social studies · U.S. pilot",
-    metrics: "40% increase in student engagement",
+    icon: faGraduationCap,
+    title: "AP & IB Programs",
+    description: "Structured trails help students practice evidence-based argumentation at the rigor required for college-level coursework.",
   },
   {
-    quote:
-      "Office hours used to mean repeating the same answer in twelve Slack threads. Now I drop one strong fragment and extend it in public. Reduced my office hour workload by 60%.",
-    name: "Riley K.",
-    role: "STEM lecturer · Research university",
-    metrics: "60% reduction in office hour workload",
+    icon: faChalkboardTeacher,
+    title: "Higher Education",
+    description: "Move seminar discussions online without losing depth—threaded trails preserve context and facilitate async participation.",
   },
   {
-    quote:
-      "As an independent tutor, I am tired of platforms that treat educators like content farms. Fragments puts reputation first. My students' writing scores improved by 25%.",
-    name: "Alex T.",
-    role: "Online writing coach · Independent educator",
-    metrics: "25% improvement in student writing scores",
+    icon: faUserGraduate,
+    title: "Independent Educators",
+    description: "Quality-based recognition and transparent moderation support instructors building their professional reputation.",
+  },
+  {
+    icon: faSchool,
+    title: "District-Wide Programs",
+    description: "Cohort controls, audit trails, and consistent standards scale from a single classroom to multi-department implementations.",
   },
 ];
 
 export default function PilotVoicesSection() {
   return (
-    <section id="voices" className="relative overflow-hidden py-16 sm:py-20">
-      <div
-        className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_80%_50%_at_50%_100%,rgba(45,212,191,0.12),transparent)]"
-        aria-hidden
-      />
+    <section id="use-cases" className="relative overflow-hidden border-y border-slate-800/60 bg-white py-16 sm:py-20">
       <div className="frag-container">
         <AnimateOnScroll className="max-w-2xl">
-          <p className="frag-eyebrow">From the field</p>
-          <h2 className="frag-title mt-2">What educators told us</h2>
-          <p className="frag-lead">
-            Themes from U.S. and international pilots—individual experiences
-            vary.
+          <p className="text-sm font-bold uppercase tracking-widest text-teal-400">Built with educators</p>
+          <h2 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">From K-12 to higher ed and beyond</h2>
+          <p className="mt-4 text-lg font-medium leading-relaxed text-slate-300">
+            Designed for structured academic discourse across educational contexts and disciplines.
           </p>
         </AnimateOnScroll>
 
-        <ul className="mt-12 grid gap-10 lg:grid-cols-3 lg:gap-8">
-          {voices.map((v, i) => (
-            <li key={v.name}>
+        <ul className="mt-12 grid gap-8 md:grid-cols-2 lg:gap-10">
+          {useCases.map((useCase, i) => (
+            <li key={useCase.title}>
               <AnimateOnScroll delayMs={i * 80}>
-                <blockquote className="relative rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
-                  <div className="absolute -top-3 left-6 rounded-full bg-gradient-to-r from-blue-500 to-teal-500 px-3 py-1 text-xs font-bold text-white">
-                    {v.metrics}
+                <article className="h-full rounded-2xl border border-slate-800 bg-stone-50/50 p-6 backdrop-blur-sm transition-all hover:border-teal-500/30 hover:shadow-lg hover:shadow-teal-500/10">
+                  <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500/20 to-cyan-600/20 text-teal-400 ring-1 ring-teal-500/30">
+                    <FontAwesomeIcon icon={useCase.icon} className="h-6 w-6" />
                   </div>
-                  <p className="mt-2 text-base font-medium leading-relaxed text-textDark">
-                    &ldquo;{v.quote}&rdquo;
+                  <h3 className="mt-4 text-xl font-bold text-white">
+                    {useCase.title}
+                  </h3>
+                  <p className="mt-2 text-base font-medium leading-relaxed text-slate-300">
+                    {useCase.description}
                   </p>
-                  <footer className="mt-4">
-                    <p className="text-sm font-bold text-secondary">{v.name}</p>
-                    <p className="mt-0.5 text-xs font-medium text-textMuted">
-                      {v.role}
-                    </p>
-                  </footer>
-                </blockquote>
+                </article>
               </AnimateOnScroll>
             </li>
           ))}
         </ul>
-
-        <p className="mt-10 max-w-2xl text-xs font-medium text-textMuted">
-          Quotes are illustrative composites from pilot interviews and research,
-          not endorsements by specific individuals or institutions.
-        </p>
       </div>
     </section>
   );

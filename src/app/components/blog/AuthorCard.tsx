@@ -10,7 +10,7 @@ export default function AuthorCard() {
     >
       <div className="flex items-start gap-4">
         {/* Avatar */}
-        <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-blue-600 text-white shadow-lg">
+        <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-teal-600 text-white shadow-lg">
           <span className="text-2xl font-bold">{SITE_NAME.charAt(0)}</span>
         </div>
 
@@ -30,7 +30,7 @@ export default function AuthorCard() {
               href="https://medium.com/@fragmentswebsite"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-black hover:text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-white hover:text-white"
               aria-label="Medium"
             >
               <FontAwesomeIcon icon={faMedium} className="h-4 w-4" />
@@ -39,7 +39,7 @@ export default function AuthorCard() {
               href="https://www.facebook.com/profile.php?id=61590392447978"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-blue-600 hover:text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-teal-600 hover:text-white"
               aria-label="Facebook"
             >
               <FontAwesomeIcon icon={faFacebook} className="h-4 w-4" />
@@ -57,7 +57,7 @@ export default function AuthorCard() {
               href="https://x.com/fragmenttrail"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-black hover:text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-white hover:text-white"
               aria-label="X (Twitter)"
             >
               <FontAwesomeIcon icon={faTwitter} className="h-4 w-4" />

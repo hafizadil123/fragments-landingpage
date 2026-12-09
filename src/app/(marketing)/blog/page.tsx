@@ -47,15 +47,15 @@ export default function BlogIndexPage() {
       />
       
       {/* Hero Section */}
-      <section className="border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-orange-400 sm:text-base">
+          <p className="text-sm font-semibold uppercase tracking-wider text-teal-600 sm:text-base">
             Blog
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="mt-3 text-3xl font-serif font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Ideas for Better Discussions
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-slate-300 sm:text-xl">
+          <p className="mt-4 max-w-2xl text-lg text-slate-600 sm:text-xl">
             Product updates, teaching tips, and how teams use Fragments in the wild.
           </p>
         </div>
@@ -71,7 +71,7 @@ export default function BlogIndexPage() {
           <div className="mb-10 flex flex-wrap gap-3">
             <Link
               href="/blog/"
-              className="rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
+              className="rounded-full bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-teal-700"
             >
               All Posts
             </Link>
@@ -79,7 +79,7 @@ export default function BlogIndexPage() {
               <Link
                 key={category}
                 href={`/blog/category/${category.toLowerCase().replace(/\s+/g, '-')}/`}
-                className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-blue-600"
+                className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600"
               >
                 {category}
               </Link>

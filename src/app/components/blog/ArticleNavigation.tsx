@@ -20,16 +20,16 @@ export default function ArticleNavigation({ currentSlug }: ArticleNavigationProp
       {previousPost && (
         <Link
           href={`/blog/${previousPost.slug}/`}
-          className="group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-blue-300 hover:shadow-md"
+          className="group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-teal-300 hover:shadow-md"
         >
-          <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-400 transition group-hover:bg-blue-100 group-hover:text-blue-600">
+          <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-400 transition group-hover:bg-teal-50 group-hover:text-teal-600">
             <FontAwesomeIcon icon={faArrowLeft} className="h-5 w-5" />
           </div>
           <div className="min-w-0 flex-1">
             <p className="text-[10px] font-bold uppercase tracking-wider text-textMuted">
               Previous
             </p>
-            <p className="mt-1 text-sm font-bold leading-tight text-secondary line-clamp-2 group-hover:text-blue-600 transition">
+            <p className="mt-1 text-sm font-bold leading-tight text-secondary line-clamp-2 group-hover:text-teal-600 transition">
               {previousPost.title}
             </p>
             <p className="mt-1 text-xs font-medium text-textMuted">
@@ -42,7 +42,7 @@ export default function ArticleNavigation({ currentSlug }: ArticleNavigationProp
       {nextPost && (
         <Link
           href={`/blog/${nextPost.slug}/`}
-          className={`group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-blue-300 hover:shadow-md ${
+          className={`group flex items-center gap-4 rounded-xl border border-slate-200/80 bg-white p-4 shadow-sm ring-1 ring-slate-100/80 transition hover:border-teal-300 hover:shadow-md ${
             previousPost ? 'sm:ml-auto' : 'sm:col-span-2'
           }`}
         >
@@ -50,14 +50,14 @@ export default function ArticleNavigation({ currentSlug }: ArticleNavigationProp
             <p className="text-[10px] font-bold uppercase tracking-wider text-textMuted">
               Next
             </p>
-            <p className="mt-1 text-sm font-bold leading-tight text-secondary line-clamp-2 group-hover:text-blue-600 transition">
+            <p className="mt-1 text-sm font-bold leading-tight text-secondary line-clamp-2 group-hover:text-teal-600 transition">
               {nextPost.title}
             </p>
             <p className="mt-1 text-xs font-medium text-textMuted">
               {nextPost.read}
             </p>
           </div>
-          <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-400 transition group-hover:bg-blue-100 group-hover:text-blue-600">
+          <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-400 transition group-hover:bg-teal-50 group-hover:text-teal-600">
             <FontAwesomeIcon icon={faArrowRight} className="h-5 w-5" />
           </div>
         </Link>

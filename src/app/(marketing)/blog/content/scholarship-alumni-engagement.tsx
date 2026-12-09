@@ -44,7 +44,7 @@ export default function ScholarshipAlumniEngagement() {
 
       <h2 className="text-2xl font-bold text-secondary">Technology for Alumni Engagement</h2>
       <p>
-        Technology platforms enable efficient alumni engagement at scale. Alumni management systems track contact information, engagement history, preferences, and giving history. These systems enable targeted communication, event management, and relationship tracking. Integrated platforms like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> can connect alumni data with program operations, creating comprehensive views of the scholarship lifecycle from application through alumni engagement.
+        Technology platforms enable efficient alumni engagement at scale. Alumni management systems track contact information, engagement history, preferences, and giving history. These systems enable targeted communication, event management, and relationship tracking. Integrated platforms like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> can connect alumni data with program operations, creating comprehensive views of the scholarship lifecycle from application through alumni engagement.
       </p>
       <p>
         Communication platforms facilitate regular outreach through email newsletters, social media, and program websites. Automated communication sequences can welcome new alumni, share updates, and invite participation in events. Personalization based on alumni data increases relevance and engagement. Analytics on communication effectiveness help programs refine their strategies over time.

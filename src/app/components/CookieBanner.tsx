@@ -15,13 +15,12 @@ export default function CookieBanner() {
     setVisible(readCookieConsent() === null);
   }, []);
 
+  // No padding needed for bottom-left card
   useEffect(() => {
     if (!visible) {
       document.body.style.paddingBottom = "";
       return;
     }
-    document.body.style.paddingBottom =
-      "max(8.5rem, calc(env(safe-area-inset-bottom, 0px) + 6rem))";
     return () => {
       document.body.style.paddingBottom = "";
     };
@@ -36,64 +35,51 @@ export default function CookieBanner() {
 
   return (
     <div
-      className="fixed inset-x-0 bottom-0 z-[100] px-4 pb-4 pt-2 sm:px-6 sm:pb-6"
+      className="fixed bottom-6 left-6 z-[100] max-w-sm"
       role="dialog"
       aria-modal="false"
       aria-labelledby="cookie-banner-title"
       aria-describedby="cookie-banner-desc"
     >
-      <div className="mx-auto max-w-4xl rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-2xl shadow-slate-900/15 ring-1 ring-slate-100 backdrop-blur-md sm:p-5">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
-          <div className="min-w-0 flex-1">
-            <h2
-              id="cookie-banner-title"
-              className="text-sm font-extrabold text-slate-900 sm:text-base"
-            >
-              Cookies & privacy
-            </h2>
-            <p
-              id="cookie-banner-desc"
-              className="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm"
-            >
-              We use cookies and similar technologies to run the site, measure
-              traffic, and—when enabled—show relevant ads (for example Google
-              AdSense). By clicking &quot;Accept all&quot;, you agree to optional cookies
-              for analytics and advertising. &quot;Essential only&quot; keeps required
-              cookies for security and basic functionality. See our{" "}
-              <Link
-                href="/cookies/"
-                className="font-semibold text-highlight-dark underline decoration-highlight/30 underline-offset-2 hover:text-secondary"
-              >
-                Cookie policy
-              </Link>{" "}
-              and{" "}
+      <div className="bg-white border border-slate-200 rounded-lg shadow-lg p-4">
+        <div className="flex items-start gap-3">
+          <div className="flex-1">
+            <p className="text-xs text-slate-700 leading-tight mb-3">
+              We use cookies to enhance your experience.{" "}
               <Link
                 href="/privacy/"
-                className="font-semibold text-highlight-dark underline decoration-highlight/30 underline-offset-2 hover:text-secondary"
+                className="font-semibold text-teal-600 hover:text-teal-700 underline"
               >
-                Privacy policy
-              </Link>{" "}
-              for details.
+                Learn more
+              </Link>
             </p>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                className="rounded-lg bg-teal-600 px-3 py-1.5 text-xs font-bold text-white shadow-sm hover:bg-teal-700 transition-all"
+                onClick={() => save("all")}
+                aria-label="Accept all cookies"
+              >
+                Accept
+              </button>
+              <button
+                type="button"
+                className="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-700 border border-slate-300 hover:bg-slate-50 transition-colors"
+                onClick={() => save("essential")}
+                aria-label="Accept only essential cookies"
+              >
+                Essential
+              </button>
+            </div>
           </div>
-          <div className="flex shrink-0 flex-col gap-2 sm:w-auto sm:min-w-[200px]">
-            <button
-              type="button"
-              className="rounded-xl bg-slate-900 px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-slate-800"
-              onClick={() => save("all")}
-              aria-label="Accept all cookies"
-            >
-              Accept all
-            </button>
-            <button
-              type="button"
-              className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-center text-sm font-bold text-slate-800 transition hover:bg-slate-50"
-              onClick={() => save("essential")}
-              aria-label="Accept only essential cookies"
-            >
-              Essential only
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={() => save("essential")}
+            className="text-slate-400 hover:text-slate-600"
+            aria-label="Close"
+          >
+            ×
+          </button>
         </div>
       </div>
     </div>

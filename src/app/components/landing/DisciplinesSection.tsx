@@ -12,7 +12,6 @@ import {
   faLanguage,
   faLeaf,
 } from "@fortawesome/free-solid-svg-icons";
-import AnimateOnScroll from "./AnimateOnScroll";
 
 const disciplines: { icon: IconDefinition; label: string }[] = [
   { icon: faBook, label: "History" },
@@ -32,32 +31,29 @@ export default function DisciplinesSection() {
   return (
     <section
       id="academic"
-      className="border-y border-slate-200/60 bg-gradient-to-b from-primary/50 via-white to-primary/40 py-16 sm:py-20 lg:py-24"
+      className="bg-stone-50 py-16 sm:py-20"
     >
       <div className="frag-container">
-        <AnimateOnScroll className="max-w-2xl">
-          <p className="frag-eyebrow">Subject coverage</p>
-          <h2 className="frag-title mt-2">
+        <div className="max-w-2xl">
+          <h2 className="text-3xl font-serif font-bold text-slate-900 sm:text-4xl">
             One format across disciplines
           </h2>
-          <p className="frag-lead">
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
             Humanities, sciences, math, and professional programs—same trail
             structure, adapted to how each field argues with evidence.
           </p>
-        </AnimateOnScroll>
+        </div>
 
-        <ul className="mx-auto mt-10 flex w-full max-w-4xl flex-wrap gap-x-6 gap-y-3 sm:mt-12">
+        <ul className="mx-auto mt-10 flex w-full max-w-4xl flex-wrap gap-x-3 gap-y-3 sm:mt-12">
           {disciplines.map((d, i) => (
-            <li key={d.label}>
-              <AnimateOnScroll delayMs={i * 30} threshold={0.05}>
-                <span className="inline-flex items-center gap-2 text-sm font-semibold text-secondary">
-                  <FontAwesomeIcon
-                    icon={d.icon}
-                    className="h-3.5 w-3.5 text-highlight-dark opacity-90"
-                  />
-                  {d.label}
-                </span>
-              </AnimateOnScroll>
+            <li key={`${d.label}-${i}`}>
+              <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-all hover:border-teal-500 hover:shadow-sm">
+                <FontAwesomeIcon
+                  icon={d.icon}
+                  className="h-3.5 w-3.5 text-slate-400"
+                />
+                {d.label}
+              </span>
             </li>
           ))}
         </ul>

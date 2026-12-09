@@ -72,17 +72,17 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
   const shareTitle = post.title;
 
   const shareButtons = [
-    { icon: faFacebook, label: 'Facebook', color: 'bg-blue-600', shareUrl: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}` },
+    { icon: faFacebook, label: 'Facebook', color: 'bg-teal-600', shareUrl: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}` },
     { icon: faTwitter, label: 'Twitter', color: 'bg-sky-500', shareUrl: `https://twitter.com/intent/tweet?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(shareTitle)}` },
-    { icon: faMedium, label: 'Medium', color: 'bg-black', shareUrl: `https://medium.com/@fragmentswebsite` },
+    { icon: faMedium, label: 'Medium', color: 'bg-white', shareUrl: `https://medium.com/@fragmentswebsite` },
     { icon: faWhatsapp, label: 'WhatsApp', color: 'bg-green-500', shareUrl: `https://api.whatsapp.com/send?text=${encodeURIComponent(shareTitle + ' ' + shareUrl)}` },
   ];
 
   const socialProfileButtons = [
-    { icon: faMedium, label: 'Medium', color: 'bg-black', link: 'https://medium.com/@fragmentswebsite' },
-    { icon: faFacebook, label: 'Facebook', color: 'bg-blue-600', link: 'https://www.facebook.com/profile.php?id=61590392447978' },
+    { icon: faMedium, label: 'Medium', color: 'bg-white', link: 'https://medium.com/@fragmentswebsite' },
+    { icon: faFacebook, label: 'Facebook', color: 'bg-teal-600', link: 'https://www.facebook.com/profile.php?id=61590392447978' },
     { icon: faInstagram, label: 'Instagram', color: 'bg-pink-600', link: 'https://www.instagram.com/fragmentswebsite/' },
-    { icon: faTwitter, label: 'X (Twitter)', color: 'bg-black', link: 'https://x.com/fragmenttrail' },
+    { icon: faTwitter, label: 'X (Twitter)', color: 'bg-white', link: 'https://x.com/fragmenttrail' },
   ];
 
   const copyToClipboard = () => {
@@ -94,7 +94,7 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
       {/* Reading Progress Bar */}
       <div className="fixed top-0 left-0 right-0 z-50 h-1 bg-slate-100">
         <div 
-          className="h-full bg-gradient-to-r from-blue-500 to-blue-600 transition-all duration-150 ease-out"
+          className="h-full bg-gradient-to-r from-teal-500 to-teal-600 transition-all duration-150 ease-out"
           style={{ width: `${readingProgress}%` }}
         />
       </div>
@@ -186,7 +186,7 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
                 href={`#${heading.id}`}
                 className={`block py-2 text-sm transition hover:text-secondary ${
                   activeHeading === heading.id
-                    ? 'font-bold text-blue-600'
+                    ? 'font-bold text-teal-600'
                     : heading.level === 3
                     ? 'pl-4 text-textMuted'
                     : 'text-textDark'

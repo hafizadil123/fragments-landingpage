@@ -50,7 +50,7 @@ export default function UniversitySelectionProcesses() {
         Committee-based decisions bring multiple perspectives to each application. Committees may include faculty, staff, students, and alumni who review applications collectively. Committee processes reduce individual bias and provide more comprehensive assessment.
       </p>
       <p>
-        Technology supports efficient processing of large applicant volumes. Application management systems, evaluation platforms, and analytics tools enable universities to handle thousands of applications while maintaining quality. Technology like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> enhances rather than replaces human judgment.
+        Technology supports efficient processing of large applicant volumes. Application management systems, evaluation platforms, and analytics tools enable universities to handle thousands of applications while maintaining quality. Technology like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> enhances rather than replaces human judgment.
       </p>
       <p>
         Quality assurance processes ensure evaluation standards are maintained. Universities conduct regular audits, monitor for bias, and provide ongoing training to evaluators. Quality assurance prevents drift and maintains fairness over time.

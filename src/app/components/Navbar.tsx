@@ -9,6 +9,7 @@ import {
   faBars,
   faChevronDown,
   faXmark,
+  faFire,
 } from "@fortawesome/free-solid-svg-icons";
 import { scrollToSection } from "../utils/navigation";
 import { frontendAppBaseUrl } from "../utils/frontendAppBaseUrl";
@@ -16,10 +17,10 @@ import { frontendAppBaseUrl } from "../utils/frontendAppBaseUrl";
 const appBase = frontendAppBaseUrl || "https://app.fragmenttrails.com";
 
 const navLinkClass =
-  "rounded-lg px-3 py-2 text-xs font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 sm:text-sm";
+  "rounded-lg px-3 py-2 text-xs font-medium text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 sm:text-sm";
 
 const moreItemClass =
-  "block w-full rounded-lg px-3 py-2.5 text-left text-xs font-medium text-slate-700 hover:bg-slate-50 sm:text-sm";
+  "block w-full rounded-lg px-3 py-2.5 text-left text-xs font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 sm:text-sm";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -52,14 +53,14 @@ export default function Navbar() {
   }, [moreOpen]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white backdrop-blur-xl shadow-sm transition-all duration-300">
       <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 xl:px-16">
         <Link
           href="/"
-          className="flex shrink-0 items-center gap-2.5 font-bold tracking-tight text-slate-900"
+          className="flex shrink-0 items-center gap-2.5 font-bold tracking-tight group"
           onClick={() => setOpen(false)}
         >
-          <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-slate-100 to-white ring-1 ring-slate-200/80">
+          <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-teal-500 to-teal-600 ring-1 ring-teal-500/50 group-hover:ring-teal-500 transition-all">
             <Image
               src="/logo-no-bg.png"
               alt="FragmentTrails Logo - AI-moderated classroom discussion platform"
@@ -67,10 +68,10 @@ export default function Navbar() {
               height={36}
               sizes="36px"
               fetchPriority="low"
-              className="object-contain p-1"
+              className="object-contain p-1 brightness-0 invert opacity-90"
             />
           </span>
-          <span className="text-base font-bold tracking-tight sm:text-lg">Fragments</span>
+          <span className="text-base font-bold tracking-tight sm:text-lg text-slate-900 group-hover:text-slate-700 transition-all">Fragments</span>
         </Link>
 
         <div className="hidden flex-1 items-center justify-end lg:flex">
@@ -82,32 +83,35 @@ export default function Navbar() {
             </li>
             <li>
               <Link
-                href="/explore/"
-                className={`${navLinkClass}${
-                  pathname.startsWith("/explore") ||
-                  pathname.startsWith("/trending") ||
-                  pathname.startsWith("/discussions") ||
-                  pathname.startsWith("/questions") ||
-                  pathname.startsWith("/communities") ||
-                  pathname.startsWith("/discover") ||
-                  pathname.startsWith("/following") ||
-                  pathname.startsWith("/saved") ||
-                  pathname.startsWith("/profiles")
+                href="/trending/"
+                className={`${navLinkClass} group inline-flex items-center gap-1.5 relative${
+                  pathname.startsWith("/trending")
                     ? " bg-slate-100 font-semibold text-slate-900"
                     : ""
                 }`}
               >
-                Preview
+                <FontAwesomeIcon icon={faFire} className="h-3.5 w-3.5 motion-safe:animate-[flicker_2s_ease-in-out_infinite]" />
+                Trending
+                <span className="relative flex h-2 w-2">
+                  <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
+                </span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-teal-600 transition-all duration-300 group-hover:w-full"></span>
               </Link>
             </li>
             <li>
-              <button type="button" onClick={goProductTour} className={navLinkClass}>
-                Product tour
-              </button>
-            </li>
-            <li>
-              <Link href="/about/" className={navLinkClass}>
-                About
+              <Link
+                href="/explore/"
+                className={`${navLinkClass}${
+                  pathname.startsWith("/explore") ||
+                  pathname.startsWith("/discussions") ||
+                  pathname.startsWith("/discover") ||
+                  pathname.startsWith("/topic/")
+                    ? " bg-slate-100 font-semibold text-slate-900"
+                    : ""
+                }`}
+              >
+                Explore
               </Link>
             </li>
             <li>
@@ -141,9 +145,32 @@ export default function Navbar() {
               </button>
               {moreOpen ? (
                 <ul
-                  className="absolute right-0 top-full z-50 mt-1 min-w-[10.5rem] rounded-xl border border-slate-200/90 bg-white py-1 shadow-lg ring-1 ring-slate-100/90"
+                  className="absolute right-0 top-full z-50 mt-1 min-w-[10.5rem] rounded-xl border border-slate-200 bg-white backdrop-blur-xl py-1 shadow-lg"
                   role="menu"
                 >
+                  <li role="none">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMoreOpen(false);
+                        goProductTour();
+                      }}
+                      className={moreItemClass}
+                      role="menuitem"
+                    >
+                      Product Tour
+                    </button>
+                  </li>
+                  <li role="none">
+                    <Link
+                      href="/about/"
+                      className={moreItemClass}
+                      role="menuitem"
+                      onClick={() => setMoreOpen(false)}
+                    >
+                      About
+                    </Link>
+                  </li>
                   <li role="none">
                     <Link
                       href="/contact/"
@@ -179,16 +206,16 @@ export default function Navbar() {
             </li>
           </ul>
 
-          <div className="flex items-center gap-2 border-l border-slate-200/90 pl-4 xl:gap-3 xl:pl-5">
+          <div className="flex items-center gap-2 border-l border-slate-200 pl-4 xl:gap-3 xl:pl-5">
             <a
               href={`${appBase}/auth/login`}
-              className="rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 ring-1 ring-slate-200/90 transition hover:bg-slate-50 xl:px-4"
+              className="rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 ring-1 ring-slate-300 transition hover:bg-slate-100 hover:ring-slate-400 xl:px-4"
             >
               Sign in
             </a>
             <a
               href={`${appBase}/auth/register`}
-              className="rounded-xl bg-accent px-3 py-2 text-sm font-bold text-white shadow-md shadow-orange-500/25 transition hover:bg-accent-dark xl:px-4"
+              className="rounded-xl bg-teal-600 px-3 py-2 text-sm font-bold text-white shadow-lg transition hover:bg-teal-700 xl:px-4"
             >
               Get started
             </a>
@@ -197,7 +224,7 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-slate-700 ring-1 ring-slate-200/90 lg:hidden"
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-slate-700 ring-1 ring-slate-300 hover:bg-slate-100 transition-colors lg:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
@@ -207,12 +234,12 @@ export default function Navbar() {
       </nav>
 
       {open ? (
-        <div className="border-t border-slate-200/80 bg-white px-4 sm:px-6 py-4 lg:hidden">
+        <div className="border-t border-slate-200 bg-white px-4 sm:px-6 py-4 lg:hidden">
           <ul className="flex flex-col gap-1">
             <li>
               <Link
                 href="/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-800 hover:bg-slate-50"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Home
@@ -220,36 +247,31 @@ export default function Navbar() {
             </li>
             <li>
               <Link
-                href="/explore/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-800 hover:bg-slate-50"
+                href="/trending/"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors inline-flex items-center gap-2"
                 onClick={() => setOpen(false)}
               >
-                Preview discussions
+                <FontAwesomeIcon icon={faFire} className="h-4 w-4 motion-safe:animate-[flicker_2s_ease-in-out_infinite]" />
+                Trending
+                <span className="relative flex h-2 w-2">
+                  <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
+                </span>
               </Link>
             </li>
             <li>
-              <button
-                type="button"
-                className="block w-full rounded-xl px-3 py-3 text-left text-sm font-medium text-slate-800 hover:bg-slate-50"
-                onClick={goProductTour}
-                aria-label="View product tour"
-              >
-                Product tour
-              </button>
-            </li>
-            <li>
               <Link
-                href="/about/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-800 hover:bg-slate-50"
+                href="/explore/"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
-                About
+                Explore
               </Link>
             </li>
             <li>
               <Link
                 href="/how-it-works/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-800 hover:bg-slate-50"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 How it works
@@ -258,7 +280,7 @@ export default function Navbar() {
             <li>
               <Link
                 href="/pricing/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-800 hover:bg-slate-50"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Pricing
@@ -267,7 +289,7 @@ export default function Navbar() {
             <li>
               <Link
                 href="/blog/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-800 hover:bg-slate-50"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Blog
@@ -276,23 +298,23 @@ export default function Navbar() {
             <li>
               <Link
                 href="/contact/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-800 hover:bg-slate-50"
+                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
                 Contact
               </Link>
             </li>
           </ul>
-          <div className="mt-4 flex flex-col gap-2 border-t border-slate-100 pt-4">
+          <div className="mt-4 flex flex-col gap-2 border-t border-slate-200 pt-4">
             <a
               href={`${appBase}/auth/login`}
-              className="block rounded-xl py-3 text-center text-sm font-semibold text-slate-800 ring-1 ring-slate-200"
+              className="block rounded-xl py-3 text-center text-sm font-semibold text-slate-700 ring-1 ring-slate-300 hover:bg-slate-100 transition-colors"
             >
               Sign in
             </a>
             <a
               href={`${appBase}/auth/register`}
-              className="block rounded-xl bg-accent py-3 text-center text-sm font-bold text-white shadow-md shadow-orange-500/20 transition hover:bg-accent-dark"
+              className="block rounded-xl bg-teal-600 py-3 text-center text-sm font-bold text-white shadow-lg hover:bg-teal-700 transition-all"
             >
               Get started
             </a>

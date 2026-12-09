@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Plus_Jakarta_Sans, Lora } from "next/font/google";
 import "./globals.css";
 import { ToastContainer } from "react-toastify";
 import CookieBanner from "./components/CookieBanner";
@@ -23,9 +23,18 @@ const fontSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
   display: "swap",
   adjustFontFallback: true,
-  variable: "--font-main",
+  variable: "--font-sans",
   weight: ["400", "500", "600", "700", "800"],
-  fallback: ["system-ui", "sans-serif"],
+  fallback: ["system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "sans-serif"],
+});
+
+const fontSerif = Lora({
+  subsets: ["latin"],
+  display: "swap",
+  adjustFontFallback: true,
+  variable: "--font-serif",
+  weight: ["400", "500", "600", "700"],
+  fallback: ["Georgia", "Cambria", "Times New Roman", "Times", "serif"],
 });
 
 export const viewport: Viewport = {
@@ -123,17 +132,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="bg-stone-50">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.clarity.ms" />
       </head>
-      <body className={`${fontSans.variable} font-sans antialiased`}>
+      <body className={`${fontSans.variable} ${fontSerif.variable} font-sans antialiased bg-stone-50 text-slate-900`}>
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-teal-600 focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2"
         >
           Skip to main content
         </a>

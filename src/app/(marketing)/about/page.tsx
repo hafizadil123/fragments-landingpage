@@ -81,16 +81,12 @@ export default function AboutPage() {
           availableLanguage: "English",
         }}
       />
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-10 sm:py-14">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
-          aria-hidden
-        />
-        <div className="relative frag-container">
-          <div className="max-w-lg">
-            <p className="frag-hero-eyebrow">About us</p>
-            <h1 className="frag-hero-h1 mt-1.5">About FragmentTrails</h1>
-            <p className="frag-hero-lead max-w-none">
+      <section className="bg-white py-16 sm:py-20 border-b border-slate-200">
+        <div className="frag-container">
+          <div className="max-w-3xl">
+            <span className="inline-block text-xs font-semibold uppercase tracking-wide text-teal-600 mb-3">About us</span>
+            <h1 className="text-4xl sm:text-5xl font-serif font-bold text-slate-900 mb-6">About FragmentTrails</h1>
+            <p className="text-xl leading-relaxed text-slate-600">
               A structured discussion platform enabling scholarship committees, educators, and institutions to conduct fair, evidence-based evaluations through academic discourse.
             </p>
           </div>
@@ -98,8 +94,8 @@ export default function AboutPage() {
       </section>
 
       <section className="border-b border-slate-200/80 bg-white py-12 sm:py-16">
-        <div className="frag-container text-center">
-          <h2 className="frag-title">Who We Serve</h2>
+        <div className="frag-container">
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Who We Serve</h2>
           <div className="mx-auto mt-8 grid max-w-5xl gap-6 md:grid-cols-3 md:gap-8">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-5 ring-1 ring-slate-100 sm:p-6">
               <FontAwesomeIcon icon={faBook} className="mx-auto h-9 w-9 text-amber-500" />
@@ -116,10 +112,10 @@ export default function AboutPage() {
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-5 ring-1 ring-slate-100 sm:p-6">
               <FontAwesomeIcon
                 icon={faChalkboardUser}
-                className="mx-auto h-9 w-9 text-blue-700"
+                className="mx-auto h-9 w-9 text-slate-900"
               />
               <p className="mt-3 text-sm font-medium leading-relaxed text-slate-700">
-                <span className="font-bold text-blue-800">Institutions</span> standardizing assessment processes across departments with collaborative evaluation tools and defensible records.
+                <span className="font-bold text-slate-900">Institutions</span> standardizing assessment processes across departments with collaborative evaluation tools and defensible records.
               </p>
             </div>
           </div>
@@ -128,7 +124,7 @@ export default function AboutPage() {
 
       <section className="border-b border-slate-200/80 bg-slate-50 py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Our Mission</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Our Mission</h2>
           <div className="mx-auto mt-8 max-w-3xl">
             <p className="text-base font-medium leading-relaxed text-slate-600">
               FragmentTrails was founded to address a critical challenge in educational assessment: the need for fair, consistent, and defensible evaluation processes. Traditional interviews and unstructured discussions often introduce bias, lack standardization, and fail to provide administrators with clear documentation of decision-making processes.
@@ -145,11 +141,11 @@ export default function AboutPage() {
 
       <section className="border-b border-slate-200/80 bg-white py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Our Values</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Our Values</h2>
           <div className="mx-auto mt-8 grid max-w-5xl gap-6 md:grid-cols-3">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faScaleBalanced} className="h-8 w-8 text-blue-600" />
-              <h3 className="mt-3 text-lg font-semibold text-secondary">Fair Evaluation</h3>
+              <FontAwesomeIcon icon={faScaleBalanced} className="h-8 w-8 text-teal-600" />
+              <h3 className="mt-3 text-lg font-bold text-slate-900">Fair Evaluation</h3>
               <p className="mt-2 text-base font-medium leading-relaxed text-slate-600">
                 Every assessment should be objective and defensible. Our structured discussion framework reduces bias and creates transparent documentation for administrative review.
               </p>
@@ -174,14 +170,14 @@ export default function AboutPage() {
 
       <section className="border-b border-slate-200/80 bg-slate-50 py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Our Team</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Our Team</h2>
           <p className="frag-lead mx-auto mt-3 max-w-2xl">
             A dedicated team combining expertise in educational assessment, artificial intelligence, and academic administration.
           </p>
           <div className="mx-auto mt-8 grid max-w-4xl gap-6 md:grid-cols-2">
             <div className="rounded-xl border border-slate-200/90 bg-white p-6 ring-1 ring-slate-100">
               <div className="flex items-center gap-4">
-                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-teal-500 text-2xl font-bold text-white">
+                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-teal-500 text-2xl font-bold text-white">
                   FD
                 </div>
                 <div>
@@ -241,7 +237,7 @@ export default function AboutPage() {
 
       <section className="bg-white py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Platform Capabilities</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Platform Capabilities</h2>
           <div className="mx-auto mt-8 grid max-w-5xl gap-5 md:grid-cols-2">
             {[
               {
@@ -260,7 +256,7 @@ export default function AboutPage() {
                 icon: faLock,
                 title: "Two-stage quality moderation",
                 body: "Automated screening for plagiarism and baseline quality, followed by human review for tone and academic alignment, ensures all content meets standards.",
-                border: "border-l-blue-600",
+                border: "border-l-teal-600",
               },
               {
                 icon: faCertificate,

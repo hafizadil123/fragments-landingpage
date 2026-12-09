@@ -119,7 +119,7 @@ function PlanCard({ plan }: { plan: Plan }) {
 
   const shell =
     isPopular
-      ? "border-secondary/45 ring-2 ring-secondary/20 shadow-md"
+      ? "border-teal-600/45 ring-2 ring-teal-600/20 shadow-md"
       : isPremium
         ? "border-accent/35 ring-2 ring-accent/15 shadow-md"
         : "border-slate-200/90";
@@ -130,7 +130,7 @@ function PlanCard({ plan }: { plan: Plan }) {
     >
       {(isPopular || isPremium) && (
         <div
-          className={`absolute left-0 right-0 top-0 h-1 ${isPopular ? "bg-secondary" : "bg-accent"}`}
+          className={`absolute left-0 right-0 top-0 h-1 ${isPopular ? "bg-teal-600" : "bg-accent"}`}
           aria-hidden
         />
       )}
@@ -138,7 +138,7 @@ function PlanCard({ plan }: { plan: Plan }) {
       <div className={isPopular || isPremium ? "pt-3" : "pt-1"}>
         {isPopular ? (
           <p className="mb-3 text-center">
-            <span className="inline-flex rounded-full bg-secondary/12 px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-secondary sm:text-[10px]">
+            <span className="inline-flex rounded-full bg-teal-600/12 px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-teal-600 sm:text-[10px]">
               Most popular
             </span>
           </p>
@@ -151,11 +151,11 @@ function PlanCard({ plan }: { plan: Plan }) {
           </p>
         ) : null}
 
-        <h3 className="text-center text-base font-bold text-secondary sm:text-lg">
+        <h3 className="text-center text-base font-bold text-slate-900 sm:text-lg">
           {plan.name}
         </h3>
         <div className="mt-2 text-center">
-          <span className="text-xl font-extrabold tracking-tight text-secondary sm:text-2xl">
+          <span className="text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
             {plan.price}
           </span>
           <span className="text-xs font-semibold text-textMuted sm:text-sm">
@@ -187,10 +187,10 @@ function PlanCard({ plan }: { plan: Plan }) {
           href={plan.href}
           className={
             isPopular
-              ? "frag-btn-navy mt-6 w-full"
+              ? "mt-6 w-full inline-flex items-center justify-center rounded-lg bg-teal-600 px-4 py-2.5 text-center text-xs font-bold text-white shadow-sm transition hover:bg-teal-700 sm:text-sm"
               : isPremium
                 ? "frag-btn-primary mt-6 w-full"
-                : "mt-6 inline-flex w-full items-center justify-center rounded-lg border-2 border-secondary bg-white px-4 py-2.5 text-center text-xs font-bold text-secondary shadow-sm transition hover:bg-secondary hover:text-white sm:text-sm"
+                : "mt-6 inline-flex w-full items-center justify-center rounded-lg border-2 border-teal-600 bg-white px-4 py-2.5 text-center text-xs font-bold text-teal-600 shadow-sm transition hover:bg-teal-600 hover:text-white sm:text-sm"
           }
         >
           {plan.cta}
@@ -207,15 +207,14 @@ export default function PricingPage() {
     <div className="min-w-0 flex-1 space-y-12 sm:space-y-14">
       <section
         id="pricing"
-        className="border-y border-slate-200/60 bg-gradient-to-b from-primary/50 via-white to-white py-10 sm:py-14"
+        className="border-b border-slate-200 bg-white py-10 sm:py-14"
         aria-labelledby="learners-heading"
       >
-        <div className="mx-auto max-w-4xl text-center">
-          <p className="frag-eyebrow">Learners</p>
-          <h2 id="learners-heading" className="frag-title mt-2">
+        <div className="mx-auto max-w-4xl">
+          <h2 id="learners-heading" className="text-3xl font-serif font-bold text-slate-900 mb-3">
             For learners
           </h2>
-          <p className="frag-lead mx-auto mt-2 max-w-lg">
+          <p className="text-lg text-slate-600 mb-8">
             Read, join trails, and discuss—pick ad-supported Basic or focused Pro.
           </p>
         </div>
@@ -227,15 +226,14 @@ export default function PricingPage() {
       </section>
 
       <section
-        className="border-b border-slate-200/60 bg-white pb-10 sm:pb-14"
+        className="border-b border-slate-200 bg-stone-50 py-10 sm:py-14"
         aria-labelledby="educators-heading"
       >
-        <div className="mx-auto max-w-4xl text-center">
-          <p className="frag-eyebrow">Educators</p>
-          <h2 id="educators-heading" className="frag-title mt-2">
+        <div className="mx-auto max-w-4xl">
+          <h2 id="educators-heading" className="text-3xl font-serif font-bold text-slate-900 mb-3">
             For educators
           </h2>
-          <p className="frag-lead mx-auto mt-2 max-w-lg">
+          <p className="text-lg text-slate-600 mb-8">
             Create fragments and trails, see analytics, and scale with your cohorts.
           </p>
         </div>
@@ -247,9 +245,8 @@ export default function PricingPage() {
       </section>
 
       <section className="mx-auto max-w-2xl pb-6" aria-labelledby="faq-heading">
-        <div className="text-center">
-          <p className="frag-eyebrow">Support</p>
-          <h2 id="faq-heading" className="frag-title mt-2">
+        <div>
+          <h2 id="faq-heading" className="text-3xl font-serif font-bold text-slate-900 mb-6">
             Frequently asked questions
           </h2>
         </div>
@@ -304,28 +301,22 @@ export default function PricingPage() {
           answer: faq.a,
         }))}
       />
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-10 sm:py-14">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
-          aria-hidden
-        />
-        <div className="relative frag-container">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="frag-hero-eyebrow">Pricing</p>
-            <h1 className="frag-hero-h1 mt-1.5">Choose your Fragments journey</h1>
-            <p className="frag-hero-lead mx-auto !max-w-xl text-balance">
-              Whether you are here to learn or to teach, pick a plan that matches how
+      <section className="border-b border-slate-200 bg-white py-16 sm:py-20">
+        <div className="frag-container">
+          <div className="max-w-3xl">
+            <span className="inline-block text-xs font-semibold uppercase tracking-wide text-teal-600 mb-3">Pricing</span>
+            <h1 className="text-4xl sm:text-5xl font-serif font-bold text-slate-900 mb-6">Choose your Fragments journey</h1>
+            <p className="text-xl leading-relaxed text-slate-600">
+              Whether you're here to learn or to teach, pick a plan that matches how
               you use fragment trails.
             </p>
           </div>
         </div>
       </section>
 
-      <div className="bg-slate-50/50">
+      <div className="bg-stone-50">
         <div className="frag-container py-10 sm:py-12">
-          <div className="flex flex-col">
-            {mainColumn}
-          </div>
+          {mainColumn}
         </div>
       </div>
     </>

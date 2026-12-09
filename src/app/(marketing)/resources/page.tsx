@@ -64,7 +64,7 @@ export default function ResourcesPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div
           className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
           aria-hidden
@@ -73,7 +73,7 @@ export default function ResourcesPage() {
           <p className="text-sm font-semibold uppercase tracking-wider text-orange-400 sm:text-base">
             Resources
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="mt-3 text-3xl font-bold font-serif tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Assessment Resources & Implementation Guides
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-slate-300 sm:text-xl">
@@ -89,7 +89,7 @@ export default function ResourcesPage() {
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-2 lg:grid-cols-3">
             {/* Documentation */}
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100 transition-transform hover:scale-105">
-              <FontAwesomeIcon icon={faBook} className="h-10 w-10 text-blue-600" />
+              <FontAwesomeIcon icon={faBook} className="h-10 w-10 text-teal-600" />
               <h3 className="mt-4 text-lg font-semibold text-secondary">
                 Documentation
               </h3>
@@ -99,7 +99,7 @@ export default function ResourcesPage() {
               </p>
               <Link
                 href="/blog/"
-                className="mt-4 inline-flex items-center text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"
+                className="mt-4 inline-flex items-center text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 View guides →
               </Link>
@@ -214,7 +214,7 @@ export default function ResourcesPage() {
               </p>
               <Link
                 href="/blog/"
-                className="mt-4 inline-flex items-center text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"
+                className="mt-4 inline-flex items-center text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 Read guide →
               </Link>
@@ -229,7 +229,7 @@ export default function ResourcesPage() {
               </p>
               <Link
                 href="/blog/"
-                className="mt-4 inline-flex items-center text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"
+                className="mt-4 inline-flex items-center text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 Read guide →
               </Link>
@@ -244,7 +244,7 @@ export default function ResourcesPage() {
               </p>
               <Link
                 href="/blog/"
-                className="mt-4 inline-flex items-center text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"
+                className="mt-4 inline-flex items-center text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 Read guide →
               </Link>
@@ -259,7 +259,7 @@ export default function ResourcesPage() {
               </p>
               <Link
                 href="/blog/"
-                className="mt-4 inline-flex items-center text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"
+                className="mt-4 inline-flex items-center text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 Read guide →
               </Link>
@@ -279,13 +279,13 @@ export default function ResourcesPage() {
           <div className="mt-8 flex justify-center gap-4">
             <Link
               href="/contact/"
-              className="rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Contact Support
             </Link>
             <Link
               href="/blog/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-blue-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Browse Blog
             </Link>

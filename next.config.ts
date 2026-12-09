@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",
+  // Removed "output: export" to enable API routes for trending topics system
   trailingSlash: true,
   images: {
     unoptimized: true,

@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faChevronDown, faChevronUp } from "@fortawesome/free-solid-svg-icons";
-import AnimateOnScroll from "./AnimateOnScroll";
 
 const faqs = [
   {
@@ -58,18 +57,17 @@ export default function FAQSection() {
   return (
     <section
       id="faq"
-      className="border-y border-slate-200/60 bg-gradient-to-b from-white via-primary/20 to-white py-16 sm:py-20 lg:py-24"
+      className="bg-white py-16 sm:py-20"
     >
       <div className="frag-container">
-        <AnimateOnScroll className="max-w-2xl">
-          <p className="frag-eyebrow">FAQ</p>
-          <h2 className="frag-title mt-2">Questions, answered</h2>
-          <p className="frag-lead">
+        <div className="max-w-2xl">
+          <h2 className="text-3xl font-serif font-bold text-slate-900 sm:text-4xl">Questions, answered</h2>
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
             Short answers on trails, moderation, evaluation, and scale.
           </p>
-        </AnimateOnScroll>
+        </div>
 
-        <ul className="mx-auto mt-10 max-w-3xl divide-y divide-slate-200/80 border-y border-slate-200/80">
+        <ul className="mx-auto mt-10 max-w-3xl divide-y divide-slate-200">
           {faqs.map((faq, index) => {
             const open = openIndex === index;
             return (
@@ -78,18 +76,18 @@ export default function FAQSection() {
                   type="button"
                   onClick={() => toggle(index)}
                   aria-expanded={open}
-                  className="flex w-full items-start justify-between gap-4 py-5 text-left transition hover:text-highlight-dark"
+                  className="flex w-full items-start justify-between gap-4 py-5 text-left transition hover:text-teal-600"
                 >
-                  <span className="text-base font-bold text-secondary">
+                  <span className="text-base font-semibold text-slate-900">
                     {faq.question}
                   </span>
                   <FontAwesomeIcon
                     icon={open ? faChevronUp : faChevronDown}
-                    className="mt-1 h-3.5 w-3.5 shrink-0 text-textMuted"
+                    className="mt-1 h-3.5 w-3.5 shrink-0 text-slate-400"
                   />
                 </button>
                 {open ? (
-                  <p className="pb-5 pr-8 text-sm font-medium leading-relaxed text-textMuted sm:text-[0.9375rem]">
+                  <p className="pb-5 pr-8 text-sm leading-relaxed text-slate-600">
                     {faq.answer}
                   </p>
                 ) : null}

@@ -2,54 +2,45 @@
 
 import Link from "next/link";
 import { frontendAppBaseUrl } from "../../utils/frontendAppBaseUrl";
-import AnimateOnScroll from "./AnimateOnScroll";
 
 export default function FinalCtaSection() {
   return (
     <section
       id="journey"
-      className="relative overflow-hidden py-16 sm:py-24"
+      className="bg-stone-50 py-16 sm:py-24"
     >
-      <div
-        className="absolute inset-0 bg-gradient-to-br from-secondary-dark via-secondary to-slate-900"
-        aria-hidden
-      />
-      <div
-        className="absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_25%_25%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_85%_55%,rgba(251,146,60,0.15),transparent_40%)]"
-        aria-hidden
-      />
-      <AnimateOnScroll className="relative frag-container">
+      <div className="frag-container">
         <div className="mx-auto max-w-3xl text-center">
-        <h2 className="text-balance text-2xl font-bold tracking-tight text-white sm:text-3xl">
+        <h2 className="text-3xl font-serif font-bold text-slate-900 sm:text-4xl lg:text-5xl">
           Bring Fragments to your learners this term
         </h2>
-        <p className="mx-auto mt-4 max-w-xl text-base font-medium leading-relaxed text-primary/95">
+        <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-slate-600">
           Free account in minutes. Invite your cohort, launch a trail—no sales
           call required.
         </p>
-        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Link
             href={`${frontendAppBaseUrl}/auth/register`}
-            className="frag-btn-primary inline-flex min-w-[10rem] px-6 py-3 text-sm shadow-md shadow-orange-500/25 sm:min-w-[11rem]"
+            className="inline-flex min-w-[12rem] items-center justify-center rounded-lg bg-teal-600 px-8 py-4 text-base font-bold text-white shadow-lg transition hover:bg-teal-700 hover:shadow-xl"
           >
-            Create free account
+            Get started
           </Link>
           <Link
             href={`${frontendAppBaseUrl}/auth/login`}
-            className="inline-flex min-w-[10rem] items-center justify-center rounded-lg border-2 border-white/35 bg-white/10 px-6 py-3 text-sm font-bold text-white backdrop-blur transition hover:border-highlight-light/50 hover:bg-white/15 sm:min-w-[11rem]"
+            className="inline-flex min-w-[12rem] items-center justify-center rounded-lg border-2 border-slate-300 bg-white px-8 py-4 text-base font-bold text-slate-900 transition hover:border-teal-500 hover:bg-slate-50"
           >
-            I already have access
+            Sign in
           </Link>
         </div>
-        <p className="mt-6 text-xs font-medium text-primary/70">
+        <p className="mt-6 text-sm text-slate-600">
           Need a district-wide rollout or custom terms?{" "}
-          <Link href="/contact/" className="text-highlight-light underline-offset-2 hover:underline">
+          <Link href="/contact/" className="text-teal-600 underline-offset-2 hover:underline">
             Talk to our team
           </Link>
           .
         </p>
         </div>
-      </AnimateOnScroll>
+      </div>
     </section>
   );
 }

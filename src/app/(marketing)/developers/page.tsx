@@ -61,7 +61,7 @@ export default function DevelopersPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div
           className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
           aria-hidden
@@ -70,7 +70,7 @@ export default function DevelopersPage() {
           <p className="text-sm font-semibold uppercase tracking-wider text-orange-400 sm:text-base">
             Developers
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="mt-3 text-3xl font-bold font-serif tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             API Documentation & Integration
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-slate-300 sm:text-xl">
@@ -85,7 +85,7 @@ export default function DevelopersPage() {
           <h2 className="frag-title text-center">API Overview</h2>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-3">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faCode} className="h-10 w-10 text-blue-600" />
+              <FontAwesomeIcon icon={faCode} className="h-10 w-10 text-teal-600" />
               <h3 className="mt-4 text-lg font-semibold text-secondary">
                 RESTful API
               </h3>
@@ -121,7 +121,7 @@ export default function DevelopersPage() {
           <h2 className="frag-title text-center">Key API Endpoints</h2>
           <div className="mx-auto mt-12 max-w-4xl space-y-4">
             <div className="rounded-lg border border-slate-200 bg-white p-4">
-              <code className="text-sm font-mono text-blue-600">GET /api/v1/evaluations</code>
+              <code className="text-sm font-mono text-teal-600">GET /api/v1/evaluations</code>
               <p className="mt-2 text-sm text-slate-600">Retrieve all evaluations with filtering and pagination options</p>
             </div>
             <div className="rounded-lg border border-slate-200 bg-white p-4">
@@ -129,7 +129,7 @@ export default function DevelopersPage() {
               <p className="mt-2 text-sm text-slate-600">Create new candidate records and initiate evaluation processes</p>
             </div>
             <div className="rounded-lg border border-slate-200 bg-white p-4">
-              <code className="text-sm font-mono text-blue-600">GET /api/v1/committees/:id/members</code>
+              <code className="text-sm font-mono text-teal-600">GET /api/v1/committees/:id/members</code>
               <p className="mt-2 text-sm text-slate-600">Access committee member information and assignment details</p>
             </div>
             <div className="rounded-lg border border-slate-200 bg-white p-4">
@@ -137,7 +137,7 @@ export default function DevelopersPage() {
               <p className="mt-2 text-sm text-slate-600">Submit evaluation scores and feedback for candidate assessments</p>
             </div>
             <div className="rounded-lg border border-slate-200 bg-white p-4">
-              <code className="text-sm font-mono text-blue-600">GET /api/v1/analytics/reports</code>
+              <code className="text-sm font-mono text-teal-600">GET /api/v1/analytics/reports</code>
               <p className="mt-2 text-sm text-slate-600">Generate comprehensive analytics reports and performance metrics</p>
             </div>
           </div>
@@ -209,7 +209,7 @@ export default function DevelopersPage() {
                 Official Python SDK for FragmentTrails API integration. Includes comprehensive documentation, examples, and support for async operations.
               </p>
               <div className="mt-4">
-                <span className="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-700">
+                <span className="inline-flex items-center rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-700">
                   pip install fragmenttrails
                 </span>
               </div>
@@ -250,13 +250,13 @@ export default function DevelopersPage() {
           <div className="mt-8 flex justify-center gap-4">
             <Link
               href="/contact/"
-              className="rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Contact Developers
             </Link>
             <Link
               href="/resources/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-blue-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               View Resources
             </Link>

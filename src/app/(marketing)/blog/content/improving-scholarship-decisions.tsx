@@ -58,7 +58,7 @@ export default function ImprovingScholarshipDecisions() {
 
       <h2 className="text-2xl font-bold text-secondary">Technology Support</h2>
       <p>
-        Decision support platforms provide tools for structured evaluation, data collection, analytics, and reporting. Technology like <Link href="/blog/" className="text-blue-600 hover:underline">FragmentTrails</Link> enables data-driven decision-making at scale while reducing administrative burden.
+        Decision support platforms provide tools for structured evaluation, data collection, analytics, and reporting. Technology like <Link href="/blog/" className="text-teal-600 hover:underline">FragmentTrails</Link> enables data-driven decision-making at scale while reducing administrative burden.
       </p>
       <p>
         Analytics dashboards provide real-time insights into decision processes. Dashboards can show evaluator performance, score distributions, demographic outcomes, and other metrics that inform quality improvement. Visibility enables proactive management.

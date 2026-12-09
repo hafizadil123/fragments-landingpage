@@ -260,7 +260,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             <div className="mb-6">
               <Link
                 href={`/blog/category/${categorySlug(post.category)}/`}
-                className="inline-flex items-center rounded-full bg-blue-600 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-blue-700"
+                className="inline-flex items-center rounded-full bg-teal-600 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-teal-700"
               >
                 {post.category}
               </Link>
@@ -276,7 +276,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
 
             {/* Blog Content */}
-            <div className="prose prose-lg max-w-none space-y-4 rounded-xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100/80 sm:px-8 sm:py-10 lg:px-10 lg:py-12 text-base font-medium leading-relaxed text-textDark prose-headings:font-bold prose-headings:text-secondary prose-h2:text-2xl prose-h2:mt-8 prose-h2:mb-4 prose-h3:text-xl prose-h3:mt-6 prose-h3:mb-3 prose-p:leading-relaxed prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-secondary prose-code:bg-slate-100 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:text-sm prose-blockquote:border-l-4 prose-blockquote:border-blue-500 prose-blockquote:bg-slate-50 prose-blockquote:pl-4 prose-blockquote:italic prose-blockquote:text-textMuted prose-ul:list-disc prose-ol:list-decimal prose-li:my-2">
+            <div className="prose prose-lg max-w-none space-y-4 rounded-xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100/80 sm:px-8 sm:py-10 lg:px-10 lg:py-12 text-base font-medium leading-relaxed text-textDark prose-headings:font-bold prose-headings:text-secondary prose-h2:text-2xl prose-h2:mt-8 prose-h2:mb-4 prose-h3:text-xl prose-h3:mt-6 prose-h3:mb-3 prose-p:leading-relaxed prose-a:text-teal-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-secondary prose-code:bg-slate-100 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:text-sm prose-blockquote:border-l-4 prose-blockquote:border-teal-500 prose-blockquote:bg-slate-50 prose-blockquote:pl-4 prose-blockquote:italic prose-blockquote:text-textMuted prose-ul:list-disc prose-ol:list-decimal prose-li:my-2">
               <PostBody slug={slug} />
             </div>
 
@@ -292,26 +292,26 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <Link
                   key={index}
                   href={`/blog/category/${post.category.toLowerCase().replace(/\s+/g, '-')}/`}
-                  className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-blue-600"
+                  className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
                 >
                   {tag}
                 </Link>
               ))}
               <Link
                 href={`/blog/category/${post.category.toLowerCase().replace(/\s+/g, '-')}/`}
-                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-blue-600"
+                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
               >
                 {post.category}
               </Link>
               <Link
                 href="/blog/"
-                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-blue-600"
+                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
               >
                 Scholarship
               </Link>
               <Link
                 href="/blog/"
-                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-blue-100 hover:text-blue-600"
+                className="rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-textMuted transition hover:bg-teal-50 hover:text-teal-600"
               >
                 Interview
               </Link>

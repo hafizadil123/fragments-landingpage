@@ -63,7 +63,7 @@ export default function SolutionsPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="relative overflow-hidden border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div
           className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_20%_30%,rgba(45,212,191,0.35),transparent_45%),radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.25),transparent_40%)]"
           aria-hidden
@@ -88,7 +88,7 @@ export default function SolutionsPage() {
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-2">
             {/* Scholarship Programs */}
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-8 ring-1 ring-slate-100">
-              <FontAwesomeIcon icon={faGraduationCap} className="h-12 w-12 text-blue-600" />
+              <FontAwesomeIcon icon={faGraduationCap} className="h-12 w-12 text-teal-600" />
               <h3 className="mt-4 text-xl font-semibold text-secondary">
                 Scholarship Programs
               </h3>
@@ -99,25 +99,25 @@ export default function SolutionsPage() {
               </p>
               <ul className="mt-4 space-y-2">
                 <li className="flex items-start gap-2 text-sm font-medium text-slate-600">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600" />
                   AI-moderated interview evaluations
                 </li>
                 <li className="flex items-start gap-2 text-sm font-medium text-slate-600">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600" />
                   Structured scoring rubrics
                 </li>
                 <li className="flex items-start gap-2 text-sm font-medium text-slate-600">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600" />
                   Bias reduction frameworks
                 </li>
                 <li className="flex items-start gap-2 text-sm font-medium text-slate-600">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600" />
                   Comprehensive analytics
                 </li>
               </ul>
               <Link
                 href="/services/scholarship-tracking-and-review-system/"
-                className="mt-6 inline-flex items-center text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"
+                className="mt-6 inline-flex items-center text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 Learn more →
               </Link>
@@ -243,7 +243,7 @@ export default function SolutionsPage() {
           <h2 className="frag-title text-center">Why Choose FragmentTrails?</h2>
           <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-3">
             <div className="text-center">
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-blue-100 text-2xl font-bold text-blue-600">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-teal-50 text-2xl font-bold text-teal-600">
                 40%
               </div>
               <h3 className="mt-4 text-lg font-semibold text-secondary">
@@ -293,13 +293,13 @@ export default function SolutionsPage() {
           <div className="mt-8 flex justify-center gap-4">
             <Link
               href="/contact/"
-              className="rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Contact Sales
             </Link>
             <Link
               href="/features/"
-              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-500 hover:text-blue-600 sm:px-8 sm:py-3.5 sm:text-base"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-teal-500 hover:text-teal-600 sm:px-8 sm:py-3.5 sm:text-base"
             >
               Explore Features
             </Link>

@@ -74,15 +74,15 @@ export default async function CategoryPage({
       />
 
       {/* Hero Section */}
-      <section className="border-b border-slate-200/80 bg-slate-900 py-16 sm:py-20">
+      <section className="border-b border-slate-200/80 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-orange-400 sm:text-base">
+          <p className="text-sm font-semibold uppercase tracking-wider text-teal-600 sm:text-base">
             Category
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h1 className="mt-3 text-3xl font-serif font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
             {categoryName}
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-slate-300 sm:text-xl">
+          <p className="mt-4 max-w-2xl text-lg text-slate-600 sm:text-xl">
             {categoryPosts.length} articles on {categoryName.toLowerCase()}
           </p>
           <Link
@@ -110,7 +110,7 @@ export default async function CategoryPage({
               </p>
               <Link
                 href="/blog/"
-                className="mt-4 inline-block text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700"
+                className="mt-4 inline-block text-sm font-semibold text-teal-600 transition-colors hover:text-slate-900"
               >
                 Browse all posts
               </Link>
