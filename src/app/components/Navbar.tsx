@@ -84,14 +84,19 @@ export default function Navbar() {
             <li>
               <Link
                 href="/trending/"
-                className={`${navLinkClass} inline-flex items-center gap-1.5${
+                className={`${navLinkClass} group inline-flex items-center gap-1.5 relative${
                   pathname.startsWith("/trending")
                     ? " bg-slate-100 font-semibold text-slate-900"
                     : ""
                 }`}
               >
-                <FontAwesomeIcon icon={faFire} className="h-3.5 w-3.5" />
+                <FontAwesomeIcon icon={faFire} className="h-3.5 w-3.5 motion-safe:animate-[flicker_2s_ease-in-out_infinite]" />
                 Trending
+                <span className="relative flex h-2 w-2">
+                  <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
+                </span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-teal-600 transition-all duration-300 group-hover:w-full"></span>
               </Link>
             </li>
             <li>
@@ -100,27 +105,13 @@ export default function Navbar() {
                 className={`${navLinkClass}${
                   pathname.startsWith("/explore") ||
                   pathname.startsWith("/discussions") ||
-                  pathname.startsWith("/questions") ||
-                  pathname.startsWith("/communities") ||
                   pathname.startsWith("/discover") ||
-                  pathname.startsWith("/following") ||
-                  pathname.startsWith("/saved") ||
-                  pathname.startsWith("/profiles")
+                  pathname.startsWith("/topic/")
                     ? " bg-slate-100 font-semibold text-slate-900"
                     : ""
                 }`}
               >
-                Preview
-              </Link>
-            </li>
-            <li>
-              <button type="button" onClick={goProductTour} className={navLinkClass}>
-                Product tour
-              </button>
-            </li>
-            <li>
-              <Link href="/about/" className={navLinkClass}>
-                About
+                Explore
               </Link>
             </li>
             <li>
@@ -157,6 +148,29 @@ export default function Navbar() {
                   className="absolute right-0 top-full z-50 mt-1 min-w-[10.5rem] rounded-xl border border-slate-200 bg-white backdrop-blur-xl py-1 shadow-lg"
                   role="menu"
                 >
+                  <li role="none">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMoreOpen(false);
+                        goProductTour();
+                      }}
+                      className={moreItemClass}
+                      role="menuitem"
+                    >
+                      Product Tour
+                    </button>
+                  </li>
+                  <li role="none">
+                    <Link
+                      href="/about/"
+                      className={moreItemClass}
+                      role="menuitem"
+                      onClick={() => setMoreOpen(false)}
+                    >
+                      About
+                    </Link>
+                  </li>
                   <li role="none">
                     <Link
                       href="/contact/"
@@ -237,8 +251,12 @@ export default function Navbar() {
                 className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors inline-flex items-center gap-2"
                 onClick={() => setOpen(false)}
               >
-                <FontAwesomeIcon icon={faFire} className="h-4 w-4" />
+                <FontAwesomeIcon icon={faFire} className="h-4 w-4 motion-safe:animate-[flicker_2s_ease-in-out_infinite]" />
                 Trending
+                <span className="relative flex h-2 w-2">
+                  <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
+                </span>
               </Link>
             </li>
             <li>
@@ -247,26 +265,7 @@ export default function Navbar() {
                 className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
                 onClick={() => setOpen(false)}
               >
-                Preview discussions
-              </Link>
-            </li>
-            <li>
-              <button
-                type="button"
-                className="block w-full rounded-xl px-3 py-3 text-left text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
-                onClick={goProductTour}
-                aria-label="View product tour"
-              >
-                Product tour
-              </button>
-            </li>
-            <li>
-              <Link
-                href="/about/"
-                className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors"
-                onClick={() => setOpen(false)}
-              >
-                About
+                Explore
               </Link>
             </li>
             <li>
