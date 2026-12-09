@@ -1,100 +1,137 @@
 import type { Metadata } from "next";
-import DiscussionCard from "@/app/components/discuss/DiscussionCard";
-import FeedTabs from "@/app/components/discuss/FeedTabs";
-import { getTrendingDiscussions } from "@/lib/discussions/data";
+import { loadTopics } from "@/lib/database";
 import Link from "next/link";
-import { frontendAppBaseUrl } from "@/app/utils/frontendAppBaseUrl";
-import PageHeader from "@/app/components/ui/PageHeader";
 import Card from "@/app/components/ui/Card";
+import Section from "@/app/components/ui/Section";
 
 export const metadata: Metadata = {
-  title: "Trending - FragmentTrails",
-  description: "Trending discussions and questions on scholarship evaluation, interview assessment, and educational technology. High-signal conversations ranked by helpfulness.",
+  title: "Trending Topics - Fragments",
+  description: "Explore trending educational topics and discussions. High-quality conversations on current events in education, science, and technology.",
   alternates: { canonical: "/trending/" },
 };
 
-export default function TrendingPage() {
-  const feed = getTrendingDiscussions(12);
+export default async function TrendingPage() {
+  const topics = await loadTopics();
+  const topTopics = topics.slice(0, 10);
 
   return (
-    <div>
-      <header className="mb-6 sm:mb-8">
-        <PageHeader
-          title="Trending"
-          description="High-signal conversations ranked by helpfulness—not noise. Discover the most valuable discussions on scholarship evaluation, interview assessment, and educational technology that the community finds most useful."
-        />
-      </header>
-
-      <Card padding="md" className="mb-8 bg-amber-50 border-amber-200">
-        <h2 className="text-lg font-bold text-slate-900 mb-3">How Trending Works</h2>
-        <p className="text-sm text-slate-600 mb-3">
-          Unlike social media platforms that prioritize engagement metrics like likes and shares, FragmentTrails ranks trending content based on helpfulness and quality. Discussions rise to the top when community members find them valuable for their work in scholarship evaluation and educational assessment.
-        </p>
-        <p className="text-sm text-slate-600 mb-3">
-          For scholarship committees, trending discussions highlight the most pressing challenges and innovative solutions in the field. See what other committees are discussing about evaluation criteria, interview techniques, and assessment tools to inform your own processes.
-        </p>
-        <p className="text-sm text-slate-600">
-          Educators can discover trending topics in classroom discourse, assessment strategies, and educational technology. Find out what teaching methods and engagement techniques are proving most effective in similar educational contexts.
-        </p>
-      </Card>
-
-      <div className="mb-8">
-        <h2 className="text-lg font-bold text-slate-900 mb-3">Quality Over Engagement</h2>
-        <ul className="space-y-2 text-sm text-slate-600">
-          <li className="flex items-start gap-2">
-            <span className="text-teal-600 font-bold">•</span>
-            <span><strong>Helpfulness Ranking:</strong> Content rises based on how useful it is to the community, not how many clicks it gets.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-teal-600 font-bold">•</span>
-            <span><strong>Expert Validation:</strong> Contributions from scholarship committees and educators carry more weight in trending calculations.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-teal-600 font-bold">•</span>
-            <span><strong>Relevance Scoring:</strong> Discussions are ranked based on their relevance to scholarship evaluation and educational assessment.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-teal-600 font-bold">•</span>
-            <span><strong>Time-Weighted:</strong> Recent valuable content gets priority, ensuring trending discussions remain current and actionable.</span>
-          </li>
-        </ul>
-      </div>
-
-      <div className="mb-8">
-        <h2 className="text-lg font-bold text-slate-900 mb-3">Trending Now</h2>
-        <p className="text-sm text-slate-600 mb-4">
-          Explore these high-value discussions that the community has found most helpful. Each trending thread represents a topic that scholarship committees and educators are actively engaging with and finding valuable for their work.
-        </p>
-      </div>
-
-      <FeedTabs active="/trending/" />
-
-      <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-        {feed.map((item) => (
-          <DiscussionCard key={item.slug} item={item} emphasize />
-        ))}
-      </div>
-
-      <Card padding="md" className="mt-8 bg-stone-50">
-        <h2 className="text-lg font-bold text-slate-900 mb-3">Contribute to Trending Discussions</h2>
-        <p className="text-sm text-slate-600 mb-4">
-          Share your insights on scholarship evaluation, interview assessment, and educational technology. High-quality contributions help the entire community and can rise to the trending list when others find them valuable.
-        </p>
-        <div className="flex flex-wrap gap-3">
-          <Link
-            href={`${frontendAppBaseUrl}/auth/register`}
-            className="rounded-lg bg-teal-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-teal-700 shadow-lg"
-          >
-            Start Free Trial
-          </Link>
-          <Link
-            href="/explore/"
-            className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-bold text-slate-900 transition hover:bg-slate-50"
-          >
-            Explore Discussions
-          </Link>
+    <>
+      {/* Header */}
+      <Section className="bg-white border-b border-slate-200 py-12 sm:py-16">
+        <div className="frag-container">
+          <h1 className="text-4xl font-serif font-bold text-slate-900 mb-4">
+            Trending Topics
+          </h1>
+          <p className="text-xl text-slate-600 max-w-3xl">
+            Explore high-quality discussions on current events in education, science, and technology.
+            Each topic includes AI-generated discussion prompts to spark meaningful conversations.
+          </p>
         </div>
-      </Card>
-    </div>
+      </Section>
+
+      {/* Popular Right Now */}
+      <Section className="py-12 sm:py-16">
+        <div className="frag-container">
+          <h2 className="text-2xl font-serif font-bold text-slate-900 mb-8">
+            Popular Right Now
+          </h2>
+          <div className="space-y-3">
+            {topTopics.map((topic, idx) => {
+              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string };
+              return (
+                <Link
+                  key={topic.id}
+                  href={`/topic/${topicWithSlug.slug || topic.id}/`}
+                  className="block"
+                >
+                  <Card className="p-5 hover:shadow-lg transition-all hover:-translate-y-0.5">
+                    <div className="flex items-start gap-4">
+                      <div className="flex-shrink-0 w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center">
+                        <span className="text-lg font-bold text-teal-700">{idx + 1}</span>
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <div className="flex items-center gap-3 mb-2">
+                          {topicWithSlug.category && (
+                            <span className="inline-block px-2 py-1 rounded bg-stone-100 text-slate-700 text-xs font-semibold">
+                              {topicWithSlug.category}
+                            </span>
+                          )}
+                          <span className="text-xs text-slate-500">Trending</span>
+                        </div>
+                        <h3 className="text-lg font-bold text-slate-900 mb-1">
+                          {topic.title}
+                        </h3>
+                        {topicWithSlug.description && (
+                          <p className="text-sm text-slate-600 line-clamp-2">
+                            {topicWithSlug.description}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+                  </Card>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </Section>
+
+      {/* All Trending Topics Grid */}
+      <Section className="bg-white py-12 sm:py-16">
+        <div className="frag-container">
+          <h2 className="text-2xl font-serif font-bold text-slate-900 mb-8">
+            All Trending Topics
+          </h2>
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {topics.map((topic) => {
+              const topicWithSlug = topic as typeof topic & { slug?: string; category?: string };
+              return (
+                <Link
+                  key={topic.id}
+                  href={`/topic/${topicWithSlug.slug || topic.id}/`}
+                  className="block"
+                >
+                  <Card className="p-6 h-full hover:shadow-lg transition-all hover:-translate-y-1">
+                    {topicWithSlug.category && (
+                      <span className="inline-block px-2 py-1 rounded bg-stone-100 text-slate-700 text-xs font-semibold mb-3">
+                        {topicWithSlug.category}
+                      </span>
+                    )}
+                    <h3 className="text-lg font-bold text-slate-900 mb-2">
+                      {topic.title}
+                    </h3>
+                    {topicWithSlug.description && (
+                      <p className="text-sm text-slate-600 line-clamp-3">
+                        {topicWithSlug.description}
+                      </p>
+                    )}
+                  </Card>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </Section>
+
+      {/* CTA */}
+      <Section className="border-t border-slate-200 py-12 sm:py-16">
+        <div className="frag-container">
+          <Card className="p-8 bg-gradient-to-br from-teal-50 to-stone-50 border-teal-200 text-center">
+            <h2 className="text-2xl font-serif font-bold text-slate-900 mb-3">
+              Join the Conversation
+            </h2>
+            <p className="text-slate-600 mb-6 max-w-2xl mx-auto">
+              Subscribe to get weekly digests of trending topics and new discussions delivered to your inbox.
+            </p>
+            <Link
+              href="/#newsletter"
+              className="inline-flex items-center rounded-lg bg-teal-600 px-6 py-3 text-sm font-bold text-white hover:bg-teal-700 transition-colors"
+            >
+              Subscribe to Newsletter
+            </Link>
+          </Card>
+        </div>
+      </Section>
+    </>
   );
 }
