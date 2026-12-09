@@ -11,10 +11,18 @@ export default {
     extend: {
       fontFamily: {
         sans: [
-          "var(--font-main)",
+          "var(--font-sans)",
           "ui-sans-serif",
           "system-ui",
           "sans-serif",
+        ],
+        serif: [
+          "var(--font-serif)",
+          "Georgia",
+          "Cambria",
+          "Times New Roman",
+          "Times",
+          "serif",
         ],
       },
       scrollBehavior: ["smooth"],

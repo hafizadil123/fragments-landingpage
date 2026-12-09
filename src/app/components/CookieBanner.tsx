@@ -40,6 +40,7 @@ export default function CookieBanner() {
       aria-modal="false"
       aria-labelledby="cookie-banner-title"
       aria-describedby="cookie-banner-desc"
+      style={{ transform: "translateZ(0)" }}
     >
       <div className="bg-amber-50 border-b border-amber-200 shadow-sm">
         <div className="frag-container">
