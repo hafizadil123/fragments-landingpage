@@ -1,6 +1,7 @@
 import { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { loadTopics } from "@/lib/database";
 import TopicPageClient from "./TopicPageClient";
+import Link from "next/link";
 
 interface TopicPageProps {
   params: Promise<{
@@ -10,21 +11,32 @@ interface TopicPageProps {
 
 async function fetchTopicData(slug: string) {
   try {
-    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
-    const res = await fetch(`${baseUrl}/api/trending`, {
-      next: { revalidate: 3600 },
+    const topics = await loadTopics();
+    const topic = topics.find((t) => {
+      const topicWithSlug = t as typeof t & { slug?: string };
+      return topicWithSlug.slug === slug;
     });
-    
-    if (!res.ok) return null;
-    
-    const data = await res.json();
-    const topic = data.topics?.find((t: { slug: string }) => t.slug === slug);
-    
     return topic || null;
   } catch {
     return null;
   }
 }
+
+export async function generateStaticParams() {
+  try {
+    const topics = await loadTopics();
+    return topics.slice(0, 12).map((t) => {
+      const topicWithSlug = t as typeof t & { slug?: string };
+      return {
+        slug: topicWithSlug.slug || '',
+      };
+    }).filter(p => p.slug);
+  } catch {
+    return [];
+  }
+}
+
+export const dynamicParams = true;
 
 export async function generateMetadata({ params }: TopicPageProps): Promise<Metadata> {
   const { slug } = await params;
@@ -32,13 +44,14 @@ export async function generateMetadata({ params }: TopicPageProps): Promise<Meta
   
   if (!topic) {
     return {
-      title: "Topic Not Found",
+      title: "Topic Not Found | FragmentTrails",
+      description: "This trending topic could not be found. Explore other trending topics.",
     };
   }
 
   return {
     title: `${topic.title} — Discussion Topic`,
-    description: topic.description || `Explore ${topic.title} with AI-generated discussion prompts.`,
+    description: topic.content || `Explore ${topic.title} with AI-generated discussion prompts.`,
   };
 }
 
@@ -47,7 +60,34 @@ export default async function TopicPage({ params }: TopicPageProps) {
   const topic = await fetchTopicData(slug);
 
   if (!topic) {
-    notFound();
+    return (
+      <div className="min-h-screen bg-stone-50 py-16">
+        <div className="frag-container">
+          <div className="max-w-2xl mx-auto text-center">
+            <h1 className="text-4xl font-serif font-bold text-slate-900 mb-4">
+              Topic Not Found
+            </h1>
+            <p className="text-lg text-slate-600 mb-8">
+              This trending topic could not be found. It may have been removed or the link is incorrect.
+            </p>
+            <div className="flex gap-4 justify-center">
+              <Link
+                href="/"
+                className="inline-flex items-center rounded-lg bg-teal-600 px-6 py-3 text-sm font-bold text-white hover:bg-teal-700 transition-colors"
+              >
+                View All Topics
+              </Link>
+              <Link
+                href="/trending"
+                className="inline-flex items-center rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-900 hover:bg-slate-50 transition-colors"
+              >
+                Browse Trending
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
   }
 
   return <TopicPageClient topic={topic} />;
