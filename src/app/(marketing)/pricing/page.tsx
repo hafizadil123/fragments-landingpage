@@ -119,7 +119,7 @@ function PlanCard({ plan }: { plan: Plan }) {
 
   const shell =
     isPopular
-      ? "border-secondary/45 ring-2 ring-secondary/20 shadow-md"
+      ? "border-teal-600/45 ring-2 ring-teal-600/20 shadow-md"
       : isPremium
         ? "border-accent/35 ring-2 ring-accent/15 shadow-md"
         : "border-slate-200/90";
@@ -130,7 +130,7 @@ function PlanCard({ plan }: { plan: Plan }) {
     >
       {(isPopular || isPremium) && (
         <div
-          className={`absolute left-0 right-0 top-0 h-1 ${isPopular ? "bg-secondary" : "bg-accent"}`}
+          className={`absolute left-0 right-0 top-0 h-1 ${isPopular ? "bg-teal-600" : "bg-accent"}`}
           aria-hidden
         />
       )}
@@ -138,7 +138,7 @@ function PlanCard({ plan }: { plan: Plan }) {
       <div className={isPopular || isPremium ? "pt-3" : "pt-1"}>
         {isPopular ? (
           <p className="mb-3 text-center">
-            <span className="inline-flex rounded-full bg-secondary/12 px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-secondary sm:text-[10px]">
+            <span className="inline-flex rounded-full bg-teal-600/12 px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-teal-600 sm:text-[10px]">
               Most popular
             </span>
           </p>
@@ -151,11 +151,11 @@ function PlanCard({ plan }: { plan: Plan }) {
           </p>
         ) : null}
 
-        <h3 className="text-center text-base font-bold text-secondary sm:text-lg">
+        <h3 className="text-center text-base font-bold text-slate-900 sm:text-lg">
           {plan.name}
         </h3>
         <div className="mt-2 text-center">
-          <span className="text-xl font-extrabold tracking-tight text-secondary sm:text-2xl">
+          <span className="text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
             {plan.price}
           </span>
           <span className="text-xs font-semibold text-textMuted sm:text-sm">
@@ -187,10 +187,10 @@ function PlanCard({ plan }: { plan: Plan }) {
           href={plan.href}
           className={
             isPopular
-              ? "frag-btn-navy mt-6 w-full"
+              ? "mt-6 w-full inline-flex items-center justify-center rounded-lg bg-teal-600 px-4 py-2.5 text-center text-xs font-bold text-white shadow-sm transition hover:bg-teal-700 sm:text-sm"
               : isPremium
                 ? "frag-btn-primary mt-6 w-full"
-                : "mt-6 inline-flex w-full items-center justify-center rounded-lg border-2 border-secondary bg-white px-4 py-2.5 text-center text-xs font-bold text-secondary shadow-sm transition hover:bg-secondary hover:text-white sm:text-sm"
+                : "mt-6 inline-flex w-full items-center justify-center rounded-lg border-2 border-teal-600 bg-white px-4 py-2.5 text-center text-xs font-bold text-teal-600 shadow-sm transition hover:bg-teal-600 hover:text-white sm:text-sm"
           }
         >
           {plan.cta}

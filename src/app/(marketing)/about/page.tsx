@@ -94,8 +94,8 @@ export default function AboutPage() {
       </section>
 
       <section className="border-b border-slate-200/80 bg-white py-12 sm:py-16">
-        <div className="frag-container text-center">
-          <h2 className="frag-title">Who We Serve</h2>
+        <div className="frag-container">
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Who We Serve</h2>
           <div className="mx-auto mt-8 grid max-w-5xl gap-6 md:grid-cols-3 md:gap-8">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-5 ring-1 ring-slate-100 sm:p-6">
               <FontAwesomeIcon icon={faBook} className="mx-auto h-9 w-9 text-amber-500" />
@@ -124,7 +124,7 @@ export default function AboutPage() {
 
       <section className="border-b border-slate-200/80 bg-slate-50 py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Our Mission</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Our Mission</h2>
           <div className="mx-auto mt-8 max-w-3xl">
             <p className="text-base font-medium leading-relaxed text-slate-600">
               FragmentTrails was founded to address a critical challenge in educational assessment: the need for fair, consistent, and defensible evaluation processes. Traditional interviews and unstructured discussions often introduce bias, lack standardization, and fail to provide administrators with clear documentation of decision-making processes.
@@ -141,11 +141,11 @@ export default function AboutPage() {
 
       <section className="border-b border-slate-200/80 bg-white py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Our Values</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Our Values</h2>
           <div className="mx-auto mt-8 grid max-w-5xl gap-6 md:grid-cols-3">
             <div className="rounded-xl border border-slate-200/90 bg-slate-50/80 p-6 ring-1 ring-slate-100">
               <FontAwesomeIcon icon={faScaleBalanced} className="h-8 w-8 text-teal-600" />
-              <h3 className="mt-3 text-lg font-semibold text-secondary">Fair Evaluation</h3>
+              <h3 className="mt-3 text-lg font-bold text-slate-900">Fair Evaluation</h3>
               <p className="mt-2 text-base font-medium leading-relaxed text-slate-600">
                 Every assessment should be objective and defensible. Our structured discussion framework reduces bias and creates transparent documentation for administrative review.
               </p>
@@ -170,7 +170,7 @@ export default function AboutPage() {
 
       <section className="border-b border-slate-200/80 bg-slate-50 py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Our Team</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Our Team</h2>
           <p className="frag-lead mx-auto mt-3 max-w-2xl">
             A dedicated team combining expertise in educational assessment, artificial intelligence, and academic administration.
           </p>
@@ -237,7 +237,7 @@ export default function AboutPage() {
 
       <section className="bg-white py-12 sm:py-16">
         <div className="frag-container">
-          <h2 className="frag-title text-center">Platform Capabilities</h2>
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-8">Platform Capabilities</h2>
           <div className="mx-auto mt-8 grid max-w-5xl gap-5 md:grid-cols-2">
             {[
               {

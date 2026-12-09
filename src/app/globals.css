@@ -7,11 +7,11 @@
   --background: #ffffff;
   --foreground: #171717;
   --primary: #eff6ff;
-  --secondary: #2563eb;
+  --secondary: #0d9488;
 
   /* Secondary Variations */
-  --secondary-dark: #1d4ed8;
-  --secondary-medium: #3b82f6;
+  --secondary-dark: #0f766e;
+  --secondary-medium: #14b8a6;
 
   /* Background Variations */
   --background-alt: #f0f9ff;
@@ -27,7 +27,7 @@
 
   /* Border Colors */
   --border-light: #bfdbfe;
-  --border-medium: #3b82f6;
+  --border-medium: #0d9488;
   --border-pale: #e5e7eb;
   --border-yellow: #fdba74;
 
@@ -51,7 +51,7 @@ html {
 
   /* Improved focus indicators for accessibility */
   *:focus-visible {
-    @apply outline-none ring-2 ring-blue-500 ring-offset-2;
+    @apply outline-none ring-2 ring-teal-500 ring-offset-2;
   }
 
   a:focus-visible,
@@ -59,7 +59,7 @@ html {
   input:focus-visible,
   textarea:focus-visible,
   select:focus-visible {
-    @apply outline-none ring-2 ring-blue-500 ring-offset-2;
+    @apply outline-none ring-2 ring-teal-500 ring-offset-2;
   }
 }
 
@@ -80,7 +80,7 @@ html {
   }
 
   .frag-title {
-    @apply text-2xl font-bold tracking-tight text-secondary sm:text-3xl;
+    @apply text-2xl font-serif font-bold tracking-tight text-slate-900 sm:text-3xl;
   }
 
   .frag-lead {
@@ -125,7 +125,7 @@ html {
   }
 
   .frag-btn-navy {
-    @apply inline-flex items-center justify-center rounded-lg bg-secondary px-4 py-2.5 text-center text-xs font-bold text-white shadow-sm transition hover:bg-secondary-dark sm:text-sm;
+    @apply inline-flex items-center justify-center rounded-lg bg-teal-600 px-4 py-2.5 text-center text-xs font-bold text-white shadow-sm transition hover:bg-teal-700 sm:text-sm;
   }
 }
 
